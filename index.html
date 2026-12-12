@@ -245,7 +245,7 @@ pre code { white-space: pre; }
       <h1>Datos de jugadores de fútbol, listos para consumir.</h1>
       <p class="lead">Archivos JSON e imágenes PNG con datos que casi no cambian: ficha personal, posiciones, carrera, traspasos, títulos y valor de mercado. Sin claves ni registro. Solo peticiones GET.</p>
       <div class="stats"><div class="stat"><svg class="ic ic-lg" aria-hidden="true"><use href="#i-trophy"/></svg><strong>8</strong><span>ligas</span></div><div class="stat"><svg class="ic ic-lg" aria-hidden="true"><use href="#i-shield"/></svg><strong>205</strong><span>equipos</span></div><div class="stat"><svg class="ic ic-lg" aria-hidden="true"><use href="#i-user"/></svg><strong>5.071</strong><span>jugadores</span></div><div class="stat"><svg class="ic ic-lg" aria-hidden="true"><use href="#i-image"/></svg><strong>4.596</strong><span>con foto</span></div></div>
-      <div class="note"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><p><strong>Estado.</strong> Los siete endpoints están disponibles. Cambiá el campo de URL base y todos los ejemplos se actualizan. Es una API de solo lectura: no hay claves, registro ni límites propios.</p></div>
+      <div class="note"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><p><strong>Estado.</strong> Los ocho endpoints están disponibles. Cambiá el campo de URL base y todos los ejemplos se actualizan. Es una API de solo lectura: no hay claves, registro ni límites propios.</p></div>
     </section>
 
     <section id="inicio" class="sec">
@@ -264,6 +264,7 @@ pre code { white-space: pre; }
 │  └─ {playerId}.json
 └─ {league}/
    ├─ teams.json
+   ├─ players.json
    ├─ teams/
    │  └─ {teamId}-{slug}.json
    └─ images/
@@ -276,8 +277,8 @@ pre code { white-space: pre; }
 
     <section id="endpoints" class="sec">
       <h2>Endpoints</h2>
-      <p>Siete rutas, todas con método GET.</p>
-      <nav class="ep-index" aria-label="Lista de endpoints"><a href="#ep-leagues"><span class="m">GET</span><code>/leagues.json</code></a><a href="#ep-teams"><span class="m">GET</span><code>/{league}/teams.json</code></a><a href="#ep-team"><span class="m">GET</span><code>/{league}/teams/{teamId}-{slug}.json</code></a><a href="#ep-index"><span class="m">GET</span><code>/players.json</code></a><a href="#ep-player"><span class="m">GET</span><code>/players/{playerId}.json</code></a><a href="#ep-photo"><span class="m">GET</span><code>/{league}/images/players/{playerId}.png</code></a><a href="#ep-logo"><span class="m">GET</span><code>/{league}/images/teams/{teamId}.png</code></a></nav>
+      <p>Ocho rutas, todas con método GET.</p>
+      <nav class="ep-index" aria-label="Lista de endpoints"><a href="#ep-leagues"><span class="m">GET</span><code>/leagues.json</code></a><a href="#ep-teams"><span class="m">GET</span><code>/{league}/teams.json</code></a><a href="#ep-league-players"><span class="m">GET</span><code>/{league}/players.json</code></a><a href="#ep-team"><span class="m">GET</span><code>/{league}/teams/{teamId}-{slug}.json</code></a><a href="#ep-index"><span class="m">GET</span><code>/players.json</code></a><a href="#ep-player"><span class="m">GET</span><code>/players/{playerId}.json</code></a><a href="#ep-photo"><span class="m">GET</span><code>/{league}/images/players/{playerId}.png</code></a><a href="#ep-logo"><span class="m">GET</span><code>/{league}/images/teams/{teamId}.png</code></a></nav>
       <div class="eps"><article class="ep" id="ep-leagues"><div class="ep-head"><span class="m">GET</span><code class="path">/leagues.json</code><span class="chip ok">Disponible</span></div><h3>Listar ligas</h3><p>Devuelve las ligas disponibles. El campo id es el nombre de la carpeta de cada liga y se usa como {league} en el resto de las rutas.</p><div class="cols"><figure class="code"><figcaption><span>Petición</span><button type="button" class="copy" aria-label="Copiar petición"><svg class="ic ic-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="ic ic-ok" aria-hidden="true"><use href="#i-check"/></svg></button></figcaption><pre><code>curl <span class="base">https://ysavash777.github.io/fulbito-api</span>/leagues.json</code></pre></figure><figure class="code"><figcaption><span>Respuesta 200</span><button type="button" class="copy" aria-label="Copiar respuesta 200"><svg class="ic ic-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="ic ic-ok" aria-hidden="true"><use href="#i-check"/></svg></button></figcaption><pre><code><span class="tp">[</span>
   <span class="tp">{</span>
     <span class="tk">"id"</span>: <span class="ts">"ARG-Liga-Profesional"</span><span class="tp">,</span>
@@ -307,6 +308,21 @@ pre code { white-space: pre; }
     <span class="tk">"logo"</span>: <span class="ts">"images/teams/10077.png"</span><span class="tp">,</span>
     <span class="tk">"players"</span>: <span class="tn">40</span><span class="tp">,</span>
     <span class="tk">"file"</span>: <span class="ts">"teams/10077-Boca-Juniors.json"</span>
+  <span class="tp">}</span>
+<span class="tp">]</span></code></pre></figure></div></article><article class="ep" id="ep-league-players"><div class="ep-head"><span class="m">GET</span><code class="path">/{league}/players.json</code><span class="chip ok">Disponible</span></div><h3>Listar jugadores de una liga</h3><p>Lista liviana con nombre, equipo e imagen de cada jugador de la liga, ordenada por nombre. Pensada para armar listados y tarjetas. Para mostrar la foto, unila a la URL base. Si el jugador no tiene foto, image vale null.</p><dl class="params"><div><dt><code>{league}</code></dt><dd>Carpeta de la liga. Ejemplo: ENG-Premier-League.</dd></div></dl><div class="cols"><figure class="code"><figcaption><span>Petición</span><button type="button" class="copy" aria-label="Copiar petición"><svg class="ic ic-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="ic ic-ok" aria-hidden="true"><use href="#i-check"/></svg></button></figcaption><pre><code>curl <span class="base">https://ysavash777.github.io/fulbito-api</span>/ENG-Premier-League/players.json</code></pre></figure><figure class="code"><figcaption><span>Respuesta 200 (dos registros)</span><button type="button" class="copy" aria-label="Copiar respuesta 200 (dos registros)"><svg class="ic ic-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="ic ic-ok" aria-hidden="true"><use href="#i-check"/></svg></button></figcaption><pre><code><span class="tp">[</span>
+  <span class="tp">{</span>
+    <span class="tk">"id"</span>: <span class="tn">1494947</span><span class="tp">,</span>
+    <span class="tk">"name"</span>: <span class="ts">"Aaron Anselmino"</span><span class="tp">,</span>
+    <span class="tk">"team"</span>: <span class="ts">"Chelsea"</span><span class="tp">,</span>
+    <span class="tk">"teamId"</span>: <span class="tn">8455</span><span class="tp">,</span>
+    <span class="tk">"image"</span>: <span class="ts">"ENG-Premier-League/images/players/1494947.png"</span>
+  <span class="tp">}</span><span class="tp">,</span>
+  <span class="tp">{</span>
+    <span class="tk">"id"</span>: <span class="tn">1002039</span><span class="tp">,</span>
+    <span class="tk">"name"</span>: <span class="ts">"Aaron Hickey"</span><span class="tp">,</span>
+    <span class="tk">"team"</span>: <span class="ts">"Brentford"</span><span class="tp">,</span>
+    <span class="tk">"teamId"</span>: <span class="tn">9937</span><span class="tp">,</span>
+    <span class="tk">"image"</span>: <span class="ts">"ENG-Premier-League/images/players/1002039.png"</span>
   <span class="tp">}</span>
 <span class="tp">]</span></code></pre></figure></div></article><article class="ep" id="ep-team"><div class="ep-head"><span class="m">GET</span><code class="path">/{league}/teams/{teamId}-{slug}.json</code><span class="chip ok">Disponible</span></div><h3>Obtener un equipo con su plantel</h3><p>Devuelve el equipo y todos sus jugadores con el detalle completo. Tomá la ruta de file en teams.json, así no necesitás conocer el slug.</p><dl class="params"><div><dt><code>{teamId}</code></dt><dd>ID numérico del equipo.</dd></div><div><dt><code>{slug}</code></dt><dd>Nombre del equipo sin tildes y con guiones.</dd></div></dl><div class="cols"><figure class="code"><figcaption><span>Petición</span><button type="button" class="copy" aria-label="Copiar petición"><svg class="ic ic-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="ic ic-ok" aria-hidden="true"><use href="#i-check"/></svg></button></figcaption><pre><code>curl <span class="base">https://ysavash777.github.io/fulbito-api</span>/ARG-Liga-Profesional/teams/10076-River-Plate.json</code></pre></figure><figure class="code"><figcaption><span>Respuesta 200 (abreviada)</span><button type="button" class="copy" aria-label="Copiar respuesta 200 (abreviada)"><svg class="ic ic-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="ic ic-ok" aria-hidden="true"><use href="#i-check"/></svg></button></figcaption><pre><code><span class="tp">{</span>
   <span class="tk">"team"</span>: <span class="tp">{</span>
