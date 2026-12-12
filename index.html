@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>fulbito-api</title>
+<meta name="claude:search" content="Documentación de una API de solo lectura con datos estáticos de jugadores de fútbol de ocho ligas, servida como archivos JSON e imágenes PNG. Lista los endpoints con su petición y respuesta de ejemplo, la estructura de carpetas, la ficha de jugador y recetas de uso en JavaScript. Diseño minimalista y responsive, parecido a una página de documentación para desarrolladores.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Dirección: documentación técnica sobria. Fondos planos, sin bordes ni sombras; la jerarquía sale del espacio y de rellenos tonales. Verde cancha como único acento. */
+:root {
+  --bg: #F6F8F7;
+  --surface: #ECF0EE;
+  --surface-2: #E2E8E5;
+  --text: #101613;
+  --muted: #56625C;
+  --accent: #0A7C5C;
+  --accent-ink: #FFFFFF;
+  --accent-soft: #D3EDE3;
+  --warn: #8F5600;
+  --warn-soft: #F5E6C8;
+  --tk: #0A6A50;
+  --ts: #8A4B0F;
+  --tn: #1F5FBF;
+  --tb: #7A4FA3;
+  --tp: #7C8984;
+  --font-body: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0B0F0D; --surface: #141A17; --surface-2: #1C2421;
+    --text: #E9EFEB; --muted: #93A099;
+    --accent: #43D3A1; --accent-ink: #06130E; --accent-soft: #14332B;
+    --warn: #E8B454; --warn-soft: #33270F;
+    --tk: #6FE0B8; --ts: #E6B673; --tn: #86B4FF; --tb: #C4A6EA; --tp: #6F7C76;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0B0F0D; --surface: #141A17; --surface-2: #1C2421;
+  --text: #E9EFEB; --muted: #93A099;
+  --accent: #43D3A1; --accent-ink: #06130E; --accent-soft: #14332B;
+  --warn: #E8B454; --warn-soft: #33270F;
+  --tk: #6FE0B8; --ts: #E6B673; --tn: #86B4FF; --tb: #C4A6EA; --tp: #6F7C76;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; border: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; -webkit-text-size-adjust: 100%; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  background: var(--bg); color: var(--text);
+  font: 400 16px/1.65 var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+code, pre { font-family: var(--font-mono); }
+a { color: inherit; text-decoration: none; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.ic { width: 20px; height: 20px; flex: none; }
+.ic-lg { width: 26px; height: 26px; }
+.ic-brand { width: 34px; height: 34px; color: var(--accent); }
+
+/* ---------- Layout ---------- */
+.shell {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  grid-template-areas: "brand main" "nav main";
+  grid-template-rows: auto 1fr;
+  column-gap: 56px;
+  max-width: 1180px; margin: 0 auto; padding: 0 24px;
+}
+.brandbar { grid-area: brand; padding-top: 36px; display: flex; flex-direction: column; gap: 20px; align-self: start; }
+.nav { grid-area: nav; position: sticky; top: 24px; align-self: start; display: flex; flex-direction: column; gap: 2px; padding: 20px 0 36px; }
+main { grid-area: main; min-width: 0; padding: 36px 0 80px; }
+
+.brand { display: flex; align-items: center; gap: 12px; }
+.brand strong { display: block; font-size: 17px; font-weight: 650; letter-spacing: -.01em; line-height: 1.25; }
+.brand span { display: block; font-size: 13px; color: var(--muted); }
+
+.basefield {
+  display: flex; align-items: center; gap: 10px;
+  background: var(--surface); border-radius: 12px; padding: 0 14px; min-height: 44px; color: var(--muted);
+}
+.basefield:focus-within { outline: 2px solid var(--accent); outline-offset: 2px; }
+.basefield input {
+  flex: 1; min-width: 0; background: transparent; color: var(--text);
+  font: 500 13px/1.4 var(--font-mono); height: 44px; outline: none;
+}
+
+.nav a {
+  display: flex; align-items: center; gap: 12px; min-height: 40px; padding: 0 12px;
+  border-radius: 10px; color: var(--muted); font-weight: 500; font-size: 15px; white-space: nowrap;
+  transition: background-color .15s, color .15s;
+}
+.nav a:hover { background: var(--surface); color: var(--text); }
+.nav a[aria-current="true"] { background: var(--accent-soft); color: var(--accent); }
+
+/* ---------- Tipografía de contenido ---------- */
+.sec { padding: 0 0 72px; }
+h1 { font-size: clamp(30px, 4.6vw, 46px); line-height: 1.1; letter-spacing: -.03em; font-weight: 650; text-wrap: balance; max-width: 18ch; }
+h2 { font-size: 27px; line-height: 1.2; letter-spacing: -.02em; font-weight: 650; margin-bottom: 10px; text-wrap: balance; }
+h3 { font-size: 17px; line-height: 1.35; font-weight: 600; letter-spacing: -.005em; }
+h3.sub { margin: 36px 0 10px; }
+.sec > p, .lead { color: var(--muted); max-width: 66ch; }
+.lead { font-size: 19px; line-height: 1.6; margin-top: 18px; color: var(--muted); }
+p code, li code, dd code { background: var(--surface); border-radius: 6px; padding: 1px 6px; font-size: .88em; }
+
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 36px 0 16px; }
+.stat { background: var(--surface); border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 2px; }
+.stat .ic { color: var(--accent); margin-bottom: 12px; }
+.stat strong { font-size: 30px; line-height: 1.1; font-weight: 650; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.stat span { color: var(--muted); font-size: 14px; }
+
+.note { display: flex; gap: 14px; background: var(--surface); border-radius: 16px; padding: 18px 20px; margin-top: 12px; }
+.note .ic { color: var(--accent); margin-top: 2px; }
+.note p { color: var(--muted); font-size: 15px; max-width: 72ch; }
+.note strong { color: var(--text); font-weight: 600; }
+
+/* ---------- Chips y métodos ---------- */
+.chip { display: inline-flex; align-items: center; height: 24px; padding: 0 10px; border-radius: 999px; font-size: 12px; font-weight: 600; letter-spacing: .01em; white-space: nowrap; }
+.chip.ok { background: var(--accent-soft); color: var(--accent); }
+.chip.wip { background: var(--warn-soft); color: var(--warn); }
+.m { display: inline-flex; align-items: center; height: 24px; padding: 0 9px; border-radius: 8px; background: var(--accent); color: var(--accent-ink); font: 600 12px/1 var(--font-mono); letter-spacing: .04em; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.lg { background: var(--surface); border-radius: 10px; padding: 7px 12px; font-size: 13px; color: var(--text); }
+
+/* ---------- Código ---------- */
+.code { background: var(--surface); border-radius: 14px; overflow: hidden; min-width: 0; }
+figcaption { display: flex; align-items: center; justify-content: space-between; padding: 8px 8px 0 16px; color: var(--muted); font-size: 13px; font-weight: 500; min-height: 40px; }
+.copy { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 10px; background: transparent; color: var(--muted); cursor: pointer; position: relative; transition: background-color .15s, color .15s; }
+.copy:hover { background: var(--surface-2); color: var(--text); }
+.copy .ic { position: absolute; width: 18px; height: 18px; transition: opacity .15s, transform .15s; }
+.copy .ic-ok { opacity: 0; transform: scale(.7); color: var(--accent); }
+.copy.done .ic-copy { opacity: 0; transform: scale(.7); }
+.copy.done .ic-ok { opacity: 1; transform: scale(1); }
+pre { overflow-x: auto; padding: 4px 16px 16px; font-size: 13px; line-height: 1.7; tab-size: 2; -webkit-overflow-scrolling: touch; }
+pre code { white-space: pre; }
+.base { color: var(--accent); }
+.tk { color: var(--tk); } .ts { color: var(--ts); } .tn { color: var(--tn); } .tb { color: var(--tb); } .tp { color: var(--tp); }
+.tree pre { font-size: 14px; }
+
+/* ---------- Pasos ---------- */
+.steps { list-style: none; display: flex; flex-direction: column; gap: 22px; margin-top: 28px; }
+.steps li { display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 16px; align-items: start; }
+.steps .n { width: 32px; height: 32px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); display: grid; place-items: center; font-weight: 650; font-size: 14px; margin-top: -2px; }
+.steps h3 { margin-bottom: 10px; line-height: 28px; }
+
+/* ---------- Endpoints ---------- */
+.ep-index { display: flex; flex-direction: column; gap: 2px; margin: 24px 0 28px; }
+.ep-index a { display: flex; align-items: center; gap: 12px; min-height: 42px; padding: 0 12px; border-radius: 10px; min-width: 0; transition: background-color .15s; }
+.ep-index a:hover { background: var(--surface); }
+.ep-index code { font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.eps { display: flex; flex-direction: column; gap: 20px; }
+.ep { background: var(--surface); border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 14px; }
+.ep-head { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 12px; }
+.path { font-size: 15px; font-weight: 500; overflow-wrap: anywhere; flex: 1 1 auto; min-width: 0; }
+.ep h3 { font-size: 20px; letter-spacing: -.01em; margin-top: 6px; }
+.ep > p { color: var(--muted); max-width: 70ch; }
+.params { display: flex; flex-direction: column; gap: 8px; margin: 2px 0; }
+.params div { display: grid; grid-template-columns: minmax(110px, auto) 1fr; gap: 6px 16px; align-items: baseline; font-size: 14px; }
+.params dt code { background: var(--surface-2); padding: 2px 8px; border-radius: 6px; font-size: 13px; }
+.params dd { color: var(--muted); }
+.cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 12px; margin-top: 6px; align-items: start; }
+.ep .code { background: var(--bg); }
+
+/* ---------- Campos ---------- */
+.fields { display: flex; flex-direction: column; gap: 4px; margin-top: 22px; }
+.f { display: grid; grid-template-columns: 200px 130px 1fr; gap: 6px 20px; align-items: baseline; padding: 12px 16px; border-radius: 12px; font-size: 15px; }
+.f:nth-child(odd) { background: var(--surface); }
+.f dt code { font-size: 13px; font-weight: 500; }
+.f .ty { color: var(--muted); font: 400 13px/1.5 var(--font-mono); }
+.f dd:last-child { color: var(--muted); }
+
+/* ---------- Reglas ---------- */
+.rules { list-style: none; display: flex; flex-direction: column; gap: 10px; margin-top: 22px; }
+.rules li { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 12px; background: var(--surface); border-radius: 14px; padding: 16px 18px; align-items: start; }
+.rules .ic-rule { width: 22px; height: 22px; color: var(--accent); margin-top: 2px; }
+.rules p { color: var(--muted); font-size: 15px; }
+.rules strong { color: var(--text); font-weight: 600; }
+
+.foot { color: var(--muted); font-size: 13px; padding-top: 8px; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1020px) {
+  .cols { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 900px) {
+  .shell { grid-template-columns: minmax(0, 1fr); grid-template-areas: "brand" "nav" "main"; column-gap: 0; padding: 0 16px; }
+  .brandbar { padding-top: 22px; gap: 14px; }
+  .nav {
+    position: sticky; top: 0; z-index: 5; flex-direction: row; gap: 4px; padding: 10px 16px;
+    margin: 12px -16px 0; background: var(--bg); overflow-x: auto; scrollbar-width: none;
+  }
+  .nav::-webkit-scrollbar { display: none; }
+  .nav a { flex: none; padding: 0 14px; min-height: 44px; }
+  main { padding-top: 28px; }
+  .sec { padding-bottom: 56px; }
+  .stats { grid-template-columns: repeat(2, 1fr); }
+  .ep { padding: 20px; border-radius: 18px; }
+  .f { grid-template-columns: minmax(0, 1fr); gap: 2px; padding: 12px 14px; }
+  .params div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  .lead { font-size: 17px; }
+  h2 { font-size: 24px; }
+}
+
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<defs>
+<symbol id="i-logo" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="currentColor" fill-opacity=".14" stroke="none"/><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 7.2l3.8 2.8-1.45 4.45h-4.7L8.2 10 12 7.2Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 7.2V3M15.8 10l4-1.3M14.35 14.45l2.5 3.4M9.65 14.45l-2.5 3.4M8.2 10l-4-1.3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+<symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0V4Z" fill="currentColor" fill-opacity=".14" stroke="none"/><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v5a4 4 0 0 1-8 0V4Z"/><path d="M8 6H5.2a.7.7 0 0 0-.7.7C4.5 9 6 10.6 8.2 10.9"/><path d="M16 6h2.8a.7.7 0 0 1 .7.7c0 2.3-1.5 3.9-3.7 4.2"/><path d="M12 13v4M9.5 20h5M10 17h4l.5 3h-5l.5-3Z"/></g></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 2.6V11c0 4.3-2.9 7.9-7 9.9-4.1-2-7-5.6-7-9.9V5.6L12 3Z" fill="currentColor" fill-opacity=".14" stroke="none"/><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 2.6V11c0 4.3-2.9 7.9-7 9.9-4.1-2-7-5.6-7-9.9V5.6L12 3Z"/><path d="M9 10.5l3 2.2 3-2.2"/></g></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6" fill="currentColor" fill-opacity=".14" stroke="none"/><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></g></symbol>
+<symbol id="i-image" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="3.5" fill="currentColor" fill-opacity=".14" stroke="none"/><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="3.5"/><circle cx="9" cy="10" r="1.6"/><path d="M4 17l5-4.5 3.5 3 3-2.5 4.5 3.5"/></g></symbol>
+<symbol id="i-folder" viewBox="0 0 24 24"><path d="M3.5 7.5a2 2 0 0 1 2-2H10l2 2.5h6.5a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2V7.5Z" fill="currentColor" fill-opacity=".14" stroke="none"/><path d="M3.5 7.5a2 2 0 0 1 2-2H10l2 2.5h6.5a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2V7.5Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3" fill="currentColor" fill-opacity=".14" stroke="none"/><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></g></symbol>
+<symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 3L5 13.5h6L10 21l8-10.5h-6L13 3Z" fill="currentColor" fill-opacity=".14" stroke="none"/><path d="M13 3L5 13.5h6L10 21l8-10.5h-6L13 3Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+<symbol id="i-code" viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 6l-3 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-table" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="3" fill="currentColor" fill-opacity=".14" stroke="none"/><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="3"/><path d="M3.5 9.5h17M9.5 9.5v10"/></g></symbol>
+<symbol id="i-sliders" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2" fill="currentColor" fill-opacity=".14"/><circle cx="9" cy="17" r="2" fill="currentColor" fill-opacity=".14"/></g></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 9V6.5A2.5 2.5 0 0 0 12.5 4h-6A2.5 2.5 0 0 0 4 6.5v6A2.5 2.5 0 0 0 6.5 15H9"/></g></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></g></symbol>
+</defs></svg>
+<div class="shell">
+  <header class="brandbar">
+    <div class="brand"><svg class="ic ic-brand" aria-hidden="true"><use href="#i-logo"/></svg><div><strong>fulbito-api</strong><span>v1 · solo lectura</span></div></div>
+    <label class="basefield" for="base-input">
+      <svg class="ic" aria-hidden="true"><use href="#i-link"/></svg>
+      <span class="sr">URL base</span>
+      <input id="base-input" type="url" value="https://ysavash777.github.io/fulbito-api" spellcheck="false" autocomplete="off" aria-label="URL base">
+    </label>
+  </header>
+  <nav class="nav" aria-label="Secciones"><a href="#resumen"><svg class="ic" aria-hidden="true"><use href="#i-logo"/></svg><span>Resumen</span></a><a href="#inicio"><svg class="ic" aria-hidden="true"><use href="#i-bolt"/></svg><span>Inicio rápido</span></a><a href="#endpoints"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg><span>Endpoints</span></a><a href="#esquema"><svg class="ic" aria-hidden="true"><use href="#i-table"/></svg><span>Ficha de jugador</span></a><a href="#convenciones"><svg class="ic" aria-hidden="true"><use href="#i-sliders"/></svg><span>Convenciones</span></a><a href="#recetas"><svg class="ic" aria-hidden="true"><use href="#i-code"/></svg><span>Ejemplos de uso</span></a></nav>
+  <main>
+    <section id="resumen" class="sec">
+      <h1>Datos de jugadores de fútbol, listos para consumir.</h1>
+      <p class="lead">Archivos JSON e imágenes PNG con datos que casi no cambian: ficha personal, posiciones, carrera, traspasos, títulos y valor de mercado. Sin claves ni registro. Solo peticiones GET.</p>
+      <div class="stats"><div class="stat"><svg class="ic ic-lg" aria-hidden="true"><use href="#i-trophy"/></svg><strong>8</strong><span>ligas</span></div><div class="stat"><svg class="ic ic-lg" aria-hidden="true"><use href="#i-shield"/></svg><strong>205</strong><span>equipos</span></div><div class="stat"><svg class="ic ic-lg" aria-hidden="true"><use href="#i-user"/></svg><strong>5.071</strong><span>jugadores</span></div><div class="stat"><svg class="ic ic-lg" aria-hidden="true"><use href="#i-image"/></svg><strong>4.596</strong><span>con foto</span></div></div>
+      <div class="note"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg><p><strong>Estado.</strong> Los archivos de equipo y las imágenes ya existen. Los índices y la ficha individual se generan a partir de ellos y están marcados como <span class="chip wip">Por generar</span>. Escribí tu dominio en el campo de URL base y todos los ejemplos se actualizan.</p></div>
+    </section>
+
+    <section id="inicio" class="sec">
+      <h2>Inicio rápido</h2>
+      <p>Tres peticiones alcanzan para llegar a cualquier jugador: ligas, equipos de la liga y plantel del equipo.</p>
+      <ol class="steps">
+        <li><span class="n">1</span><div><h3>Elegí una liga</h3><figure class="code"><figcaption><span>Petición</span><button type="button" class="copy" aria-label="Copiar petición"><svg class="ic ic-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="ic ic-ok" aria-hidden="true"><use href="#i-check"/></svg></button></figcaption><pre><code>curl <span class="base">https://ysavash777.github.io/fulbito-api</span>/leagues.json</code></pre></figure></div></li>
+        <li><span class="n">2</span><div><h3>Elegí un equipo</h3><figure class="code"><figcaption><span>Petición</span><button type="button" class="copy" aria-label="Copiar petición"><svg class="ic ic-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="ic ic-ok" aria-hidden="true"><use href="#i-check"/></svg></button></figcaption><pre><code>curl <span class="base">https://ysavash777.github.io/fulbito-api</span>/ARG-Liga-Profesional/teams.json</code></pre></figure></div></li>
+        <li><span class="n">3</span><div><h3>Leé el plantel</h3><figure class="code"><figcaption><span>Petición</span><button type="button" class="copy" aria-label="Copiar petición"><svg class="ic ic-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="ic ic-ok" aria-hidden="true"><use href="#i-check"/></svg></button></figcaption><pre><code>curl <span class="base">https://ysavash777.github.io/fulbito-api</span>/ARG-Liga-Profesional/teams/10076-River-Plate.json</code></pre></figure></div></li>
+      </ol>
+      <h3 class="sub">Estructura de archivos</h3>
+      <figure class="code tree"><figcaption><span>Carpetas</span><button type="button" class="copy" aria-label="Copiar carpetas"><svg class="ic ic-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="ic ic-ok" aria-hidden="true"><use href="#i-check"/></svg></button></figcaption><pre><code>/
+├─ leagues.json
+├─ players.json
+├─ players/
+│  └─ {playerId}.json
+└─ {league}/
+   ├─ teams.json
+   ├─ teams/
+   │  └─ {teamId}-{slug}.json
+   └─ images/
+      ├─ players/{playerId}.png
+      └─ teams/{teamId}.png</code></pre></figure>
+      <h3 class="sub">Ligas disponibles</h3>
+      <p>Cada valor es un {league} válido.</p>
+      <div class="chips"><code class="lg">ARG-Liga-Profesional</code><code class="lg">ARG-Primera-B-Metropolitana-Torneo-Federal-A</code><code class="lg">BRA-Serie-A</code><code class="lg">ENG-Premier-League</code><code class="lg">ESP-LaLiga</code><code class="lg">FRA-Ligue-1</code><code class="lg">GER-Bundesliga</code><code class="lg">ITA-Serie-A</code></div>
+    </section>
+
+    <section id="endpoints" class="sec">
+      <h2>Endpoints</h2>
+      <p>Siete rutas, todas con método GET.</p>
+      <nav class="ep-index" aria-label="Lista de endpoints"><a href="#ep-leagues"><span class="m">GET</span><code>/leagues.json</code></a><a href="#ep-teams"><span class="m">GET</span><code>/{league}/teams.json</code></a><a href="#ep-team"><span class="m">GET</span><code>/{league}/teams/{teamId}-{slug}.json</code></a><a href="#ep-index"><span class="m">GET</span><code>/players.json</code></a><a href="#ep-player"><span class="m">GET</span><code>/players/{playerId}.json</code></a><a href="#ep-photo"><span class="m">GET</span><code>/{league}/images/players/{playerId}.png</code></a><a href="#ep-logo"><span class="m">GET</span><code>/{league}/images/teams/{teamId}.png</code></a></nav>
+      <div class="eps"><article class="ep" id="ep-leagues"><div class="ep-head"><span class="m">GET</span><code class="path">/leagues.json</code><span class="chip wip">Por generar</span></div><h3>Listar ligas</h3><p>Devuelve las ligas disponibles. El campo id es el nombre de la carpeta de cada liga y se usa como {league} en el resto de las rutas.</p><div class="cols"><figure class="code"><figcaption><span>Petición</span><button type="button" class="copy" aria-label="Copiar petición"><svg class="ic ic-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="ic ic-ok" aria-hidden="true"><use href="#i-check"/></svg></button></figcaption><pre><code>curl <span class="base">https://ysavash777.github.io/fulbito-api</span>/leagues.json</code></pre></figure><figure class="code"><figcaption><span>Respuesta 200</span><button type="button" class="copy" aria-label="Copiar respuesta 200"><svg class="ic ic-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="ic ic-ok" aria-hidden="true"><use href="#i-check"/></svg></button></figcaption><pre><code><span class="tp">[</span>
+  <span class="tp">{</span>
+    <span class="tk">"id"</span>: <span class="ts">"ARG-Liga-Profesional"</span><span class="tp">,</span>
+    <span class="tk">"name"</span>: <span class="ts">"Liga Profesional"</span><span class="tp">,</span>
+    <span class="tk">"country"</span>: <span class="ts">"ARG"</span><span class="tp">,</span>
+    <span class="tk">"teams"</span>: <span class="tn">30</span><span class="tp">,</span>
+    <span class="tk">"players"</span>: <span class="tn">1134</span>
+  <span class="tp">}</span><span class="tp">,</span>
+  <span class="tp">{</span>
+    <span class="tk">"id"</span>: <span class="ts">"ENG-Premier-League"</span><span class="tp">,</span>
+    <span class="tk">"name"</span>: <span class="ts">"Premier League"</span><span class="tp">,</span>
+    <span class="tk">"country"</span>: <span class="ts">"ENG"</span><span class="tp">,</span>
+    <span class="tk">"teams"</span>: <span class="tn">20</span><span class="tp">,</span>
+    <span class="tk">"players"</span>: <span class="tn">545</span>
+  <span class="tp">}</span>
+<span class="tp">]</span></code></pre></figure></div></article><article class="ep" id="ep-teams"><div class="ep-head"><span class="m">GET</span><code class="path">/{league}/teams.json</code><span class="chip wip">Por generar</span></div><h3>Listar equipos de una liga</h3><p>Devuelve los equipos de la liga, con la ruta exacta de cada archivo de plantel en el campo file.</p><dl class="params"><div><dt><code>{league}</code></dt><dd>Carpeta de la liga. Ejemplo: ARG-Liga-Profesional.</dd></div></dl><div class="cols"><figure class="code"><figcaption><span>Petición</span><button type="button" class="copy" aria-label="Copiar petición"><svg class="ic ic-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="ic ic-ok" aria-hidden="true"><use href="#i-check"/></svg></button></figcaption><pre><code>curl <span class="base">https://ysavash777.github.io/fulbito-api</span>/ARG-Liga-Profesional/teams.json</code></pre></figure><figure class="code"><figcaption><span>Respuesta 200</span><button type="button" class="copy" aria-label="Copiar respuesta 200"><svg class="ic ic-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="ic ic-ok" aria-hidden="true"><use href="#i-check"/></svg></button></figcaption><pre><code><span class="tp">[</span>
+  <span class="tp">{</span>
+    <span class="tk">"id"</span>: <span class="tn">10076</span><span class="tp">,</span>
+    <span class="tk">"name"</span>: <span class="ts">"River Plate"</span><span class="tp">,</span>
+    <span class="tk">"logo"</span>: <span class="ts">"images/teams/10076.png"</span><span class="tp">,</span>
+    <span class="tk">"players"</span>: <span class="tn">38</span><span class="tp">,</span>
+    <span class="tk">"file"</span>: <span class="ts">"teams/10076-River-Plate.json"</span>
+  <span class="tp">}</span><span class="tp">,</span>
+  <span class="tp">{</span>
+    <span class="tk">"id"</span>: <span class="tn">10077</span><span class="tp">,</span>
+    <span class="tk">"name"</span>: <span class="ts">"Boca Juniors"</span><span class="tp">,</span>
+    <span class="tk">"logo"</span>: <span class="ts">"images/teams/10077.png"</span><span class="tp">,</span>
+    <span class="tk">"players"</span>: <span class="tn">40</span><span class="tp">,</span>
+    <span class="tk">"file"</span>: <span class="ts">"teams/10077-Boca-Juniors.json"</span>
+  <span class="tp">}</span>
+<span class="tp">]</span></code></pre></figure></div></article><article class="ep" id="ep-team"><div class="ep-head"><span class="m">GET</span><code class="path">/{league}/teams/{teamId}-{slug}.json</code><span class="chip ok">Disponible</span></div><h3>Obtener un equipo con su plantel</h3><p>Devuelve el equipo y todos sus jugadores con el detalle completo. Tomá la ruta de file en teams.json, así no necesitás conocer el slug.</p><dl class="params"><div><dt><code>{teamId}</code></dt><dd>ID numérico del equipo.</dd></div><div><dt><code>{slug}</code></dt><dd>Nombre del equipo sin tildes y con guiones.</dd></div></dl><div class="cols"><figure class="code"><figcaption><span>Petición</span><button type="button" class="copy" aria-label="Copiar petición"><svg class="ic ic-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="ic ic-ok" aria-hidden="true"><use href="#i-check"/></svg></button></figcaption><pre><code>curl <span class="base">https://ysavash777.github.io/fulbito-api</span>/ARG-Liga-Profesional/teams/10076-River-Plate.json</code></pre></figure><figure class="code"><figcaption><span>Respuesta 200 (abreviada)</span><button type="button" class="copy" aria-label="Copiar respuesta 200 (abreviada)"><svg class="ic ic-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="ic ic-ok" aria-hidden="true"><use href="#i-check"/></svg></button></figcaption><pre><code><span class="tp">{</span>
+  <span class="tk">"team"</span>: <span class="tp">{</span>
+    <span class="tk">"id"</span>: <span class="tn">10076</span><span class="tp">,</span>
+    <span class="tk">"name"</span>: <span class="ts">"River Plate"</span><span class="tp">,</span>
+    <span class="tk">"logo"</span>: <span class="ts">"images/teams/10076.png"</span>
+  <span class="tp">}</span><span class="tp">,</span>
+  <span class="tk">"players"</span>: <span class="tp">[</span>
+    <span class="tp">{</span>
+      <span class="tk">"id"</span>: <span class="tn">510698</span><span class="tp">,</span>
+      <span class="tk">"name"</span>: <span class="ts">"Sebastián Driussi"</span><span class="tp">,</span>
+      <span class="tk">"birthDate"</span>: <span class="ts">"1996-02-09"</span><span class="tp">,</span>
+      <span class="tk">"primaryPosition"</span>: <span class="ts">"Striker"</span><span class="tp">,</span>
+      <span class="tk">"squadGroup"</span>: <span class="ts">"attackers"</span><span class="tp">,</span>
+      <span class="tk">"image"</span>: <span class="ts">"images/players/510698.png"</span><span class="tp">,</span>
+      <span class="tk">"…"</span>: <span class="ts">"…"</span>
+    <span class="tp">}</span>
+  <span class="tp">]</span>
+<span class="tp">}</span></code></pre></figure></div></article><article class="ep" id="ep-index"><div class="ep-head"><span class="m">GET</span><code class="path">/players.json</code><span class="chip wip">Por generar</span></div><h3>Buscar jugadores</h3><p>Índice liviano con todos los jugadores. Descargalo una vez y filtrá en tu aplicación por nombre, posición, equipo o liga.</p><div class="cols"><figure class="code"><figcaption><span>Petición</span><button type="button" class="copy" aria-label="Copiar petición"><svg class="ic ic-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="ic ic-ok" aria-hidden="true"><use href="#i-check"/></svg></button></figcaption><pre><code>curl <span class="base">https://ysavash777.github.io/fulbito-api</span>/players.json</code></pre></figure><figure class="code"><figcaption><span>Respuesta 200 (un registro)</span><button type="button" class="copy" aria-label="Copiar respuesta 200 (un registro)"><svg class="ic ic-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="ic ic-ok" aria-hidden="true"><use href="#i-check"/></svg></button></figcaption><pre><code><span class="tp">[</span>
+  <span class="tp">{</span>
+    <span class="tk">"id"</span>: <span class="tn">510698</span><span class="tp">,</span>
+    <span class="tk">"name"</span>: <span class="ts">"Sebastián Driussi"</span><span class="tp">,</span>
+    <span class="tk">"teamId"</span>: <span class="tn">10076</span><span class="tp">,</span>
+    <span class="tk">"league"</span>: <span class="ts">"ARG-Liga-Profesional"</span><span class="tp">,</span>
+    <span class="tk">"position"</span>: <span class="ts">"Striker"</span><span class="tp">,</span>
+    <span class="tk">"birthDate"</span>: <span class="ts">"1996-02-09"</span><span class="tp">,</span>
+    <span class="tk">"image"</span>: <span class="ts">"ARG-Liga-Profesional/images/players/510698.png"</span>
+  <span class="tp">}</span>
+<span class="tp">]</span></code></pre></figure></div></article><article class="ep" id="ep-player"><div class="ep-head"><span class="m">GET</span><code class="path">/players/{playerId}.json</code><span class="chip wip">Por generar</span></div><h3>Obtener un jugador</h3><p>Devuelve la ficha completa de un jugador: datos personales, posiciones, carrera, temporadas, traspasos, títulos y valor de mercado.</p><dl class="params"><div><dt><code>{playerId}</code></dt><dd>ID numérico del jugador.</dd></div></dl><div class="cols"><figure class="code"><figcaption><span>Petición</span><button type="button" class="copy" aria-label="Copiar petición"><svg class="ic ic-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="ic ic-ok" aria-hidden="true"><use href="#i-check"/></svg></button></figcaption><pre><code>curl <span class="base">https://ysavash777.github.io/fulbito-api</span>/players/510698.json</code></pre></figure><figure class="code"><figcaption><span>Respuesta 200 (abreviada)</span><button type="button" class="copy" aria-label="Copiar respuesta 200 (abreviada)"><svg class="ic ic-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="ic ic-ok" aria-hidden="true"><use href="#i-check"/></svg></button></figcaption><pre><code><span class="tp">{</span>
+  <span class="tk">"id"</span>: <span class="tn">510698</span><span class="tp">,</span>
+  <span class="tk">"name"</span>: <span class="ts">"Sebastián Driussi"</span><span class="tp">,</span>
+  <span class="tk">"slug"</span>: <span class="ts">"sebastian-driussi"</span><span class="tp">,</span>
+  <span class="tk">"birthDate"</span>: <span class="ts">"1996-02-09"</span><span class="tp">,</span>
+  <span class="tk">"gender"</span>: <span class="ts">"male"</span><span class="tp">,</span>
+  <span class="tk">"nationality"</span>: <span class="tp">{</span> <span class="tk">"name"</span>: <span class="ts">"Argentina"</span><span class="tp">,</span> <span class="tk">"code"</span>: <span class="ts">"ARG"</span><span class="tp">,</span> <span class="tk">"nationalTeamId"</span>: <span class="tn">6706</span> <span class="tp">}</span><span class="tp">,</span>
+  <span class="tk">"heightCm"</span>: <span class="tn">179</span><span class="tp">,</span>
+  <span class="tk">"weightKg"</span>: <span class="tn">80</span><span class="tp">,</span>
+  <span class="tk">"preferredFoot"</span>: <span class="ts">"both"</span><span class="tp">,</span>
+  <span class="tk">"squadGroup"</span>: <span class="ts">"attackers"</span><span class="tp">,</span>
+  <span class="tk">"primaryPosition"</span>: <span class="ts">"Striker"</span><span class="tp">,</span>
+  <span class="tk">"positions"</span>: <span class="tp">[</span>
+    <span class="tp">{</span> <span class="tk">"position"</span>: <span class="ts">"Striker"</span><span class="tp">,</span> <span class="tk">"short"</span>: <span class="ts">"ST"</span><span class="tp">,</span> <span class="tk">"occurrences"</span>: <span class="tn">24</span> <span class="tp">}</span>
+  <span class="tp">]</span><span class="tp">,</span>
+  <span class="tk">"image"</span>: <span class="ts">"images/players/510698.png"</span><span class="tp">,</span>
+  <span class="tk">"career"</span>: <span class="tp">[</span>
+    <span class="tp">{</span>
+      <span class="tk">"level"</span>: <span class="ts">"senior"</span><span class="tp">,</span>
+      <span class="tk">"teamId"</span>: <span class="tn">10076</span><span class="tp">,</span>
+      <span class="tk">"team"</span>: <span class="ts">"River Plate"</span><span class="tp">,</span>
+      <span class="tk">"from"</span>: <span class="ts">"2025-01-20"</span><span class="tp">,</span>
+      <span class="tk">"to"</span>: <span class="tb">null</span><span class="tp">,</span>
+      <span class="tk">"appearances"</span>: <span class="tn">67</span><span class="tp">,</span>
+      <span class="tk">"goals"</span>: <span class="tn">20</span><span class="tp">,</span>
+      <span class="tk">"assists"</span>: <span class="tn">2</span>
+    <span class="tp">}</span>
+  <span class="tp">]</span><span class="tp">,</span>
+  <span class="tk">"seasonStats"</span>: <span class="tp">[</span><span class="tp">…</span><span class="tp">]</span><span class="tp">,</span>
+  <span class="tk">"transfers"</span>: <span class="tp">[</span>
+    <span class="tp">{</span>
+      <span class="tk">"date"</span>: <span class="ts">"2025-01-17"</span><span class="tp">,</span>
+      <span class="tk">"from"</span>: <span class="ts">"Austin FC"</span><span class="tp">,</span>
+      <span class="tk">"to"</span>: <span class="ts">"River Plate"</span><span class="tp">,</span>
+      <span class="tk">"feeEur"</span>: <span class="tn">10000000</span><span class="tp">,</span>
+      <span class="tk">"loan"</span>: <span class="tb">false</span>
+    <span class="tp">}</span>
+  <span class="tp">]</span><span class="tp">,</span>
+  <span class="tk">"trophies"</span>: <span class="tp">[</span><span class="tp">…</span><span class="tp">]</span><span class="tp">,</span>
+  <span class="tk">"marketValueHistory"</span>: <span class="tp">[</span>
+    <span class="tp">{</span> <span class="tk">"date"</span>: <span class="ts">"2026-12-01"</span><span class="tp">,</span> <span class="tk">"eur"</span>: <span class="tn">2478162</span><span class="tp">,</span> <span class="tk">"teamId"</span>: <span class="tn">10076</span> <span class="tp">}</span>
+  <span class="tp">]</span><span class="tp">,</span>
+  <span class="tk">"updatedAt"</span>: <span class="ts">"2026-12-12"</span>
+<span class="tp">}</span></code></pre></figure></div></article><article class="ep" id="ep-photo"><div class="ep-head"><span class="m">GET</span><code class="path">/{league}/images/players/{playerId}.png</code><span class="chip ok">Disponible</span></div><h3>Foto de un jugador</h3><p>Devuelve la foto en PNG. Si el jugador no tiene foto, el campo image vale null y el archivo no existe (responde 404).</p><dl class="params"><div><dt><code>{playerId}</code></dt><dd>ID numérico del jugador.</dd></div></dl><div class="cols"><figure class="code"><figcaption><span>Petición</span><button type="button" class="copy" aria-label="Copiar petición"><svg class="ic ic-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="ic ic-ok" aria-hidden="true"><use href="#i-check"/></svg></button></figcaption><pre><code>curl -O <span class="base">https://ysavash777.github.io/fulbito-api</span>/ARG-Liga-Profesional/images/players/510698.png</code></pre></figure><figure class="code"><figcaption><span>Respuesta</span><button type="button" class="copy" aria-label="Copiar respuesta"><svg class="ic ic-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="ic ic-ok" aria-hidden="true"><use href="#i-check"/></svg></button></figcaption><pre><code>HTTP/1.1 200 OK
+Content-Type: image/png</code></pre></figure></div></article><article class="ep" id="ep-logo"><div class="ep-head"><span class="m">GET</span><code class="path">/{league}/images/teams/{teamId}.png</code><span class="chip ok">Disponible</span></div><h3>Logo de un equipo</h3><p>Devuelve el escudo en PNG. Todos los equipos tienen logo.</p><dl class="params"><div><dt><code>{teamId}</code></dt><dd>ID numérico del equipo.</dd></div></dl><div class="cols"><figure class="code"><figcaption><span>Petición</span><button type="button" class="copy" aria-label="Copiar petición"><svg class="ic ic-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="ic ic-ok" aria-hidden="true"><use href="#i-check"/></svg></button></figcaption><pre><code>curl -O <span class="base">https://ysavash777.github.io/fulbito-api</span>/ARG-Liga-Profesional/images/teams/10076.png</code></pre></figure><figure class="code"><figcaption><span>Respuesta</span><button type="button" class="copy" aria-label="Copiar respuesta"><svg class="ic ic-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="ic ic-ok" aria-hidden="true"><use href="#i-check"/></svg></button></figcaption><pre><code>HTTP/1.1 200 OK
+Content-Type: image/png</code></pre></figure></div></article></div>
+    </section>
+
+    <section id="esquema" class="sec">
+      <h2>Ficha de jugador</h2>
+      <p>Campos de cada jugador, igual en el archivo de equipo y en <code>/players/{playerId}.json</code>.</p>
+      <dl class="fields"><div class="f"><dt><code>id</code></dt><dd class="ty">number</dd><dd>ID único del jugador. Es la clave para cruzar datos.</dd></div><div class="f"><dt><code>name</code></dt><dd class="ty">string</dd><dd>Nombre completo.</dd></div><div class="f"><dt><code>slug</code></dt><dd class="ty">string</dd><dd>Nombre en minúsculas, sin tildes y con guiones.</dd></div><div class="f"><dt><code>birthDate</code></dt><dd class="ty">string</dd><dd>Fecha de nacimiento, formato AAAA-MM-DD.</dd></div><div class="f"><dt><code>gender</code></dt><dd class="ty">string</dd><dd>Género. Por ahora siempre male.</dd></div><div class="f"><dt><code>nationality</code></dt><dd class="ty">object</dd><dd>name, code (ISO de 3 letras) y nationalTeamId.</dd></div><div class="f"><dt><code>heightCm</code></dt><dd class="ty">number | null</dd><dd>Altura en centímetros.</dd></div><div class="f"><dt><code>weightKg</code></dt><dd class="ty">number | null</dd><dd>Peso en kilos.</dd></div><div class="f"><dt><code>preferredFoot</code></dt><dd class="ty">string | null</dd><dd>left, right o both.</dd></div><div class="f"><dt><code>squadGroup</code></dt><dd class="ty">string</dd><dd>keepers, defenders, midfielders o attackers.</dd></div><div class="f"><dt><code>primaryPosition</code></dt><dd class="ty">string</dd><dd>Posición principal, por ejemplo Striker.</dd></div><div class="f"><dt><code>positions</code></dt><dd class="ty">array</dd><dd>Posiciones jugadas, con cantidad de apariciones.</dd></div><div class="f"><dt><code>image</code></dt><dd class="ty">string | null</dd><dd>Ruta de la foto relativa a la carpeta de la liga. null si no tiene.</dd></div><div class="f"><dt><code>career</code></dt><dd class="ty">array</dd><dd>Pasos por equipo: fechas, partidos, goles y asistencias.</dd></div><div class="f"><dt><code>seasonStats</code></dt><dd class="ty">array</dd><dd>Una fila por temporada y equipo, con detalle por torneo.</dd></div><div class="f"><dt><code>transfers</code></dt><dd class="ty">array</dd><dd>Traspasos con fecha, origen, destino, importe en EUR y préstamo.</dd></div><div class="f"><dt><code>trophies</code></dt><dd class="ty">array</dd><dd>Títulos y subcampeonatos por torneo, con temporadas.</dd></div><div class="f"><dt><code>marketValueHistory</code></dt><dd class="ty">array</dd><dd>Valor de mercado en EUR a lo largo del tiempo.</dd></div><div class="f"><dt><code>updatedAt</code></dt><dd class="ty">string</dd><dd>Fecha en que se obtuvo el dato.</dd></div></dl>
+    </section>
+
+    <section id="convenciones" class="sec">
+      <h2>Convenciones</h2>
+      <ul class="rules">
+        <li><svg class="ic ic-rule" aria-hidden="true"><use href="#i-check"/></svg><p><strong>IDs numéricos.</strong> Los IDs de jugador y de equipo no cambian. Usalos como clave.</p></li>
+        <li><svg class="ic ic-rule" aria-hidden="true"><use href="#i-check"/></svg><p><strong>Fechas</strong> en formato AAAA-MM-DD. Los importes están en euros.</p></li>
+        <li><svg class="ic ic-rule" aria-hidden="true"><use href="#i-check"/></svg><p><strong>Valores null.</strong> Indican que el dato no está disponible. En partidos, goles, asistencias y vallas invictas, null puede significar también cero.</p></li>
+        <li><svg class="ic ic-rule" aria-hidden="true"><use href="#i-check"/></svg><p><strong>Imágenes.</strong> El campo image es una ruta relativa a la carpeta de la liga. Si vale null, el jugador no tiene foto.</p></li>
+        <li><svg class="ic ic-rule" aria-hidden="true"><use href="#i-check"/></svg><p><strong>Un jugador, varios equipos.</strong> Si cambió de club puede aparecer en más de un archivo de equipo. Deduplicá por id.</p></li>
+        <li><svg class="ic ic-rule" aria-hidden="true"><use href="#i-check"/></svg><p><strong>Textos en inglés.</strong> Posiciones, torneos y tipos de traspaso vienen en inglés.</p></li>
+        <li><svg class="ic ic-rule" aria-hidden="true"><use href="#i-check"/></svg><p><strong>Códigos HTTP.</strong> 200 si existe el archivo y 404 si no. No hay otros errores.</p></li>
+      </ul>
+    </section>
+
+    <section id="recetas" class="sec">
+      <h2>Ejemplos de uso</h2>
+      <h3 class="sub">Buscar un jugador por nombre</h3>
+      <figure class="code"><figcaption><span>JavaScript</span><button type="button" class="copy" aria-label="Copiar javascript"><svg class="ic ic-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="ic ic-ok" aria-hidden="true"><use href="#i-check"/></svg></button></figcaption><pre><code>const BASE = "<span class="base">https://ysavash777.github.io/fulbito-api</span>";
+const norm = s =&gt; s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+
+const players = await (await fetch(`${BASE}/players.json`)).json();
+const hits = players.filter(p =&gt; norm(p.name).includes(norm("driussi")));</code></pre></figure>
+      <h3 class="sub">Agrupar un plantel por posición</h3>
+      <figure class="code"><figcaption><span>JavaScript</span><button type="button" class="copy" aria-label="Copiar javascript"><svg class="ic ic-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="ic ic-ok" aria-hidden="true"><use href="#i-check"/></svg></button></figcaption><pre><code>const url = `${BASE}/ARG-Liga-Profesional/teams/10076-River-Plate.json`;
+const { team, players } = await (await fetch(url)).json();
+
+const byGroup = Object.groupBy(players, p =&gt; p.squadGroup);
+// { keepers: [...], defenders: [...], midfielders: [...], attackers: [...] }</code></pre></figure>
+      <h3 class="sub">Mostrar la foto con imagen de respaldo</h3>
+      <figure class="code"><figcaption><span>JavaScript</span><button type="button" class="copy" aria-label="Copiar javascript"><svg class="ic ic-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="ic ic-ok" aria-hidden="true"><use href="#i-check"/></svg></button></figcaption><pre><code>const league = "ARG-Liga-Profesional";
+const src = player.image
+  ? `${BASE}/${league}/${player.image}`
+  : "/img/sin-foto.png";</code></pre></figure>
+    </section>
+    <footer class="foot">fulbito-api · v1</footer>
+  </main>
+</div>
+<script>
+(function () {
+  var KEY = "api-docs-base-url";
+  var input = document.getElementById("base-input");
+  var bases = document.querySelectorAll(".base");
+
+  function applyBase(v) {
+    v = (v || "").trim().replace(/\/+$/, "") || "https://ysavash777.github.io/fulbito-api";
+    for (var i = 0; i < bases.length; i++) bases[i].textContent = v;
+  }
+  try {
+    var saved = localStorage.getItem(KEY);
+    if (saved) { input.value = saved; applyBase(saved); }
+  } catch (e) {}
+  input.addEventListener("input", function () {
+    applyBase(input.value);
+    try { localStorage.setItem(KEY, input.value); } catch (e) {}
+  });
+
+  // Copiar
+  document.addEventListener("click", function (ev) {
+    var btn = ev.target.closest(".copy");
+    if (!btn) return;
+    var text = btn.closest(".code").querySelector("pre").textContent;
+    var done = function () {
+      btn.classList.add("done");
+      setTimeout(function () { btn.classList.remove("done"); }, 1400);
+    };
+    try {
+      navigator.clipboard.writeText(text).then(done, function () {});
+    } catch (e) {}
+  });
+
+  // Sección activa en el menú
+  var links = {};
+  document.querySelectorAll(".nav a").forEach(function (a) { links[a.getAttribute("href").slice(1)] = a; });
+  var ids = Object.keys(links);
+  function setActive(id) {
+    ids.forEach(function (k) {
+      if (k === id) links[k].setAttribute("aria-current", "true");
+      else links[k].removeAttribute("aria-current");
+    });
+    var a = links[id];
+    if (a && a.scrollIntoView && window.matchMedia("(max-width: 900px)").matches) {
+      var nav = a.parentElement;
+      nav.scrollTo({ left: a.offsetLeft - 16, behavior: "smooth" });
+    }
+  }
+  setActive("resumen");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) setActive(e.target.id); });
+    }, { rootMargin: "-20% 0px -70% 0px" });
+    ids.forEach(function (id) { var el = document.getElementById(id); if (el) io.observe(el); });
+  }
+})();
+
+</script>
+</body>
+</html>
