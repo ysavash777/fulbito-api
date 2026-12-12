@@ -1,0 +1,5069 @@
+{
+  "team": {
+    "id": 1344071,
+    "name": "Argentino Monte Maíz",
+    "logo": "images/teams/1344071.png"
+  },
+  "players": [
+    {
+      "id": 1922408,
+      "name": "Alexis Bonet",
+      "slug": "alexis-bonet",
+      "birthDate": "1995-03-15",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": 184,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "keepers",
+      "primaryPosition": "keeper",
+      "positions": [
+        {
+          "position": "Keeper",
+          "short": "GK",
+          "occurrences": 1
+        }
+      ],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2022-01-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 133,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 89396,
+          "team": "Tigre",
+          "from": "2014-07-01",
+          "to": "2015-12-31",
+          "transferType": null,
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 29,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 28,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 23,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 23,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 33,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 32,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 31,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 31,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 17,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 17,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1924777,
+      "name": "Andrés Bovo",
+      "slug": "andres-bovo",
+      "birthDate": "2004-07-31",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "keepers",
+      "primaryPosition": "keeper",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2025-03-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1922399,
+      "name": "Dino Oliva",
+      "slug": "dino-oliva",
+      "birthDate": "1992-05-29",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "keepers",
+      "primaryPosition": "keeper",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2025-01-14",
+          "to": null,
+          "transferType": null,
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1524084,
+      "name": "Matías Vaccaneo",
+      "slug": "matias-vaccaneo",
+      "birthDate": "1995-06-12",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": 178,
+      "weightKg": 76,
+      "preferredFoot": "right",
+      "squadGroup": "keepers",
+      "primaryPosition": "keeper",
+      "positions": [
+        {
+          "position": "Keeper",
+          "short": "GK",
+          "occurrences": 1
+        }
+      ],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 581809,
+          "team": "Argentino de Merlo",
+          "from": "2024-01-01",
+          "to": "2025-12-31",
+          "transferType": "free transfer",
+          "appearances": 16,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10099,
+          "team": "Almagro",
+          "from": "2023-07-29",
+          "to": "2023-12-31",
+          "transferType": "free transfer",
+          "appearances": 2,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Club Atlético Sansinena Social y Deportivo",
+          "from": "2022-12-31",
+          "to": "2023-07-29",
+          "transferType": "free transfer",
+          "appearances": 3,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 837624,
+          "team": "CASD Camioneros",
+          "from": "2022-01-08",
+          "to": "2022-12-31",
+          "transferType": "free transfer",
+          "appearances": 4,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Club Atlético Sansinena Social y Deportivo",
+          "from": "2020-10-18",
+          "to": "2021-12-31",
+          "transferType": "free agent",
+          "appearances": 26,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 161732,
+          "team": "All Boys",
+          "from": "2016-01-01",
+          "to": "2019-06-30",
+          "transferType": null,
+          "appearances": 2,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 581809,
+          "team": "Argentino de Merlo",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 581809,
+          "team": "Argentino de Merlo",
+          "appearances": 15,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 15,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 10099,
+          "team": "Almagro",
+          "appearances": 2,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": -1,
+          "team": "Club Atlético Sansinena Social y Deportivo",
+          "appearances": 3,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 3,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": 837624,
+          "team": "CASD Camioneros",
+          "appearances": 4,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 4,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2021",
+          "teamId": -1,
+          "team": "Club Atlético Sansinena Social y Deportivo",
+          "appearances": 19,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 19,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2019/2020",
+          "teamId": -1,
+          "team": "Club Atlético Sansinena Social y Deportivo",
+          "appearances": 7,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 7,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2017/2018",
+          "teamId": 161732,
+          "team": "All Boys",
+          "appearances": 2,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1922403,
+      "name": "Dante Zona",
+      "slug": "dante-zona",
+      "birthDate": "2003-03-12",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "defenders",
+      "primaryPosition": "defender",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 21,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 1239548,
+          "team": "Ciudad de Bolívar",
+          "from": "2023-03-01",
+          "to": "2025-12-31",
+          "transferType": null,
+          "appearances": 13,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 21,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 21,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 1239548,
+          "team": "Ciudad de Bolívar",
+          "appearances": 5,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 5,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 1239548,
+          "team": "Ciudad de Bolívar",
+          "appearances": 7,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 7,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 1239548,
+          "team": "Ciudad de Bolívar",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1474349,
+      "name": "Facundo Rassol",
+      "slug": "facundo-rassol",
+      "birthDate": "1994-11-07",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "defenders",
+      "primaryPosition": "defender",
+      "positions": [
+        {
+          "position": "Center Back",
+          "short": "CB",
+          "occurrences": 1
+        }
+      ],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": "back from loan",
+          "appearances": 24,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 425967,
+          "team": "CA Defensores Unidos",
+          "from": "2025-01-01",
+          "to": "2025-12-31",
+          "transferType": "on loan",
+          "appearances": 20,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2022-01-01",
+          "to": "2024-12-31",
+          "transferType": null,
+          "appearances": 84,
+          "goals": 4,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 24,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 23,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 425967,
+          "team": "CA Defensores Unidos",
+          "appearances": 20,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 20,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 31,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 30,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 33,
+          "goals": 3,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 33,
+              "goals": 3,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 20,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 20,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1922404,
+      "name": "Franco Canavesio",
+      "slug": "franco-canavesio",
+      "birthDate": "1996-11-28",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "defenders",
+      "primaryPosition": "defender",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2025-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 7,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213541,
+          "team": "Douglas Haig",
+          "from": "2021-02-01",
+          "to": "2023-12-31",
+          "transferType": null,
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 7,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 7,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 207109,
+      "name": "Hugo Vera",
+      "slug": "hugo-vera",
+      "birthDate": "1991-01-01",
+      "gender": "male",
+      "nationality": {
+        "name": "Paraguay",
+        "code": "PAR",
+        "nationalTeamId": 6724
+      },
+      "heightCm": 187,
+      "weightKg": 75,
+      "preferredFoot": "right",
+      "squadGroup": "defenders",
+      "primaryPosition": "defender",
+      "positions": [
+        {
+          "position": "Center Back",
+          "short": "CB",
+          "occurrences": 1
+        }
+      ],
+      "image": "images/players/207109.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2022-12-31",
+          "to": null,
+          "transferType": null,
+          "appearances": 101,
+          "goals": 6,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10095,
+          "team": "Gimnasia Jujuy",
+          "from": "2022-01-14",
+          "to": "2022-12-31",
+          "transferType": "free transfer",
+          "appearances": 11,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10090,
+          "team": "Instituto",
+          "from": "2021-07-06",
+          "to": "2021-12-31",
+          "transferType": "free transfer",
+          "appearances": 12,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213596,
+          "team": "Central Córdoba de Santiago",
+          "from": "2013-08-17",
+          "to": "2021-06-30",
+          "transferType": "free transfer",
+          "appearances": 153,
+          "goals": 8,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 161733,
+          "team": "Ferro Carril Oeste",
+          "from": "2012-07-28",
+          "to": "2013-06-30",
+          "transferType": "free transfer",
+          "appearances": 11,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213596,
+          "team": "Central Córdoba de Santiago",
+          "from": "2011-08-01",
+          "to": "2012-06-30",
+          "transferType": "free transfer",
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 6619,
+          "team": "Olimpia",
+          "from": "2010-02-15",
+          "to": "2011-07-30",
+          "transferType": null,
+          "appearances": 4,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 27,
+          "goals": 4,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 26,
+              "goals": 4,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 25,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 6.11,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 6.11
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 24,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 27,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 26,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 22,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 22,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": 10095,
+          "team": "Gimnasia Jujuy",
+          "appearances": 11,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 11,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2021",
+          "teamId": 10090,
+          "team": "Instituto",
+          "appearances": 12,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 6.93,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 12,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 6.93
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2020/2021",
+          "teamId": 213596,
+          "team": "Central Córdoba de Santiago",
+          "appearances": 5,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 112,
+              "league": "Liga Profesional",
+              "appearances": 4,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2019/2020",
+          "teamId": 213596,
+          "team": "Central Córdoba de Santiago",
+          "appearances": 9,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 6.07,
+          "tournaments": [
+            {
+              "leagueId": 112,
+              "league": "Liga Profesional",
+              "appearances": 7,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 6.07
+            },
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2018/2019",
+          "teamId": 213596,
+          "team": "Central Córdoba de Santiago",
+          "appearances": 29,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 25,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 4,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2017/2018",
+          "teamId": 213596,
+          "team": "Central Córdoba de Santiago",
+          "appearances": 19,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 18,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2016/2017",
+          "teamId": 213596,
+          "team": "Central Córdoba de Santiago",
+          "appearances": 40,
+          "goals": 3,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 40,
+              "goals": 3,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2014/2015",
+          "teamId": 213596,
+          "team": "Central Córdoba de Santiago",
+          "appearances": 26,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 5,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 21,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2013/2014",
+          "teamId": 213596,
+          "team": "Central Córdoba de Santiago",
+          "appearances": 25,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 3,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 22,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2012/2013",
+          "teamId": 161733,
+          "team": "Ferro Carril Oeste",
+          "appearances": 11,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 11,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2011/2012",
+          "teamId": 213596,
+          "team": "Central Córdoba de Santiago",
+          "appearances": null,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": null,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2010",
+          "teamId": 6619,
+          "team": "Olimpia",
+          "appearances": 4,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 199,
+              "league": "Division Profesional",
+              "appearances": 4,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [
+        {
+          "team": "Central Córdoba de Santiago",
+          "teamId": 213596,
+          "tournament": "Torneo Federal A",
+          "won": [
+            "2017/2018"
+          ],
+          "runnerUp": []
+        }
+      ],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1756875,
+      "name": "Iván Amaya",
+      "slug": "ivan-amaya",
+      "birthDate": "1998-06-26",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "defenders",
+      "primaryPosition": "defender",
+      "positions": [
+        {
+          "position": "Right Back",
+          "short": "RB",
+          "occurrences": 1
+        }
+      ],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2022-01-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 95,
+          "goals": 1,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 23,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 22,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 24,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 5.22,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 5.22
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 23,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 3,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 3,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 26,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 26,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 19,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 19,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1922402,
+      "name": "Jeremias Emery",
+      "slug": "jeremias-emery",
+      "birthDate": "2003-12-13",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "defenders",
+      "primaryPosition": "defender",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2024-01-15",
+          "to": null,
+          "transferType": null,
+          "appearances": 2,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 903378,
+      "name": "Matías Barbero",
+      "slug": "matias-barbero",
+      "birthDate": "1997-07-14",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "defenders",
+      "primaryPosition": "defender",
+      "positions": [
+        {
+          "position": "Left Back",
+          "short": "LB",
+          "occurrences": 1
+        }
+      ],
+      "image": "images/players/903378.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2025-01-14",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 42,
+          "goals": 3,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213603,
+          "team": "CA Defensores de Belgrano",
+          "from": "2024-01-07",
+          "to": "2024-12-05",
+          "transferType": "free transfer",
+          "appearances": 13,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2022-12-31",
+          "to": "2024-01-06",
+          "transferType": "free transfer",
+          "appearances": 33,
+          "goals": 2,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213541,
+          "team": "Douglas Haig",
+          "from": "2022-01-03",
+          "to": "2022-12-31",
+          "transferType": "free transfer",
+          "appearances": 26,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213597,
+          "team": "Central Norte",
+          "from": "2021-03-21",
+          "to": "2021-12-31",
+          "transferType": "free transfer",
+          "appearances": 14,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213588,
+          "team": "Juventud Unida Universitario",
+          "from": "2020-01-20",
+          "to": "2021-01-31",
+          "transferType": "free transfer",
+          "appearances": 6,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213593,
+          "team": "Sportivo Belgrano",
+          "from": "2017-01-01",
+          "to": "2019-12-31",
+          "transferType": null,
+          "appearances": 34,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 13,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 12,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 29,
+          "goals": 3,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 6.22,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 6.22
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 28,
+              "goals": 3,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 213603,
+          "team": "CA Defensores de Belgrano",
+          "appearances": 13,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 13,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 33,
+          "goals": 2,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 33,
+              "goals": 2,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": 213541,
+          "team": "Douglas Haig",
+          "appearances": 26,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 26,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2021",
+          "teamId": 213597,
+          "team": "Central Norte",
+          "appearances": 14,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 14,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2019/2020",
+          "teamId": 213588,
+          "team": "Juventud Unida Universitario",
+          "appearances": 6,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 6,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2019/2020",
+          "teamId": 213593,
+          "team": "Sportivo Belgrano",
+          "appearances": 4,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 4,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2019",
+          "teamId": 213593,
+          "team": "Sportivo Belgrano",
+          "appearances": 2,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2018/2019",
+          "teamId": 213593,
+          "team": "Sportivo Belgrano",
+          "appearances": 16,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 16,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2018",
+          "teamId": 213593,
+          "team": "Sportivo Belgrano",
+          "appearances": 3,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 3,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2017/2018",
+          "teamId": 213593,
+          "team": "Sportivo Belgrano",
+          "appearances": 8,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 8,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2016/2017",
+          "teamId": 213593,
+          "team": "Sportivo Belgrano",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1922410,
+      "name": "Pedro Hourdegaigt Bin",
+      "slug": "pedro-hourdegaigt-bin",
+      "birthDate": "2005-04-28",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "defenders",
+      "primaryPosition": "defender",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 19,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 19,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 18,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1937574,
+      "name": "Ulises Ragona",
+      "slug": "ulises-ragona",
+      "birthDate": "2003-10-17",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "defenders",
+      "primaryPosition": "defender",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2025-01-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 22,
+          "goals": 1,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 12,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 12,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 10,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 10,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1922411,
+      "name": "Benjamín Salera",
+      "slug": "benjamin-salera",
+      "birthDate": "2005-12-19",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2025-08-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 1,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1922409,
+      "name": "Dalmiro Lukievicz",
+      "slug": "dalmiro-lukievicz",
+      "birthDate": "2004-01-03",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [
+        {
+          "position": "Right Winger",
+          "short": "RW",
+          "occurrences": 1
+        }
+      ],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 6,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Club Social y Deportivo Sol de Mayo",
+          "from": "2025-01-01",
+          "to": "2025-12-31",
+          "transferType": null,
+          "appearances": 14,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 6,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 5,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": -1,
+          "team": "Club Social y Deportivo Sol de Mayo",
+          "appearances": 14,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 14,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1656631,
+      "name": "Elián Coronas",
+      "slug": "elian-coronas",
+      "birthDate": "2000-04-30",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": 170,
+      "weightKg": 61,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [
+        {
+          "position": "Right Back",
+          "short": "RB",
+          "occurrences": 1
+        }
+      ],
+      "image": "images/players/1656631.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2022-01-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 128,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213542,
+          "team": "Guillermo Brown",
+          "from": "2019-03-22",
+          "to": "2021-12-31",
+          "transferType": null,
+          "appearances": 2,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 23,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 22,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 19,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 6.58,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 6.58
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 18,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 30,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 29,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 26,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 26,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 30,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 30,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2020/2021",
+          "teamId": 213542,
+          "team": "Guillermo Brown",
+          "appearances": 2,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1367228,
+      "name": "Gabriel Sarmiento",
+      "slug": "gabriel-sarmiento",
+      "birthDate": "1998-03-18",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [
+        {
+          "position": "Left Winger",
+          "short": "LW",
+          "occurrences": 1
+        }
+      ],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2024-01-23",
+          "to": null,
+          "transferType": null,
+          "appearances": 80,
+          "goals": 5,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Club Social y Deportivo Juventud Unida de Gualeguaychú",
+          "from": "2023-10-13",
+          "to": "2023-12-31",
+          "transferType": null,
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 622756,
+          "team": "Sportivo Las Parejas",
+          "from": "2022-12-31",
+          "to": "2023-10-12",
+          "transferType": "free transfer",
+          "appearances": 13,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Club Atlético Sansinena Social y Deportivo",
+          "from": "2022-01-01",
+          "to": "2022-12-31",
+          "transferType": null,
+          "appearances": 27,
+          "goals": 5,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 28,
+          "goals": 2,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 27,
+              "goals": 2,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 25,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 24,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 27,
+          "goals": 3,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 27,
+              "goals": 3,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 622756,
+          "team": "Sportivo Las Parejas",
+          "appearances": 13,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 13,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": -1,
+          "team": "Club Atlético Sansinena Social y Deportivo",
+          "appearances": 27,
+          "goals": 5,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 27,
+              "goals": 5,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1922406,
+      "name": "Ignacio Blangetti",
+      "slug": "ignacio-blangetti",
+      "birthDate": "2004-08-31",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [
+        {
+          "position": "Central Midfielder",
+          "short": "CM",
+          "occurrences": 1
+        }
+      ],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2026-02-03",
+          "to": null,
+          "transferType": null,
+          "appearances": 29,
+          "goals": 6,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 29,
+          "goals": 6,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 28,
+              "goals": 6,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1937585,
+      "name": "Jonatan Pierucci",
+      "slug": "jonatan-pierucci",
+      "birthDate": "2006-01-31",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": null,
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1922400,
+      "name": "Juan Dignani",
+      "slug": "juan-dignani",
+      "birthDate": "2002-02-08",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [],
+      "image": "images/players/1922400.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 10,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 10,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 9,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 809788,
+      "name": "Leonardo López",
+      "slug": "leonardo-lopez",
+      "birthDate": "1987-07-30",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": 178,
+      "weightKg": null,
+      "preferredFoot": "right",
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [
+        {
+          "position": "Central Midfielder",
+          "short": "CM",
+          "occurrences": 1
+        }
+      ],
+      "image": "images/players/809788.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2025-01-21",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 56,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10097,
+          "team": "Los Andes",
+          "from": "2024-01-01",
+          "to": "2024-12-31",
+          "transferType": "free transfer",
+          "appearances": 41,
+          "goals": 3,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10091,
+          "team": "Nueva Chicago",
+          "from": "2022-08-14",
+          "to": "2023-12-31",
+          "transferType": null,
+          "appearances": 31,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10095,
+          "team": "Gimnasia Jujuy",
+          "from": "2022-02-07",
+          "to": "2022-08-14",
+          "transferType": "free transfer",
+          "appearances": 11,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213550,
+          "team": "Villa Mitre",
+          "from": "2021-03-05",
+          "to": "2021-12-31",
+          "transferType": "free transfer",
+          "appearances": 29,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 568706,
+          "team": "Deportivo Madryn",
+          "from": "2020-10-09",
+          "to": "2021-01-31",
+          "transferType": "free transfer",
+          "appearances": 8,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213593,
+          "team": "Sportivo Belgrano",
+          "from": "2019-08-05",
+          "to": "2020-06-30",
+          "transferType": "free transfer",
+          "appearances": 17,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213550,
+          "team": "Villa Mitre",
+          "from": "2016-07-01",
+          "to": "2019-06-30",
+          "transferType": "free transfer",
+          "appearances": 69,
+          "goals": 2,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Club Argentino Peñarol",
+          "from": "2016-01-01",
+          "to": "2016-06-30",
+          "transferType": "free transfer",
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 719912,
+          "team": "Atlético Güemes",
+          "from": "2015-01-01",
+          "to": "2015-12-31",
+          "transferType": "free transfer",
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Club Unión Aconquija",
+          "from": "2013-07-01",
+          "to": "2014-12-31",
+          "transferType": null,
+          "appearances": 5,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 29,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 28,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 27,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 6.14,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 6.14
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 26,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 10097,
+          "team": "Los Andes",
+          "appearances": 41,
+          "goals": 3,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 40,
+              "goals": 3,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 10091,
+          "team": "Nueva Chicago",
+          "appearances": 23,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 7.28,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 23,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 7.28
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": 10091,
+          "team": "Nueva Chicago",
+          "appearances": 8,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 8,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": 10095,
+          "team": "Gimnasia Jujuy",
+          "appearances": 11,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 10,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2021",
+          "teamId": 213550,
+          "team": "Villa Mitre",
+          "appearances": 28,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 28,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2020",
+          "teamId": 213550,
+          "team": "Villa Mitre",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 6.33,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 6.33
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2019/2020",
+          "teamId": 568706,
+          "team": "Deportivo Madryn",
+          "appearances": 8,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 8,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2020",
+          "teamId": 213593,
+          "team": "Sportivo Belgrano",
+          "appearances": 2,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 6.33,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 6.33
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2019/2020",
+          "teamId": 213593,
+          "team": "Sportivo Belgrano",
+          "appearances": 15,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 15,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2019",
+          "teamId": 213550,
+          "team": "Villa Mitre",
+          "appearances": 2,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 2,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2018/2019",
+          "teamId": 213550,
+          "team": "Villa Mitre",
+          "appearances": 24,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 24,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2018",
+          "teamId": 213550,
+          "team": "Villa Mitre",
+          "appearances": 2,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2017/2018",
+          "teamId": 213550,
+          "team": "Villa Mitre",
+          "appearances": 18,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 18,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2016/2017",
+          "teamId": 213550,
+          "team": "Villa Mitre",
+          "appearances": 23,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 23,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2014/2015",
+          "teamId": -1,
+          "team": "Club Unión Aconquija",
+          "appearances": 3,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2013/2014",
+          "teamId": -1,
+          "team": "Club Unión Aconquija",
+          "appearances": 2,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1924778,
+      "name": "Lucas Rainero",
+      "slug": "lucas-rainero",
+      "birthDate": "2005-07-18",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2024-01-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 6,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 6,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 6,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1678789,
+      "name": "Mateo Romero",
+      "slug": "mateo-romero",
+      "birthDate": "2003-03-09",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 27,
+          "goals": 2,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213531,
+          "team": "Temperley",
+          "from": "2025-01-01",
+          "to": "2025-12-31",
+          "transferType": "free transfer",
+          "appearances": 3,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Club Mutual Crucero del Norte",
+          "from": "2024-01-01",
+          "to": "2024-12-31",
+          "transferType": null,
+          "appearances": 23,
+          "goals": 1,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 27,
+          "goals": 2,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 26,
+              "goals": 2,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 213531,
+          "team": "Temperley",
+          "appearances": 3,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 3,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": -1,
+          "team": "Club Mutual Crucero del Norte",
+          "appearances": 23,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 23,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 818139,
+      "name": "Nicolás Fassino",
+      "slug": "nicolas-fassino",
+      "birthDate": "1991-11-29",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": 175,
+      "weightKg": 78,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2024-07-02",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 18,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 719916,
+          "team": "Defensores de Pronunciamiento",
+          "from": "2024-01-01",
+          "to": "2024-07-01",
+          "transferType": "free transfer",
+          "appearances": 11,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Club Mutual Crucero del Norte",
+          "from": "2022-12-31",
+          "to": "2023-12-31",
+          "transferType": "free transfer",
+          "appearances": 18,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 622756,
+          "team": "Sportivo Las Parejas",
+          "from": "2022-07-01",
+          "to": "2022-12-31",
+          "transferType": null,
+          "appearances": 13,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Club Atlético Sansinena Social y Deportivo",
+          "from": "2022-01-01",
+          "to": "2022-07-01",
+          "transferType": null,
+          "appearances": 7,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213592,
+          "team": "Racing de Córdoba",
+          "from": "2020-11-05",
+          "to": "2021-12-31",
+          "transferType": "free transfer",
+          "appearances": 20,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Club Mutual Crucero del Norte",
+          "from": "2019-07-03",
+          "to": "2020-06-30",
+          "transferType": "free agent",
+          "appearances": 20,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Club Sportivo Patria",
+          "from": "2017-07-01",
+          "to": "2018-06-30",
+          "transferType": "free transfer",
+          "appearances": 25,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 354496,
+          "team": "CA Alvarado",
+          "from": "2016-07-26",
+          "to": "2017-06-30",
+          "transferType": "free transfer",
+          "appearances": 22,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Atlético Club San Martín de Mendoza",
+          "from": "2016-01-27",
+          "to": "2016-06-30",
+          "transferType": "free transfer",
+          "appearances": 2,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 203830,
+          "team": "Santamarina",
+          "from": "2015-01-15",
+          "to": "2015-12-31",
+          "transferType": "free transfer",
+          "appearances": 24,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Club Sportivo Patria",
+          "from": "2014-07-01",
+          "to": "2014-12-31",
+          "transferType": "free transfer",
+          "appearances": 17,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213593,
+          "team": "Sportivo Belgrano",
+          "from": "2012-07-01",
+          "to": "2014-06-30",
+          "transferType": null,
+          "appearances": 45,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 6,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 5,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 12,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 12,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 719916,
+          "team": "Defensores de Pronunciamiento",
+          "appearances": 11,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 11,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": -1,
+          "team": "Club Mutual Crucero del Norte",
+          "appearances": 18,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 18,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": 622756,
+          "team": "Sportivo Las Parejas",
+          "appearances": 13,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 13,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": -1,
+          "team": "Club Atlético Sansinena Social y Deportivo",
+          "appearances": 7,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 7,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2021",
+          "teamId": 213592,
+          "team": "Racing de Córdoba",
+          "appearances": 20,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 20,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2020",
+          "teamId": -1,
+          "team": "Club Mutual Crucero del Norte",
+          "appearances": 2,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2019/2020",
+          "teamId": -1,
+          "team": "Club Mutual Crucero del Norte",
+          "appearances": 18,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 18,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2018",
+          "teamId": -1,
+          "team": "Club Sportivo Patria",
+          "appearances": 2,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2017/2018",
+          "teamId": -1,
+          "team": "Club Sportivo Patria",
+          "appearances": 23,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 23,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2017",
+          "teamId": 354496,
+          "team": "CA Alvarado",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2016/2017",
+          "teamId": 354496,
+          "team": "CA Alvarado",
+          "appearances": 21,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 21,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2016",
+          "teamId": -1,
+          "team": "Atlético Club San Martín de Mendoza",
+          "appearances": 2,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2015",
+          "teamId": 203830,
+          "team": "Santamarina",
+          "appearances": 24,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 24,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2014/2015",
+          "teamId": -1,
+          "team": "Club Sportivo Patria",
+          "appearances": 17,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 17,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2013/2014",
+          "teamId": 213593,
+          "team": "Sportivo Belgrano",
+          "appearances": 24,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 24,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2012/2013",
+          "teamId": 213593,
+          "team": "Sportivo Belgrano",
+          "appearances": 21,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 19,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1641199,
+      "name": "Ramiro Lasserre",
+      "slug": "ramiro-lasserre",
+      "birthDate": "2003-06-10",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [
+        {
+          "position": "Central Midfielder",
+          "short": "CM",
+          "occurrences": 1
+        }
+      ],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2023-10-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 80,
+          "goals": 10,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 29,
+          "goals": 3,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 28,
+              "goals": 3,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 24,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 23,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 26,
+          "goals": 6,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 26,
+              "goals": 6,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1924779,
+      "name": "Sergio González",
+      "slug": "sergio-gonzalez",
+      "birthDate": "2006-10-27",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2026-02-03",
+          "to": null,
+          "transferType": null,
+          "appearances": 23,
+          "goals": 1,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 23,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 23,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1922405,
+      "name": "Bautista Priotto",
+      "slug": "bautista-priotto",
+      "birthDate": "2008-05-21",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "attackers",
+      "primaryPosition": "forward",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2026-02-03",
+          "to": null,
+          "transferType": null,
+          "appearances": 3,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 3,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 3,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1934815,
+      "name": "Gabriel Piatti",
+      "slug": "gabriel-piatti",
+      "birthDate": "2002-11-15",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "attackers",
+      "primaryPosition": "forward",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2024-01-01",
+          "to": null,
+          "transferType": null,
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1922407,
+      "name": "Germán Crespo",
+      "slug": "german-crespo",
+      "birthDate": "2006-01-30",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "attackers",
+      "primaryPosition": "forward",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 3,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 3,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 3,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1772723,
+      "name": "Jorge Tejada",
+      "slug": "jorge-tejada",
+      "birthDate": "2004-06-01",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "attackers",
+      "primaryPosition": "forward",
+      "positions": [
+        {
+          "position": "Striker",
+          "short": "ST",
+          "occurrences": 1
+        }
+      ],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2024-07-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 46,
+          "goals": 10,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 27,
+          "goals": 7,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 26,
+              "goals": 7,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 16,
+          "goals": 3,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 16,
+              "goals": 3,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 3,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 3,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1934814,
+      "name": "Juan Tomadoni",
+      "slug": "juan-tomadoni",
+      "birthDate": "2004-01-10",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": 179,
+      "weightKg": 71,
+      "preferredFoot": "right",
+      "squadGroup": "attackers",
+      "primaryPosition": "forward",
+      "positions": [],
+      "image": "images/players/1934814.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 20,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213593,
+          "team": "Sportivo Belgrano",
+          "from": "2025-01-01",
+          "to": "2025-12-31",
+          "transferType": "free transfer",
+          "appearances": 3,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10201,
+          "team": "Newell's Old Boys",
+          "from": "2021-02-01",
+          "to": "2021-02-01",
+          "transferType": null,
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213593,
+          "team": "Sportivo Belgrano",
+          "from": "2020-01-01",
+          "to": "2021-01-31",
+          "transferType": null,
+          "appearances": 1,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 20,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 20,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 213593,
+          "team": "Sportivo Belgrano",
+          "appearances": 3,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 3,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2019/2020",
+          "teamId": 213593,
+          "team": "Sportivo Belgrano",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1922401,
+      "name": "Santiago Landi",
+      "slug": "santiago-landi",
+      "birthDate": "2004-08-25",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "attackers",
+      "primaryPosition": "forward",
+      "positions": [],
+      "image": "images/players/1922401.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 18,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10093,
+          "team": "Chacarita Juniors",
+          "from": "2025-01-01",
+          "to": "2025-12-31",
+          "transferType": null,
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1344071,
+          "team": "Argentino Monte Maíz",
+          "appearances": 18,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 17,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    }
+  ]
+}

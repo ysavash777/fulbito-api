@@ -1,0 +1,7730 @@
+{
+  "team": {
+    "id": 213527,
+    "name": "Deportivo Armenio",
+    "logo": "images/teams/213527.png"
+  },
+  "players": [
+    {
+      "id": 1937657,
+      "name": "Juan Domínguez",
+      "slug": "juan-dominguez",
+      "birthDate": "1992-02-17",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "keepers",
+      "primaryPosition": "keeper",
+      "positions": [],
+      "image": "images/players/1937657.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 19,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213529,
+          "team": "Acassuso",
+          "from": "2025-01-01",
+          "to": "2025-12-31",
+          "transferType": "free transfer",
+          "appearances": 28,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 298634,
+          "team": "Sacachispas FC",
+          "from": "2024-01-01",
+          "to": "2024-12-31",
+          "transferType": "free transfer",
+          "appearances": 18,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Atlético Vega Real FC",
+          "from": "2022-01-18",
+          "to": "2023-12-31",
+          "transferType": "free transfer",
+          "appearances": 2,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 343356,
+          "team": "CD Real Sociedad",
+          "from": "2021-01-01",
+          "to": "2022-01-01",
+          "transferType": null,
+          "appearances": 1,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213525,
+          "team": "Atlanta",
+          "from": "2011-07-01",
+          "to": "2014-12-31",
+          "transferType": null,
+          "appearances": 2,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 19,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 19,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 213529,
+          "team": "Acassuso",
+          "appearances": 28,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 28,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 298634,
+          "team": "Sacachispas FC",
+          "appearances": 18,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 18,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": -1,
+          "team": "Atlético Vega Real FC",
+          "appearances": 2,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Concacaf League",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2020/2021",
+          "teamId": 343356,
+          "team": "CD Real Sociedad",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Liga Nacional",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2014",
+          "teamId": 213525,
+          "team": "Atlanta",
+          "appearances": 2,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1945348,
+      "name": "Juan Rodríguez",
+      "slug": "juan-rodriguez",
+      "birthDate": "2004-02-23",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "keepers",
+      "primaryPosition": "keeper",
+      "positions": [
+        {
+          "position": "Keeper",
+          "short": "GK",
+          "occurrences": 1
+        }
+      ],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 7,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 357262,
+          "team": "Granada B",
+          "from": "2023-10-01",
+          "to": "2023-12-31",
+          "transferType": null,
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 7,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 6,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1762909,
+      "name": "Nahuel Nistal",
+      "slug": "nahuel-nistal",
+      "birthDate": "2003-08-30",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "keepers",
+      "primaryPosition": "keeper",
+      "positions": [
+        {
+          "position": "Keeper",
+          "short": "GK",
+          "occurrences": 1
+        }
+      ],
+      "image": "images/players/1762909.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2022-01-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 28,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 22,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 22,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 5,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 5.47,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 5.47
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 4,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1762904,
+      "name": "Cristian Rodríguez",
+      "slug": "cristian-rodriguez",
+      "birthDate": "2004-01-30",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "defenders",
+      "primaryPosition": "defender",
+      "positions": [
+        {
+          "position": "Right Back",
+          "short": "RB",
+          "occurrences": 1
+        }
+      ],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2023-03-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 47,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 6,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 5,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 18,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 17,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 22,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 22,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1434949,
+      "name": "Elián Ávalos",
+      "slug": "elian-avalos",
+      "birthDate": "2002-07-09",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": 172,
+      "weightKg": 68,
+      "preferredFoot": null,
+      "squadGroup": "defenders",
+      "primaryPosition": "defender",
+      "positions": [],
+      "image": "images/players/1434949.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2025-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 31,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 425968,
+          "team": "CD UAI Urquiza",
+          "from": "2024-01-01",
+          "to": "2024-12-31",
+          "transferType": "free transfer",
+          "appearances": 19,
+          "goals": 2,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10093,
+          "team": "Chacarita Juniors",
+          "from": "2022-12-21",
+          "to": "2023-12-31",
+          "transferType": "free transfer",
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10083,
+          "team": "San Lorenzo",
+          "from": "2021-04-01",
+          "to": "2021-06-30",
+          "transferType": null,
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 20,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 20,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 11,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 10,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 425968,
+          "team": "CD UAI Urquiza",
+          "appearances": 19,
+          "goals": 2,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 19,
+              "goals": 2,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1373892,
+      "name": "Federico Marchesin",
+      "slug": "federico-marchesin",
+      "birthDate": "2000-03-20",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": 186,
+      "weightKg": 85,
+      "preferredFoot": "right",
+      "squadGroup": "defenders",
+      "primaryPosition": "defender",
+      "positions": [
+        {
+          "position": "Center Back",
+          "short": "CB",
+          "occurrences": 1
+        }
+      ],
+      "image": "images/players/1373892.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 25,
+          "goals": 2,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 425967,
+          "team": "CA Defensores Unidos",
+          "from": "2025-06-05",
+          "to": "2025-12-31",
+          "transferType": null,
+          "appearances": 16,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 7796,
+          "team": "Defensor Sporting",
+          "from": "2025-01-02",
+          "to": "2025-06-05",
+          "transferType": "free transfer",
+          "appearances": 4,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213535,
+          "team": "Colegiales",
+          "from": "2022-12-31",
+          "to": "2024-12-31",
+          "transferType": "free transfer",
+          "appearances": 48,
+          "goals": 2,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Club Social y Deportivo Juventud Unida de Gualeguaychú",
+          "from": "2022-01-01",
+          "to": "2022-12-31",
+          "transferType": null,
+          "appearances": 18,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 25,
+          "goals": 2,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 25,
+              "goals": 2,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 425967,
+          "team": "CA Defensores Unidos",
+          "appearances": 16,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 16,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 7796,
+          "team": "Defensor Sporting",
+          "appearances": 4,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 161,
+              "league": "Liga AUF Uruguaya",
+              "appearances": 3,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "leagueId": 45,
+              "league": "Copa Libertadores",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 213535,
+          "team": "Colegiales",
+          "appearances": 36,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 36,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 213535,
+          "team": "Colegiales",
+          "appearances": 12,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 11,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": -1,
+          "team": "Club Social y Deportivo Juventud Unida de Gualeguaychú",
+          "appearances": 18,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 18,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [
+        {
+          "date": "2026-01-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-02-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-03-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-04-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-05-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-06-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-07-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-08-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-09-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-10-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-11-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-12-01",
+          "eur": 50000,
+          "teamId": 213527
+        }
+      ],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1411042,
+      "name": "Franco Almanza",
+      "slug": "franco-almanza",
+      "birthDate": "2000-10-01",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "defenders",
+      "primaryPosition": "defender",
+      "positions": [
+        {
+          "position": "Defensive Midfielder",
+          "short": "DM",
+          "occurrences": 1
+        }
+      ],
+      "image": "images/players/1411042.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2026-06-01",
+          "to": null,
+          "transferType": "back from loan",
+          "appearances": 24,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 207874,
+          "team": "Almirante Brown",
+          "from": "2026-01-01",
+          "to": "2026-05-31",
+          "transferType": "on loan",
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2022-01-01",
+          "to": "2025-12-31",
+          "transferType": "free transfer",
+          "appearances": 94,
+          "goals": 5,
+          "assists": 1
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "CDyS Juventud Unida de San Miguel",
+          "from": "2021-07-01",
+          "to": "2021-12-31",
+          "transferType": null,
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 24,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 24,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 40,
+          "goals": 2,
+          "assists": 1,
+          "cleanSheets": null,
+          "rating": 7.66,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 2,
+              "goals": null,
+              "assists": 1,
+              "cleanSheets": null,
+              "rating": 7.66
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 38,
+              "goals": 2,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 11,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 11,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 31,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 30,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 12,
+          "goals": 2,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 12,
+              "goals": 2,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1470997,
+      "name": "Iván Cardozo",
+      "slug": "ivan-cardozo",
+      "birthDate": "2001-04-22",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "defenders",
+      "primaryPosition": "defender",
+      "positions": [
+        {
+          "position": "Center Back",
+          "short": "CB",
+          "occurrences": 1
+        }
+      ],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2025-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 70,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10093,
+          "team": "Chacarita Juniors",
+          "from": "2021-10-22",
+          "to": "2024-12-31",
+          "transferType": null,
+          "appearances": 4,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 33,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 32,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 37,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 6.66,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 6.66
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 35,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 10093,
+          "team": "Chacarita Juniors",
+          "appearances": 4,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 4,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [
+        {
+          "date": "2024-01-31",
+          "eur": 261379,
+          "teamId": 10093
+        },
+        {
+          "date": "2024-02-29",
+          "eur": 258591,
+          "teamId": 10093
+        },
+        {
+          "date": "2024-03-31",
+          "eur": 258591,
+          "teamId": 10093
+        },
+        {
+          "date": "2024-04-30",
+          "eur": 258591,
+          "teamId": 10093
+        },
+        {
+          "date": "2024-05-31",
+          "eur": 242319,
+          "teamId": 10093
+        },
+        {
+          "date": "2024-06-30",
+          "eur": 261762,
+          "teamId": 10093
+        },
+        {
+          "date": "2024-07-31",
+          "eur": 261762,
+          "teamId": 10093
+        },
+        {
+          "date": "2024-08-31",
+          "eur": 258974,
+          "teamId": 10093
+        },
+        {
+          "date": "2024-09-30",
+          "eur": 258974,
+          "teamId": 10093
+        },
+        {
+          "date": "2024-10-31",
+          "eur": 258974,
+          "teamId": 10093
+        },
+        {
+          "date": "2024-11-30",
+          "eur": 261762,
+          "teamId": 10093
+        },
+        {
+          "date": "2024-12-31",
+          "eur": 209410,
+          "teamId": 213527
+        },
+        {
+          "date": "2025-01-30",
+          "eur": 167867,
+          "teamId": 213527
+        },
+        {
+          "date": "2025-02-27",
+          "eur": 167867,
+          "teamId": 213527
+        },
+        {
+          "date": "2025-03-30",
+          "eur": 167867,
+          "teamId": 213527
+        },
+        {
+          "date": "2025-04-30",
+          "eur": 167867,
+          "teamId": 213527
+        },
+        {
+          "date": "2025-05-31",
+          "eur": 167867,
+          "teamId": 213527
+        },
+        {
+          "date": "2025-07-01",
+          "eur": 167867,
+          "teamId": 213527
+        },
+        {
+          "date": "2025-08-01",
+          "eur": 167867,
+          "teamId": 213527
+        },
+        {
+          "date": "2025-09-01",
+          "eur": 167867,
+          "teamId": 213527
+        },
+        {
+          "date": "2025-10-01",
+          "eur": 167867,
+          "teamId": 213527
+        },
+        {
+          "date": "2025-11-01",
+          "eur": 167867,
+          "teamId": 213527
+        },
+        {
+          "date": "2025-12-01",
+          "eur": 166893,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-01-01",
+          "eur": 166893,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-02-01",
+          "eur": 167799,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-03-01",
+          "eur": 167799,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-04-01",
+          "eur": 167799,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-05-01",
+          "eur": 167799,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-06-01",
+          "eur": 167799,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-07-01",
+          "eur": 167799,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-08-01",
+          "eur": 167799,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-09-01",
+          "eur": 167799,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-10-01",
+          "eur": 167799,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-11-01",
+          "eur": 167799,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-12-01",
+          "eur": 167799,
+          "teamId": 213527
+        }
+      ],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1762867,
+      "name": "Julián Echeverría",
+      "slug": "julian-echeverria",
+      "birthDate": "2004-01-18",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "defenders",
+      "primaryPosition": "defender",
+      "positions": [
+        {
+          "position": "Center Back",
+          "short": "CB",
+          "occurrences": 1
+        }
+      ],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 37,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2025-01-01",
+          "to": "2025-12-31",
+          "transferType": null,
+          "appearances": 18,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 37,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 36,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 18,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 6.28,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 6.28
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 17,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1378717,
+      "name": "Nahuel Troxler",
+      "slug": "nahuel-troxler",
+      "birthDate": "1997-12-19",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": "right",
+      "squadGroup": "defenders",
+      "primaryPosition": "defender",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2024-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 74,
+          "goals": 4,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 581802,
+          "team": "Dock Sud",
+          "from": "2021-02-10",
+          "to": "2023-12-31",
+          "transferType": "free transfer",
+          "appearances": 28,
+          "goals": 2,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 298633,
+          "team": "Excursionistas",
+          "from": "2019-07-10",
+          "to": "2020-12-31",
+          "transferType": "free transfer",
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 581802,
+          "team": "Dock Sud",
+          "from": "2018-01-01",
+          "to": "2019-06-30",
+          "transferType": "free agent",
+          "appearances": 1,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10098,
+          "team": "Arsenal Sarandi",
+          "from": "2016-07-01",
+          "to": "2016-07-31",
+          "transferType": null,
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 5,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 5,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 33,
+          "goals": 3,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 32,
+              "goals": 3,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 36,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 36,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 581802,
+          "team": "Dock Sud",
+          "appearances": 14,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 14,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": 581802,
+          "team": "Dock Sud",
+          "appearances": 13,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 12,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2020",
+          "teamId": 581802,
+          "team": "Dock Sud",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 6.02,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 6.02
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2019",
+          "teamId": 581802,
+          "team": "Dock Sud",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 2452309,
+      "name": "Román Joel Charquero",
+      "slug": "roman-joel-charquero",
+      "birthDate": "2008-12-10",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "defenders",
+      "primaryPosition": "defender",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2026-08-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 1,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1437338,
+      "name": "Benjamín Ortíz",
+      "slug": "benjamin-ortiz",
+      "birthDate": "2003-08-05",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [
+        {
+          "position": "Central Midfielder",
+          "short": "CM",
+          "occurrences": 1
+        }
+      ],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 568727,
+          "team": "Gimnasia Mendoza",
+          "from": "2027-01-01",
+          "to": null,
+          "transferType": "back from loan",
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2026-01-19",
+          "to": "2026-12-31",
+          "transferType": "on loan",
+          "appearances": 42,
+          "goals": 2,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 568727,
+          "team": "Gimnasia Mendoza",
+          "from": "2026-01-01",
+          "to": "2026-01-18",
+          "transferType": "back from loan",
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 425967,
+          "team": "CA Defensores Unidos",
+          "from": "2025-06-05",
+          "to": "2025-12-31",
+          "transferType": "on loan",
+          "appearances": 17,
+          "goals": null,
+          "assists": 1
+        },
+        {
+          "level": "senior",
+          "teamId": 568727,
+          "team": "Gimnasia Mendoza",
+          "from": "2024-07-19",
+          "to": "2025-06-05",
+          "transferType": "back from loan",
+          "appearances": 1,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 6254,
+          "team": "Cúcuta",
+          "from": "2024-01-18",
+          "to": "2024-07-18",
+          "transferType": "on loan",
+          "appearances": 15,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 568727,
+          "team": "Gimnasia Mendoza",
+          "from": "2022-01-01",
+          "to": "2023-12-31",
+          "transferType": null,
+          "appearances": 15,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 42,
+          "goals": 2,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 41,
+              "goals": 2,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 425967,
+          "team": "CA Defensores Unidos",
+          "appearances": 17,
+          "goals": null,
+          "assists": 1,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 17,
+              "goals": null,
+              "assists": 1,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 568727,
+          "team": "Gimnasia Mendoza",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 6254,
+          "team": "Cúcuta",
+          "appearances": 15,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9125,
+              "league": "Primera B",
+              "appearances": 13,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "leagueId": 9490,
+              "league": "Copa Colombia",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 568727,
+          "team": "Gimnasia Mendoza",
+          "appearances": 14,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 13,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": 568727,
+          "team": "Gimnasia Mendoza",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [
+        {
+          "date": "2022-12-31",
+          "eur": 120000,
+          "teamId": 568727
+        },
+        {
+          "date": "2023-01-31",
+          "eur": 120000,
+          "teamId": 568727
+        },
+        {
+          "date": "2023-02-28",
+          "eur": 120000,
+          "teamId": 568727
+        },
+        {
+          "date": "2023-03-31",
+          "eur": 120000,
+          "teamId": 568727
+        },
+        {
+          "date": "2023-04-30",
+          "eur": 120000,
+          "teamId": 568727
+        },
+        {
+          "date": "2023-05-31",
+          "eur": 130000,
+          "teamId": 568727
+        },
+        {
+          "date": "2023-06-30",
+          "eur": 140000,
+          "teamId": 568727
+        },
+        {
+          "date": "2023-07-31",
+          "eur": 120000,
+          "teamId": 568727
+        },
+        {
+          "date": "2023-09-01",
+          "eur": 140000,
+          "teamId": 568727
+        },
+        {
+          "date": "2023-09-30",
+          "eur": 120000,
+          "teamId": 568727
+        },
+        {
+          "date": "2023-10-31",
+          "eur": 100000,
+          "teamId": 568727
+        },
+        {
+          "date": "2023-11-30",
+          "eur": 130000,
+          "teamId": 568727
+        },
+        {
+          "date": "2023-12-31",
+          "eur": 160000,
+          "teamId": 6254
+        },
+        {
+          "date": "2024-01-31",
+          "eur": 190000,
+          "teamId": 6254
+        },
+        {
+          "date": "2024-02-29",
+          "eur": 228000,
+          "teamId": 6254
+        },
+        {
+          "date": "2024-03-31",
+          "eur": 273600,
+          "teamId": 6254
+        },
+        {
+          "date": "2024-04-30",
+          "eur": 328320,
+          "teamId": 6254
+        },
+        {
+          "date": "2024-05-31",
+          "eur": 393984,
+          "teamId": 6254
+        },
+        {
+          "date": "2024-06-30",
+          "eur": 400584,
+          "teamId": 6254
+        },
+        {
+          "date": "2024-07-31",
+          "eur": 393997,
+          "teamId": 568727
+        },
+        {
+          "date": "2024-08-31",
+          "eur": 393997,
+          "teamId": 568727
+        },
+        {
+          "date": "2024-09-30",
+          "eur": 393997,
+          "teamId": 568727
+        },
+        {
+          "date": "2024-10-31",
+          "eur": 393997,
+          "teamId": 568727
+        },
+        {
+          "date": "2024-11-30",
+          "eur": 393431,
+          "teamId": 568727
+        },
+        {
+          "date": "2024-12-31",
+          "eur": 352768,
+          "teamId": 568727
+        },
+        {
+          "date": "2025-01-30",
+          "eur": 351542,
+          "teamId": 568727
+        },
+        {
+          "date": "2025-02-27",
+          "eur": 351542,
+          "teamId": 568727
+        },
+        {
+          "date": "2025-03-30",
+          "eur": 351542,
+          "teamId": 568727
+        },
+        {
+          "date": "2025-04-30",
+          "eur": 311628,
+          "teamId": 568727
+        },
+        {
+          "date": "2025-05-31",
+          "eur": 322671,
+          "teamId": 425967
+        },
+        {
+          "date": "2025-07-01",
+          "eur": 322671,
+          "teamId": 425967
+        },
+        {
+          "date": "2025-08-01",
+          "eur": 322671,
+          "teamId": 425967
+        },
+        {
+          "date": "2025-09-01",
+          "eur": 300036,
+          "teamId": 425967
+        },
+        {
+          "date": "2025-10-01",
+          "eur": 290961,
+          "teamId": 425967
+        },
+        {
+          "date": "2025-11-01",
+          "eur": 290961,
+          "teamId": 425967
+        },
+        {
+          "date": "2025-12-01",
+          "eur": 290961,
+          "teamId": 425967
+        },
+        {
+          "date": "2026-01-01",
+          "eur": 127816,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-02-01",
+          "eur": 127816,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-03-01",
+          "eur": 127816,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-04-01",
+          "eur": 127816,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-05-01",
+          "eur": 127816,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-06-01",
+          "eur": 127816,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-07-01",
+          "eur": 127816,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-08-01",
+          "eur": 127816,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-09-01",
+          "eur": 96972,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-10-01",
+          "eur": 116415,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-11-01",
+          "eur": 116415,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-12-01",
+          "eur": 116415,
+          "teamId": 213527
+        }
+      ],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1529717,
+      "name": "Cristian Gómez",
+      "slug": "cristian-gomez",
+      "birthDate": "2004-04-09",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2023-02-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 25,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 17,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 17,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 2,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 6,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 6,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1658752,
+      "name": "Diego Barrionuevo",
+      "slug": "diego-barrionuevo",
+      "birthDate": "2003-11-14",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [
+        {
+          "position": "Left Winger",
+          "short": "LW",
+          "occurrences": 1
+        }
+      ],
+      "image": "images/players/1658752.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2024-06-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 103,
+          "goals": 7,
+          "assists": 1
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 40,
+          "goals": 4,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 39,
+              "goals": 4,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 41,
+          "goals": null,
+          "assists": 1,
+          "cleanSheets": null,
+          "rating": 6.26,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 2,
+              "goals": null,
+              "assists": 1,
+              "cleanSheets": null,
+              "rating": 6.26
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 39,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 22,
+          "goals": 3,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 22,
+              "goals": 3,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 2244217,
+      "name": "Elías Aguirre",
+      "slug": "elias-aguirre",
+      "birthDate": "2009-02-20",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2026-06-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 5,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 5,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 5,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 922861,
+      "name": "Facundo Tello",
+      "slug": "facundo-tello",
+      "birthDate": "1993-11-02",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": 179,
+      "weightKg": 77,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [
+        {
+          "position": "Defensive Midfielder",
+          "short": "DM",
+          "occurrences": 1
+        }
+      ],
+      "image": "images/players/922861.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 45,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213522,
+          "team": "San Telmo",
+          "from": "2025-01-01",
+          "to": "2025-12-31",
+          "transferType": "free transfer",
+          "appearances": 23,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213588,
+          "team": "Juventud Unida Universitario",
+          "from": "2024-01-01",
+          "to": "2024-12-31",
+          "transferType": "free transfer",
+          "appearances": 21,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Atlético Club San Martín de Mendoza",
+          "from": "2023-01-01",
+          "to": "2023-12-31",
+          "transferType": "free transfer",
+          "appearances": 29,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Club Sportivo Peñarol",
+          "from": "2020-10-30",
+          "to": "2021-01-31",
+          "transferType": "free transfer",
+          "appearances": 1,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Club Mutual Crucero del Norte",
+          "from": "2019-07-03",
+          "to": "2020-06-30",
+          "transferType": "free transfer",
+          "appearances": 12,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Asociación Cultural y Deportiva Altos Hornos Zapla",
+          "from": "2017-07-01",
+          "to": "2019-06-30",
+          "transferType": "free transfer",
+          "appearances": 46,
+          "goals": 2,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213592,
+          "team": "Racing de Córdoba",
+          "from": "2016-01-01",
+          "to": "2017-06-30",
+          "transferType": "free transfer",
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Club Atlético Maronese",
+          "from": "2015-07-01",
+          "to": "2015-12-31",
+          "transferType": "free transfer",
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "CA Aeronáutico Biblioteca y Mutual Sarmiento",
+          "from": "2013-07-27",
+          "to": "2015-06-30",
+          "transferType": "free transfer",
+          "appearances": 1,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213592,
+          "team": "Racing de Córdoba",
+          "from": "2011-07-01",
+          "to": "2013-06-30",
+          "transferType": null,
+          "appearances": 1,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 45,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 44,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 213522,
+          "team": "San Telmo",
+          "appearances": 23,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 22,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 213588,
+          "team": "Juventud Unida Universitario",
+          "appearances": 21,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 19,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": -1,
+          "team": "Atlético Club San Martín de Mendoza",
+          "appearances": 29,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 29,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2019/2020",
+          "teamId": -1,
+          "team": "Club Sportivo Peñarol",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2020",
+          "teamId": -1,
+          "team": "Club Mutual Crucero del Norte",
+          "appearances": 2,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2019/2020",
+          "teamId": -1,
+          "team": "Club Mutual Crucero del Norte",
+          "appearances": 10,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 10,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2019",
+          "teamId": -1,
+          "team": "Asociación Cultural y Deportiva Altos Hornos Zapla",
+          "appearances": 3,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 3,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2018/2019",
+          "teamId": -1,
+          "team": "Asociación Cultural y Deportiva Altos Hornos Zapla",
+          "appearances": 19,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 19,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2018",
+          "teamId": -1,
+          "team": "Asociación Cultural y Deportiva Altos Hornos Zapla",
+          "appearances": 2,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2017/2018",
+          "teamId": -1,
+          "team": "Asociación Cultural y Deportiva Altos Hornos Zapla",
+          "appearances": 22,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 22,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2013/2014",
+          "teamId": -1,
+          "team": "CA Aeronáutico Biblioteca y Mutual Sarmiento",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2012/2013",
+          "teamId": 213592,
+          "team": "Racing de Córdoba",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1523235,
+      "name": "Federico Motta",
+      "slug": "federico-motta",
+      "birthDate": "1993-10-13",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": 178,
+      "weightKg": 73,
+      "preferredFoot": "left",
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [],
+      "image": "images/players/1523235.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2024-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 62,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 203830,
+          "team": "Santamarina",
+          "from": "2023-06-15",
+          "to": "2023-12-31",
+          "transferType": null,
+          "appearances": 19,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Resistencia SC",
+          "from": "2023-01-09",
+          "to": "2023-06-15",
+          "transferType": "free transfer",
+          "appearances": 7,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 581802,
+          "team": "Dock Sud",
+          "from": "2021-02-13",
+          "to": "2022-12-31",
+          "transferType": "free transfer",
+          "appearances": 23,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 276510,
+          "team": "Lamadrid",
+          "from": "2020-12-01",
+          "to": "2020-12-31",
+          "transferType": "free transfer",
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 581806,
+          "team": "Berazategui",
+          "from": "2017-07-01",
+          "to": "2020-06-30",
+          "transferType": null,
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 29,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 27,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 33,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 33,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 203830,
+          "team": "Santamarina",
+          "appearances": 19,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 19,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": -1,
+          "team": "Resistencia SC",
+          "appearances": 7,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 199,
+              "league": "Division Profesional",
+              "appearances": 7,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": 581802,
+          "team": "Dock Sud",
+          "appearances": 23,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 23,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [
+        {
+          "date": "2022-11-30",
+          "eur": 250000,
+          "teamId": 581802
+        },
+        {
+          "date": "2022-12-31",
+          "eur": 250000,
+          "teamId": -1
+        },
+        {
+          "date": "2023-01-31",
+          "eur": 250000,
+          "teamId": -1
+        },
+        {
+          "date": "2023-02-28",
+          "eur": 250000,
+          "teamId": -1
+        },
+        {
+          "date": "2023-03-31",
+          "eur": 250000,
+          "teamId": -1
+        },
+        {
+          "date": "2023-04-30",
+          "eur": 250000,
+          "teamId": -1
+        },
+        {
+          "date": "2023-05-31",
+          "eur": 250000,
+          "teamId": 203830
+        },
+        {
+          "date": "2023-06-30",
+          "eur": 250000,
+          "teamId": 203830
+        },
+        {
+          "date": "2023-07-31",
+          "eur": 250000,
+          "teamId": 203830
+        },
+        {
+          "date": "2023-09-01",
+          "eur": 250000,
+          "teamId": 203830
+        },
+        {
+          "date": "2023-09-30",
+          "eur": 250000,
+          "teamId": 203830
+        },
+        {
+          "date": "2023-10-31",
+          "eur": 190000,
+          "teamId": 203830
+        },
+        {
+          "date": "2023-11-30",
+          "eur": 200000,
+          "teamId": 203830
+        },
+        {
+          "date": "2023-12-31",
+          "eur": 210000,
+          "teamId": 213527
+        },
+        {
+          "date": "2024-01-31",
+          "eur": 150000,
+          "teamId": 213527
+        },
+        {
+          "date": "2024-02-29",
+          "eur": 120000,
+          "teamId": 213527
+        },
+        {
+          "date": "2024-03-31",
+          "eur": 96000,
+          "teamId": 213527
+        },
+        {
+          "date": "2024-04-30",
+          "eur": 76800,
+          "teamId": 213527
+        },
+        {
+          "date": "2024-05-31",
+          "eur": 61440,
+          "teamId": 213527
+        },
+        {
+          "date": "2024-06-30",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2024-07-31",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2024-08-31",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2024-09-30",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2024-10-31",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2024-11-30",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2024-12-31",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2025-01-30",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2025-02-27",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2025-03-30",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2025-04-30",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2025-05-31",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2025-07-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2025-08-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2025-09-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2025-10-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2025-11-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2025-12-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-01-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-02-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-03-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-04-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-05-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-06-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-07-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-08-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-09-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-10-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-11-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-12-01",
+          "eur": 50000,
+          "teamId": 213527
+        }
+      ],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1437156,
+      "name": "Franco Vega",
+      "slug": "franco-vega",
+      "birthDate": "2001-09-09",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": 179,
+      "weightKg": 65,
+      "preferredFoot": "right",
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [
+        {
+          "position": "Left Winger",
+          "short": "LW",
+          "occurrences": 1
+        }
+      ],
+      "image": "images/players/1437156.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 9,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 354496,
+          "team": "CA Alvarado",
+          "from": "2025-01-01",
+          "to": "2025-12-31",
+          "transferType": "on loan",
+          "appearances": 1,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 4056,
+          "team": "Huachipato",
+          "from": "2024-01-01",
+          "to": "2024-12-31",
+          "transferType": "on loan",
+          "appearances": 4,
+          "goals": 2,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10098,
+          "team": "Arsenal Sarandi",
+          "from": "2023-02-03",
+          "to": "2023-12-31",
+          "transferType": "on loan",
+          "appearances": 14,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10079,
+          "team": "Vélez Sarsfield",
+          "from": "2023-01-01",
+          "to": "2023-02-03",
+          "transferType": null,
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 9,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 9,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 354496,
+          "team": "CA Alvarado",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 4056,
+          "team": "Huachipato",
+          "appearances": 4,
+          "goals": 2,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 7.3,
+          "tournaments": [
+            {
+              "leagueId": 9091,
+              "league": "Copa Chile",
+              "appearances": 4,
+              "goals": 2,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 7.3
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 10098,
+          "team": "Arsenal Sarandi",
+          "appearances": 14,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 6.54,
+          "tournaments": [
+            {
+              "leagueId": 112,
+              "league": "Liga Profesional",
+              "appearances": 13,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 6.54
+            },
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [
+        {
+          "date": "2025-01-17",
+          "fromId": 10079,
+          "from": "Vélez Sarsfield",
+          "toId": 354496,
+          "to": "CA Alvarado",
+          "feeEur": null,
+          "loan": false
+        },
+        {
+          "date": "2024-01-01",
+          "fromId": 10079,
+          "from": "Vélez Sarsfield",
+          "toId": 4056,
+          "to": "Huachipato",
+          "feeEur": null,
+          "loan": true
+        },
+        {
+          "date": "2023-02-02",
+          "fromId": 10079,
+          "from": "Vélez Sarsfield",
+          "toId": 10098,
+          "to": "Arsenal Sarandi",
+          "feeEur": null,
+          "loan": true
+        }
+      ],
+      "trophies": [],
+      "marketValueHistory": [
+        {
+          "date": "2023-03-31",
+          "eur": 120000,
+          "teamId": 10098
+        },
+        {
+          "date": "2023-04-30",
+          "eur": 130000,
+          "teamId": 10098
+        },
+        {
+          "date": "2023-05-31",
+          "eur": 140000,
+          "teamId": 10098
+        },
+        {
+          "date": "2023-06-30",
+          "eur": 260000,
+          "teamId": 10098
+        },
+        {
+          "date": "2023-07-31",
+          "eur": 240000,
+          "teamId": 10098
+        },
+        {
+          "date": "2023-09-01",
+          "eur": 240000,
+          "teamId": 10098
+        },
+        {
+          "date": "2023-09-30",
+          "eur": 220000,
+          "teamId": 10098
+        },
+        {
+          "date": "2023-10-31",
+          "eur": 190000,
+          "teamId": 10098
+        },
+        {
+          "date": "2023-11-30",
+          "eur": 170000,
+          "teamId": 10098
+        },
+        {
+          "date": "2023-12-31",
+          "eur": 170000,
+          "teamId": 4056
+        },
+        {
+          "date": "2024-01-31",
+          "eur": 210000,
+          "teamId": 4056
+        },
+        {
+          "date": "2024-02-29",
+          "eur": 252000,
+          "teamId": 4056
+        },
+        {
+          "date": "2024-03-31",
+          "eur": 302400,
+          "teamId": 4056
+        },
+        {
+          "date": "2024-04-30",
+          "eur": 347262,
+          "teamId": 4056
+        },
+        {
+          "date": "2024-05-31",
+          "eur": 347262,
+          "teamId": 4056
+        },
+        {
+          "date": "2024-06-30",
+          "eur": 347262,
+          "teamId": 4056
+        },
+        {
+          "date": "2024-07-31",
+          "eur": 347262,
+          "teamId": 4056
+        },
+        {
+          "date": "2024-08-31",
+          "eur": 347262,
+          "teamId": 4056
+        },
+        {
+          "date": "2024-09-30",
+          "eur": 347262,
+          "teamId": 4056
+        },
+        {
+          "date": "2024-10-31",
+          "eur": 335373,
+          "teamId": 4056
+        },
+        {
+          "date": "2024-11-30",
+          "eur": 335373,
+          "teamId": 4056
+        },
+        {
+          "date": "2024-12-31",
+          "eur": 335373,
+          "teamId": 354496
+        },
+        {
+          "date": "2025-01-30",
+          "eur": 335373,
+          "teamId": 354496
+        },
+        {
+          "date": "2025-02-27",
+          "eur": 335373,
+          "teamId": 354496
+        },
+        {
+          "date": "2025-03-30",
+          "eur": 335373,
+          "teamId": 354496
+        },
+        {
+          "date": "2025-04-30",
+          "eur": 335373,
+          "teamId": 354496
+        },
+        {
+          "date": "2025-05-31",
+          "eur": 335373,
+          "teamId": 354496
+        },
+        {
+          "date": "2025-07-01",
+          "eur": 335373,
+          "teamId": 354496
+        },
+        {
+          "date": "2025-08-01",
+          "eur": 335373,
+          "teamId": 354496
+        },
+        {
+          "date": "2025-09-01",
+          "eur": 335373,
+          "teamId": 354496
+        },
+        {
+          "date": "2025-10-01",
+          "eur": 335373,
+          "teamId": 354496
+        },
+        {
+          "date": "2025-11-01",
+          "eur": 335373,
+          "teamId": 354496
+        },
+        {
+          "date": "2025-12-01",
+          "eur": 335373,
+          "teamId": 354496
+        },
+        {
+          "date": "2026-01-01",
+          "eur": 100896,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-02-01",
+          "eur": 100896,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-03-01",
+          "eur": 100896,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-04-01",
+          "eur": 100896,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-05-01",
+          "eur": 99922,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-06-01",
+          "eur": 100828,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-07-01",
+          "eur": 100828,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-08-01",
+          "eur": 100828,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-09-01",
+          "eur": 100828,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-10-01",
+          "eur": 100828,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-11-01",
+          "eur": 100828,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-12-01",
+          "eur": 100828,
+          "teamId": 213527
+        }
+      ],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 2452327,
+      "name": "Lautaro Elián Giménez",
+      "slug": "lautaro-elian-gimenez",
+      "birthDate": "2006-05-11",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2026-07-01",
+          "to": null,
+          "transferType": null,
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 2164849,
+      "name": "Lorenzo Pellegrino",
+      "slug": "lorenzo-pellegrino",
+      "birthDate": "2005-05-18",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2026-07-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 16,
+          "goals": 3,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 16,
+          "goals": 3,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 16,
+              "goals": 3,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1994732,
+      "name": "Mateo Balceda",
+      "slug": "mateo-balceda",
+      "birthDate": "2009-03-25",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2026-05-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 3,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 3,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 3,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1448080,
+      "name": "Nicolás Mosca",
+      "slug": "nicolas-mosca",
+      "birthDate": "2003-06-27",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [
+        {
+          "position": "Left Back",
+          "short": "LB",
+          "occurrences": 1
+        }
+      ],
+      "image": "images/players/1448080.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 41,
+          "goals": null,
+          "assists": 1
+        },
+        {
+          "level": "senior",
+          "teamId": 298633,
+          "team": "Excursionistas",
+          "from": "2025-01-01",
+          "to": "2025-12-31",
+          "transferType": "free transfer",
+          "appearances": 21,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213525,
+          "team": "Atlanta",
+          "from": "2022-06-19",
+          "to": "2024-12-31",
+          "transferType": null,
+          "appearances": 28,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 41,
+          "goals": null,
+          "assists": 1,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": 1,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 40,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 298633,
+          "team": "Excursionistas",
+          "appearances": 21,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 5.66,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 5.66
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 19,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 213525,
+          "team": "Atlanta",
+          "appearances": 8,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 8,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 213525,
+          "team": "Atlanta",
+          "appearances": 19,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 19,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": 213525,
+          "team": "Atlanta",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [
+        {
+          "date": "2022-11-30",
+          "eur": 100000,
+          "teamId": 213525
+        },
+        {
+          "date": "2022-12-31",
+          "eur": 100000,
+          "teamId": 213525
+        },
+        {
+          "date": "2023-01-31",
+          "eur": 100000,
+          "teamId": 213525
+        },
+        {
+          "date": "2023-02-28",
+          "eur": 100000,
+          "teamId": 213525
+        },
+        {
+          "date": "2023-03-31",
+          "eur": 100000,
+          "teamId": 213525
+        },
+        {
+          "date": "2023-04-30",
+          "eur": 100000,
+          "teamId": 213525
+        },
+        {
+          "date": "2023-05-31",
+          "eur": 100000,
+          "teamId": 213525
+        },
+        {
+          "date": "2023-06-30",
+          "eur": 100000,
+          "teamId": 213525
+        },
+        {
+          "date": "2023-07-31",
+          "eur": 100000,
+          "teamId": 213525
+        },
+        {
+          "date": "2023-09-01",
+          "eur": 130000,
+          "teamId": 213525
+        },
+        {
+          "date": "2023-09-30",
+          "eur": 120000,
+          "teamId": 213525
+        },
+        {
+          "date": "2023-10-31",
+          "eur": 120000,
+          "teamId": 213525
+        },
+        {
+          "date": "2023-11-30",
+          "eur": 110000,
+          "teamId": 213525
+        },
+        {
+          "date": "2023-12-31",
+          "eur": 140000,
+          "teamId": 213525
+        },
+        {
+          "date": "2024-01-31",
+          "eur": 170000,
+          "teamId": 213525
+        },
+        {
+          "date": "2024-02-29",
+          "eur": 204000,
+          "teamId": 213525
+        },
+        {
+          "date": "2024-03-31",
+          "eur": 244800,
+          "teamId": 213525
+        },
+        {
+          "date": "2024-04-30",
+          "eur": 293760,
+          "teamId": 213525
+        },
+        {
+          "date": "2024-05-31",
+          "eur": 352512,
+          "teamId": 213525
+        },
+        {
+          "date": "2024-06-30",
+          "eur": 373606,
+          "teamId": 213525
+        },
+        {
+          "date": "2024-07-31",
+          "eur": 340448,
+          "teamId": 213525
+        },
+        {
+          "date": "2024-08-31",
+          "eur": 340448,
+          "teamId": 213525
+        },
+        {
+          "date": "2024-09-30",
+          "eur": 340448,
+          "teamId": 213525
+        },
+        {
+          "date": "2024-10-31",
+          "eur": 339882,
+          "teamId": 213525
+        },
+        {
+          "date": "2024-11-30",
+          "eur": 407859,
+          "teamId": 213525
+        },
+        {
+          "date": "2024-12-31",
+          "eur": 411162,
+          "teamId": 298633
+        },
+        {
+          "date": "2025-01-30",
+          "eur": 411162,
+          "teamId": 298633
+        },
+        {
+          "date": "2025-02-27",
+          "eur": 411162,
+          "teamId": 298633
+        },
+        {
+          "date": "2025-03-30",
+          "eur": 405646,
+          "teamId": 298633
+        },
+        {
+          "date": "2025-04-30",
+          "eur": 405646,
+          "teamId": 298633
+        },
+        {
+          "date": "2025-05-31",
+          "eur": 405646,
+          "teamId": 298633
+        },
+        {
+          "date": "2025-07-01",
+          "eur": 393472,
+          "teamId": 298633
+        },
+        {
+          "date": "2025-08-01",
+          "eur": 383011,
+          "teamId": 298633
+        },
+        {
+          "date": "2025-09-01",
+          "eur": 373936,
+          "teamId": 298633
+        },
+        {
+          "date": "2025-10-01",
+          "eur": 373936,
+          "teamId": 298633
+        },
+        {
+          "date": "2025-11-01",
+          "eur": 373936,
+          "teamId": 298633
+        },
+        {
+          "date": "2025-12-01",
+          "eur": 367495,
+          "teamId": 298633
+        },
+        {
+          "date": "2026-01-01",
+          "eur": 196126,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-02-01",
+          "eur": 196126,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-03-01",
+          "eur": 196126,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-04-01",
+          "eur": 196126,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-05-01",
+          "eur": 196126,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-06-01",
+          "eur": 196126,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-07-01",
+          "eur": 196126,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-08-01",
+          "eur": 165282,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-09-01",
+          "eur": 184725,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-10-01",
+          "eur": 184725,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-11-01",
+          "eur": 184725,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-12-01",
+          "eur": 184725,
+          "teamId": 213527
+        }
+      ],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1038772,
+      "name": "Nicolás Sánchez",
+      "slug": "nicolas-sanchez",
+      "birthDate": "1997-05-27",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": "left",
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [
+        {
+          "position": "Striker",
+          "short": "ST",
+          "occurrences": 1
+        }
+      ],
+      "image": "images/players/1038772.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213592,
+          "team": "Racing de Córdoba",
+          "from": "2024-01-01",
+          "to": "2025-12-31",
+          "transferType": "free transfer",
+          "appearances": 49,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2020-08-24",
+          "to": "2023-12-31",
+          "transferType": "free transfer",
+          "appearances": 91,
+          "goals": 4,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 161732,
+          "team": "All Boys",
+          "from": "2018-07-01",
+          "to": "2020-06-30",
+          "transferType": null,
+          "appearances": 30,
+          "goals": 1,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 213592,
+          "team": "Racing de Córdoba",
+          "appearances": 17,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 17,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 213592,
+          "team": "Racing de Córdoba",
+          "appearances": 32,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 7.57,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 32,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 7.57
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 33,
+          "goals": 4,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 32,
+              "goals": 4,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 27,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 27,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2021",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 29,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 29,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2019/2020",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 2,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2019/2020",
+          "teamId": 161732,
+          "team": "All Boys",
+          "appearances": 2,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2018/2019",
+          "teamId": 161732,
+          "team": "All Boys",
+          "appearances": 28,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 28,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [
+        {
+          "date": "2018-12-31",
+          "eur": 50000,
+          "teamId": 161732
+        },
+        {
+          "date": "2019-06-30",
+          "eur": 90000,
+          "teamId": 161732
+        },
+        {
+          "date": "2019-12-31",
+          "eur": 120000,
+          "teamId": 161732
+        },
+        {
+          "date": "2020-06-30",
+          "eur": 120000,
+          "teamId": 213527
+        },
+        {
+          "date": "2020-12-31",
+          "eur": 120000,
+          "teamId": 213527
+        },
+        {
+          "date": "2021-06-30",
+          "eur": 160000,
+          "teamId": 213527
+        },
+        {
+          "date": "2021-10-31",
+          "eur": 200000,
+          "teamId": 213527
+        },
+        {
+          "date": "2021-11-30",
+          "eur": 200000,
+          "teamId": 213527
+        },
+        {
+          "date": "2021-12-31",
+          "eur": 200000,
+          "teamId": 213527
+        },
+        {
+          "date": "2022-01-31",
+          "eur": 200000,
+          "teamId": 213527
+        },
+        {
+          "date": "2022-02-28",
+          "eur": 200000,
+          "teamId": 213527
+        },
+        {
+          "date": "2022-03-31",
+          "eur": 160000,
+          "teamId": 213527
+        },
+        {
+          "date": "2022-11-30",
+          "eur": 200000,
+          "teamId": 213527
+        },
+        {
+          "date": "2022-12-31",
+          "eur": 200000,
+          "teamId": 213527
+        },
+        {
+          "date": "2023-01-31",
+          "eur": 200000,
+          "teamId": 213527
+        },
+        {
+          "date": "2023-02-28",
+          "eur": 200000,
+          "teamId": 213527
+        },
+        {
+          "date": "2023-03-31",
+          "eur": 200000,
+          "teamId": 213527
+        },
+        {
+          "date": "2023-04-30",
+          "eur": 200000,
+          "teamId": 213527
+        },
+        {
+          "date": "2023-05-31",
+          "eur": 190000,
+          "teamId": 213527
+        },
+        {
+          "date": "2023-06-30",
+          "eur": 190000,
+          "teamId": 213527
+        },
+        {
+          "date": "2023-07-31",
+          "eur": 190000,
+          "teamId": 213527
+        },
+        {
+          "date": "2023-09-01",
+          "eur": 190000,
+          "teamId": 213527
+        },
+        {
+          "date": "2023-09-30",
+          "eur": 190000,
+          "teamId": 213527
+        },
+        {
+          "date": "2023-10-31",
+          "eur": 190000,
+          "teamId": 213527
+        },
+        {
+          "date": "2023-11-30",
+          "eur": 160000,
+          "teamId": 213527
+        },
+        {
+          "date": "2023-12-31",
+          "eur": 170000,
+          "teamId": 213592
+        },
+        {
+          "date": "2024-01-31",
+          "eur": 210000,
+          "teamId": 213592
+        },
+        {
+          "date": "2024-02-29",
+          "eur": 217153,
+          "teamId": 213592
+        },
+        {
+          "date": "2024-03-31",
+          "eur": 206139,
+          "teamId": 213592
+        },
+        {
+          "date": "2024-04-30",
+          "eur": 186112,
+          "teamId": 213592
+        },
+        {
+          "date": "2024-05-31",
+          "eur": 167291,
+          "teamId": 213592
+        },
+        {
+          "date": "2024-06-30",
+          "eur": 143257,
+          "teamId": 213592
+        },
+        {
+          "date": "2024-07-31",
+          "eur": 139696,
+          "teamId": 213592
+        },
+        {
+          "date": "2024-08-31",
+          "eur": 139696,
+          "teamId": 213592
+        },
+        {
+          "date": "2024-09-30",
+          "eur": 137426,
+          "teamId": 213592
+        },
+        {
+          "date": "2024-10-31",
+          "eur": 137426,
+          "teamId": 213592
+        },
+        {
+          "date": "2024-11-30",
+          "eur": 130899,
+          "teamId": 213592
+        },
+        {
+          "date": "2024-12-31",
+          "eur": 104719,
+          "teamId": 213592
+        },
+        {
+          "date": "2025-01-30",
+          "eur": 65450,
+          "teamId": 213592
+        },
+        {
+          "date": "2025-02-27",
+          "eur": 195754,
+          "teamId": 213592
+        },
+        {
+          "date": "2025-03-30",
+          "eur": 195754,
+          "teamId": 213592
+        },
+        {
+          "date": "2025-04-30",
+          "eur": 195754,
+          "teamId": 213592
+        },
+        {
+          "date": "2025-05-31",
+          "eur": 181888,
+          "teamId": 213592
+        },
+        {
+          "date": "2025-07-01",
+          "eur": 181888,
+          "teamId": 213592
+        },
+        {
+          "date": "2025-08-01",
+          "eur": 181888,
+          "teamId": 213592
+        },
+        {
+          "date": "2025-09-01",
+          "eur": 179166,
+          "teamId": 213592
+        },
+        {
+          "date": "2025-10-01",
+          "eur": 179166,
+          "teamId": 213592
+        },
+        {
+          "date": "2025-11-01",
+          "eur": 171259,
+          "teamId": 213592
+        },
+        {
+          "date": "2025-12-01",
+          "eur": 171259,
+          "teamId": 213592
+        },
+        {
+          "date": "2026-01-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-02-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-03-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-04-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-05-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-06-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-07-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-08-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-09-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-10-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-11-01",
+          "eur": 50000,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-12-01",
+          "eur": 50000,
+          "teamId": 213527
+        }
+      ],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1762902,
+      "name": "Ramón Gerez",
+      "slug": "ramon-gerez",
+      "birthDate": "2006-08-19",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2024-07-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 40,
+          "goals": 1,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 25,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 25,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 10,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 10,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 5,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 5,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1797984,
+      "name": "Santino Lagomarsino",
+      "slug": "santino-lagomarsino",
+      "birthDate": "2004-03-25",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [
+        {
+          "position": "Central Midfielder",
+          "short": "CM",
+          "occurrences": 1
+        }
+      ],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2025-01-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 37,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 22,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 21,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 15,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 15,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1717442,
+      "name": "Tobías Luna",
+      "slug": "tobias-luna",
+      "birthDate": "2006-05-16",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2024-01-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 20,
+          "goals": 1,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 13,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 5.89,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 5.89
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 12,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 6,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 6,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1717648,
+      "name": "Valentín Chocobar",
+      "slug": "valentin-chocobar",
+      "birthDate": "2004-10-22",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [
+        {
+          "position": "Defensive Midfielder",
+          "short": "DM",
+          "occurrences": 1
+        }
+      ],
+      "image": "images/players/1717648.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 7,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10093,
+          "team": "Chacarita Juniors",
+          "from": "2023-07-01",
+          "to": "2025-12-31",
+          "transferType": null,
+          "appearances": 20,
+          "goals": 1,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 7,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 7,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 10093,
+          "team": "Chacarita Juniors",
+          "appearances": 14,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 14,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 10093,
+          "team": "Chacarita Juniors",
+          "appearances": 3,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 3,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 10093,
+          "team": "Chacarita Juniors",
+          "appearances": 3,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 3,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [
+        {
+          "date": "2023-10-31",
+          "eur": 50000,
+          "teamId": 10093
+        },
+        {
+          "date": "2023-11-30",
+          "eur": 60000,
+          "teamId": 10093
+        },
+        {
+          "date": "2023-12-31",
+          "eur": 70000,
+          "teamId": 10093
+        },
+        {
+          "date": "2024-01-31",
+          "eur": 90000,
+          "teamId": 10093
+        },
+        {
+          "date": "2024-02-29",
+          "eur": 108000,
+          "teamId": 10093
+        },
+        {
+          "date": "2024-03-31",
+          "eur": 129600,
+          "teamId": 10093
+        },
+        {
+          "date": "2024-04-30",
+          "eur": 155520,
+          "teamId": 10093
+        },
+        {
+          "date": "2024-05-31",
+          "eur": 186624,
+          "teamId": 10093
+        },
+        {
+          "date": "2024-06-30",
+          "eur": 223948,
+          "teamId": 10093
+        },
+        {
+          "date": "2024-07-31",
+          "eur": 268737,
+          "teamId": 10093
+        },
+        {
+          "date": "2024-08-31",
+          "eur": 322484,
+          "teamId": 10093
+        },
+        {
+          "date": "2024-09-30",
+          "eur": 367151,
+          "teamId": 10093
+        },
+        {
+          "date": "2024-10-31",
+          "eur": 359584,
+          "teamId": 10093
+        },
+        {
+          "date": "2024-11-30",
+          "eur": 359584,
+          "teamId": 10093
+        },
+        {
+          "date": "2024-12-31",
+          "eur": 287667,
+          "teamId": 10093
+        },
+        {
+          "date": "2025-01-30",
+          "eur": 265689,
+          "teamId": 10093
+        },
+        {
+          "date": "2025-02-27",
+          "eur": 265689,
+          "teamId": 10093
+        },
+        {
+          "date": "2025-03-30",
+          "eur": 242196,
+          "teamId": 10093
+        },
+        {
+          "date": "2025-04-30",
+          "eur": 242196,
+          "teamId": 10093
+        },
+        {
+          "date": "2025-05-31",
+          "eur": 229264,
+          "teamId": 10093
+        },
+        {
+          "date": "2025-07-01",
+          "eur": 225322,
+          "teamId": 10093
+        },
+        {
+          "date": "2025-08-01",
+          "eur": 225322,
+          "teamId": 10093
+        },
+        {
+          "date": "2025-09-01",
+          "eur": 225322,
+          "teamId": 10093
+        },
+        {
+          "date": "2025-10-01",
+          "eur": 225322,
+          "teamId": 10093
+        },
+        {
+          "date": "2025-11-01",
+          "eur": 218736,
+          "teamId": 10093
+        },
+        {
+          "date": "2025-12-01",
+          "eur": 218736,
+          "teamId": 10093
+        },
+        {
+          "date": "2026-01-01",
+          "eur": 68879,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-02-01",
+          "eur": 68879,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-03-01",
+          "eur": 68313,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-04-01",
+          "eur": 68313,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-05-01",
+          "eur": 67086,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-06-01",
+          "eur": 67086,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-07-01",
+          "eur": 67086,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-08-01",
+          "eur": 63209,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-09-01",
+          "eur": 63209,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-10-01",
+          "eur": 63209,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-11-01",
+          "eur": 62716,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-12-01",
+          "eur": 50173,
+          "teamId": 213527
+        }
+      ],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1448724,
+      "name": "Jonathan Guenzani",
+      "slug": "jonathan-guenzani",
+      "birthDate": "2003-05-20",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "attackers",
+      "primaryPosition": "forward",
+      "positions": [],
+      "image": "images/players/1448724.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2023-02-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 46,
+          "goals": 2,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 4,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 4,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 4,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 4,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 15,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 15,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 23,
+          "goals": 2,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 22,
+              "goals": 2,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1348442,
+      "name": "Jonathan Nahuel Herrera",
+      "slug": "jonathan-nahuel-herrera",
+      "birthDate": "2000-03-03",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": 180,
+      "weightKg": 72,
+      "preferredFoot": "right",
+      "squadGroup": "attackers",
+      "primaryPosition": "forward",
+      "positions": [
+        {
+          "position": "Striker",
+          "short": "ST",
+          "occurrences": 1
+        }
+      ],
+      "image": "images/players/1348442.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2025-01-01",
+          "to": null,
+          "transferType": "back from loan",
+          "appearances": 80,
+          "goals": 17,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Resistencia SC",
+          "from": "2024-01-01",
+          "to": "2024-12-31",
+          "transferType": "on loan",
+          "appearances": 22,
+          "goals": 2,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2020-01-01",
+          "to": "2023-12-31",
+          "transferType": null,
+          "appearances": 51,
+          "goals": 8,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 37,
+          "goals": 8,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 36,
+              "goals": 8,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 43,
+          "goals": 9,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 5.87,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 2,
+              "goals": 3,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 5.87
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 41,
+              "goals": 6,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": -1,
+          "team": "Resistencia SC",
+          "appearances": 22,
+          "goals": 2,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Division Intermedia",
+              "appearances": 22,
+              "goals": 2,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 29,
+          "goals": 8,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 29,
+              "goals": 8,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 6,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 6,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2021",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 12,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 12,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2019/2020",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 4,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 4,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1967863,
+      "name": "Juan Pablo Brandán",
+      "slug": "juan-pablo-brandan",
+      "birthDate": "2008-02-29",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "attackers",
+      "primaryPosition": "forward",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2026-04-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 9,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 9,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 9,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1796788,
+      "name": "Leandro Ramos",
+      "slug": "leandro-ramos",
+      "birthDate": "2005-08-21",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "attackers",
+      "primaryPosition": "forward",
+      "positions": [
+        {
+          "position": "Left Midfielder",
+          "short": "LM",
+          "occurrences": 1
+        }
+      ],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": "back from loan",
+          "appearances": 9,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 4054,
+          "team": "Universidad de Concepción",
+          "from": "2025-02-12",
+          "to": "2025-12-31",
+          "transferType": "on loan",
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2024-01-01",
+          "to": "2025-02-11",
+          "transferType": null,
+          "appearances": 16,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 9,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 8,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 16,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 16,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [
+        {
+          "team": "Universidad de Concepción",
+          "teamId": 4054,
+          "tournament": "Primera B",
+          "won": [
+            "2025"
+          ],
+          "runnerUp": []
+        }
+      ],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1280334,
+      "name": "Lucas Palma",
+      "slug": "lucas-palma",
+      "birthDate": "2003-05-05",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": 180,
+      "weightKg": 80,
+      "preferredFoot": null,
+      "squadGroup": "attackers",
+      "primaryPosition": "forward",
+      "positions": [
+        {
+          "position": "Striker",
+          "short": "ST",
+          "occurrences": 1
+        }
+      ],
+      "image": "images/players/1280334.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 34,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 616460,
+          "team": "Huracán Las Heras",
+          "from": "2024-02-02",
+          "to": "2024-12-31",
+          "transferType": "free transfer",
+          "appearances": 1,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213590,
+          "team": "Deportivo Maipú",
+          "from": "2024-01-01",
+          "to": "2024-02-01",
+          "transferType": "free transfer",
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10077,
+          "team": "Boca Juniors",
+          "from": "2021-07-01",
+          "to": "2021-12-31",
+          "transferType": null,
+          "appearances": 1,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "youth",
+          "teamId": 648645,
+          "team": "Boca Juniors U20",
+          "from": "2023-07-01",
+          "to": "2023-12-31",
+          "transferType": null,
+          "appearances": 1,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 34,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 33,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 616460,
+          "team": "Huracán Las Heras",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2021",
+          "teamId": 10077,
+          "team": "Boca Juniors",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 112,
+              "league": "Liga Profesional",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "youth",
+          "season": "2023",
+          "teamId": 648645,
+          "team": "Boca Juniors U20",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 11022,
+              "league": "Copa Libertadores U20",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [
+        {
+          "date": "2024-01-02",
+          "fromId": 10077,
+          "from": "Boca Juniors",
+          "toId": 213590,
+          "to": "Deportivo Maipú",
+          "feeEur": null,
+          "loan": false
+        }
+      ],
+      "trophies": [
+        {
+          "team": "Boca Juniors U20",
+          "teamId": 648645,
+          "tournament": "Copa Libertadores U20",
+          "won": [
+            "2023 Chile"
+          ],
+          "runnerUp": []
+        },
+        {
+          "team": "Boca Juniors U20",
+          "teamId": 648645,
+          "tournament": "FIFA U20 Intercontinental Cup",
+          "won": [
+            "2023"
+          ],
+          "runnerUp": []
+        },
+        {
+          "team": "Boca Juniors",
+          "teamId": 10077,
+          "tournament": "Copa Argentina",
+          "won": [
+            "2020"
+          ],
+          "runnerUp": []
+        }
+      ],
+      "marketValueHistory": [
+        {
+          "date": "2022-11-30",
+          "eur": 100000
+        },
+        {
+          "date": "2022-12-31",
+          "eur": 100000
+        },
+        {
+          "date": "2023-01-31",
+          "eur": 100000
+        },
+        {
+          "date": "2023-02-28",
+          "eur": 100000
+        },
+        {
+          "date": "2023-03-31",
+          "eur": 100000
+        },
+        {
+          "date": "2023-04-30",
+          "eur": 100000
+        },
+        {
+          "date": "2023-05-31",
+          "eur": 100000
+        },
+        {
+          "date": "2023-06-30",
+          "eur": 100000,
+          "teamId": 648645
+        },
+        {
+          "date": "2023-07-31",
+          "eur": 90000,
+          "teamId": 648645
+        },
+        {
+          "date": "2023-09-01",
+          "eur": 90000,
+          "teamId": 648645
+        },
+        {
+          "date": "2023-09-30",
+          "eur": 80000,
+          "teamId": 648645
+        },
+        {
+          "date": "2023-10-31",
+          "eur": 90000,
+          "teamId": 648645
+        },
+        {
+          "date": "2023-11-30",
+          "eur": 90000,
+          "teamId": 648645
+        },
+        {
+          "date": "2023-12-31",
+          "eur": 90000,
+          "teamId": 213590
+        },
+        {
+          "date": "2024-01-31",
+          "eur": 120000,
+          "teamId": 616460
+        },
+        {
+          "date": "2024-02-29",
+          "eur": 144000,
+          "teamId": 616460
+        },
+        {
+          "date": "2024-03-31",
+          "eur": 172800,
+          "teamId": 616460
+        },
+        {
+          "date": "2024-04-30",
+          "eur": 169647,
+          "teamId": 616460
+        },
+        {
+          "date": "2024-05-31",
+          "eur": 169647,
+          "teamId": 616460
+        },
+        {
+          "date": "2024-06-30",
+          "eur": 169647,
+          "teamId": 616460
+        },
+        {
+          "date": "2024-07-31",
+          "eur": 169647,
+          "teamId": 616460
+        },
+        {
+          "date": "2024-08-31",
+          "eur": 169081,
+          "teamId": 616460
+        },
+        {
+          "date": "2024-09-30",
+          "eur": 169081,
+          "teamId": 616460
+        },
+        {
+          "date": "2024-10-31",
+          "eur": 167855,
+          "teamId": 616460
+        },
+        {
+          "date": "2024-11-30",
+          "eur": 167855,
+          "teamId": 616460
+        },
+        {
+          "date": "2024-12-31",
+          "eur": 134284,
+          "teamId": 616460
+        },
+        {
+          "date": "2025-01-30",
+          "eur": 100121
+        },
+        {
+          "date": "2025-02-27",
+          "eur": 257509
+        },
+        {
+          "date": "2025-03-30",
+          "eur": 257509
+        },
+        {
+          "date": "2025-04-30",
+          "eur": 246406
+        },
+        {
+          "date": "2025-05-31",
+          "eur": 235945
+        },
+        {
+          "date": "2025-07-01",
+          "eur": 230696
+        },
+        {
+          "date": "2025-08-01",
+          "eur": 230696
+        },
+        {
+          "date": "2025-09-01",
+          "eur": 207712
+        },
+        {
+          "date": "2025-10-01",
+          "eur": 207712
+        },
+        {
+          "date": "2025-11-01",
+          "eur": 207712
+        },
+        {
+          "date": "2025-12-01",
+          "eur": 207712,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-01-01",
+          "eur": 71176,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-02-01",
+          "eur": 71176,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-03-01",
+          "eur": 71176,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-04-01",
+          "eur": 71176,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-05-01",
+          "eur": 71176,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-06-01",
+          "eur": 52116,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-07-01",
+          "eur": 71559,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-08-01",
+          "eur": 71559,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-09-01",
+          "eur": 71559,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-10-01",
+          "eur": 71559,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-11-01",
+          "eur": 71559,
+          "teamId": 213527
+        },
+        {
+          "date": "2026-12-01",
+          "eur": 71559,
+          "teamId": 213527
+        }
+      ],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1357745,
+      "name": "Luciano Villalva",
+      "slug": "luciano-villalva",
+      "birthDate": "2000-09-16",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": 175,
+      "weightKg": 71,
+      "preferredFoot": null,
+      "squadGroup": "attackers",
+      "primaryPosition": "forward",
+      "positions": [
+        {
+          "position": "Right Midfielder",
+          "short": "RM",
+          "occurrences": 1
+        }
+      ],
+      "image": "images/players/1357745.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2023-02-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 147,
+          "goals": 9,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10078,
+          "team": "Independiente",
+          "from": "2023-01-01",
+          "to": "2023-01-21",
+          "transferType": "back from loan",
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2022-01-21",
+          "to": "2022-12-31",
+          "transferType": "on loan",
+          "appearances": 16,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10078,
+          "team": "Independiente",
+          "from": "2021-04-01",
+          "to": "2022-01-20",
+          "transferType": null,
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 44,
+          "goals": 2,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 43,
+              "goals": 2,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 39,
+          "goals": 3,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 39,
+              "goals": 3,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 30,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 30,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 34,
+          "goals": 3,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 33,
+              "goals": 3,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 16,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 16,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1356906,
+      "name": "Mauro Dávila",
+      "slug": "mauro-davila",
+      "birthDate": "2003-07-10",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "attackers",
+      "primaryPosition": "forward",
+      "positions": [],
+      "image": "images/players/1356906.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 34,
+          "goals": 9,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Club Sportivo Italiano",
+          "from": "2025-01-01",
+          "to": "2025-12-31",
+          "transferType": "free transfer",
+          "appearances": 35,
+          "goals": 3,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 769348,
+          "team": "Agropecuario",
+          "from": "2024-08-24",
+          "to": "2024-12-31",
+          "transferType": "free agent",
+          "appearances": 6,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10103,
+          "team": "Gimnasia LP",
+          "from": "2022-04-14",
+          "to": "2022-12-31",
+          "transferType": null,
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 34,
+          "goals": 9,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 33,
+              "goals": 8,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": -1,
+          "team": "Club Sportivo Italiano",
+          "appearances": 35,
+          "goals": 3,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 35,
+              "goals": 3,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 769348,
+          "team": "Agropecuario",
+          "appearances": 6,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 6,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1940456,
+      "name": "Nicolás Benítez",
+      "slug": "nicolas-benitez",
+      "birthDate": "2008-01-31",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "attackers",
+      "primaryPosition": "forward",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2025-08-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 4,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 3,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 3,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1931691,
+      "name": "Octavio Pérez",
+      "slug": "octavio-perez",
+      "birthDate": "2007-12-19",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": 175,
+      "weightKg": null,
+      "preferredFoot": "right",
+      "squadGroup": "attackers",
+      "primaryPosition": "forward",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 9,
+          "goals": 1,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 9,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 9,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1221044,
+      "name": "Robertino Giacomini",
+      "slug": "robertino-giacomini",
+      "birthDate": "1997-03-17",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "attackers",
+      "primaryPosition": "forward",
+      "positions": [],
+      "image": "images/players/1221044.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2025-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 9,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Cañuelas FC",
+          "from": "2024-07-03",
+          "to": "2024-12-31",
+          "transferType": "free transfer",
+          "appearances": 16,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 354496,
+          "team": "CA Alvarado",
+          "from": "2023-01-01",
+          "to": "2023-12-31",
+          "transferType": "back from loan",
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 298634,
+          "team": "Sacachispas FC",
+          "from": "2022-02-19",
+          "to": "2022-12-31",
+          "transferType": "on loan",
+          "appearances": 12,
+          "goals": 3,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 354496,
+          "team": "CA Alvarado",
+          "from": "2019-07-23",
+          "to": "2022-02-18",
+          "transferType": null,
+          "appearances": 33,
+          "goals": 4,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10078,
+          "team": "Independiente",
+          "from": "2019-07-01",
+          "to": "2019-07-22",
+          "transferType": null,
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 9,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 9,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": -1,
+          "team": "Cañuelas FC",
+          "appearances": 16,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 16,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": 298634,
+          "team": "Sacachispas FC",
+          "appearances": 12,
+          "goals": 3,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 7.16,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 11,
+              "goals": 3,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 7.16
+            },
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2021",
+          "teamId": 354496,
+          "team": "CA Alvarado",
+          "appearances": 21,
+          "goals": 3,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 7.11,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 21,
+              "goals": 3,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 7.11
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2020",
+          "teamId": 354496,
+          "team": "CA Alvarado",
+          "appearances": 7,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 6,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2019/2020",
+          "teamId": 354496,
+          "team": "CA Alvarado",
+          "appearances": 5,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 5,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1958453,
+      "name": "Tiziano Suánez",
+      "slug": "tiziano-suanez",
+      "birthDate": "2006-02-18",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "attackers",
+      "primaryPosition": "forward",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2023-09-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 34,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 27,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Prim B Metro",
+              "appearances": 26,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 3,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 3,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 4,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 4,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    }
+  ]
+}

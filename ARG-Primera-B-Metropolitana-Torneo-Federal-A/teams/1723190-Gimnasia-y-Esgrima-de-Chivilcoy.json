@@ -1,0 +1,7123 @@
+{
+  "team": {
+    "id": 1723190,
+    "name": "Gimnasia y Esgrima de Chivilcoy",
+    "logo": "images/teams/1723190.png"
+  },
+  "players": [
+    {
+      "id": 1937596,
+      "name": "Alejandro Dadario",
+      "slug": "alejandro-dadario",
+      "birthDate": "1998-01-12",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "keepers",
+      "primaryPosition": "keeper",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2025-01-01",
+          "to": null,
+          "transferType": null,
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1710610,
+      "name": "Nicolás Dormisch",
+      "slug": "nicolas-dormisch",
+      "birthDate": "1998-08-22",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "keepers",
+      "primaryPosition": "keeper",
+      "positions": [
+        {
+          "position": "Keeper",
+          "short": "GK",
+          "occurrences": 1
+        }
+      ],
+      "image": "images/players/1710610.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 32,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10097,
+          "team": "Los Andes",
+          "from": "2024-01-01",
+          "to": "2025-12-31",
+          "transferType": "free transfer",
+          "appearances": 7,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 721594,
+          "team": "Orsomarso",
+          "from": "2023-01-01",
+          "to": "2023-06-30",
+          "transferType": "free agent",
+          "appearances": 7,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "CAyS Defensores de Belgrano de Villa Ramallo",
+          "from": "2020-07-01",
+          "to": "2022-12-31",
+          "transferType": null,
+          "appearances": 53,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 32,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 31,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 10097,
+          "team": "Los Andes",
+          "appearances": 7,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 7,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 721594,
+          "team": "Orsomarso",
+          "appearances": 7,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9125,
+              "league": "Primera B",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "leagueId": 9490,
+              "league": "Copa Colombia",
+              "appearances": 5,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": -1,
+          "team": "CAyS Defensores de Belgrano de Villa Ramallo",
+          "appearances": 23,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 23,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2021",
+          "teamId": -1,
+          "team": "CAyS Defensores de Belgrano de Villa Ramallo",
+          "appearances": 29,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 29,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2019/2020",
+          "teamId": -1,
+          "team": "CAyS Defensores de Belgrano de Villa Ramallo",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1934874,
+      "name": "Nicolás Ilchischen",
+      "slug": "nicolas-ilchischen",
+      "birthDate": "2001-06-16",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "keepers",
+      "primaryPosition": "keeper",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2025-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 1,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Pastoreo Fútbol Club",
+          "from": "2024-01-01",
+          "to": "2025-03-12",
+          "transferType": null,
+          "appearances": 14,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": -1,
+          "team": "Pastoreo Fútbol Club",
+          "appearances": 14,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Division Intermedia",
+              "appearances": 14,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1922412,
+      "name": "Tobías Gardella",
+      "slug": "tobias-gardella",
+      "birthDate": "2001-01-05",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "keepers",
+      "primaryPosition": "keeper",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2025-01-01",
+          "to": null,
+          "transferType": null,
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 456373,
+      "name": "Alexis Zárate",
+      "slug": "alexis-zarate",
+      "birthDate": "1994-05-08",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": 179,
+      "weightKg": null,
+      "preferredFoot": "left",
+      "squadGroup": "defenders",
+      "primaryPosition": "defender",
+      "positions": [
+        {
+          "position": "Center Back",
+          "short": "CB",
+          "occurrences": 1
+        }
+      ],
+      "image": "images/players/456373.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 29,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 8016,
+          "team": "FK Liepāja",
+          "from": "2018-03-13",
+          "to": "2018-12-31",
+          "transferType": "free transfer",
+          "appearances": 3,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213531,
+          "team": "Temperley",
+          "from": "2016-01-01",
+          "to": "2017-12-31",
+          "transferType": "on loan",
+          "appearances": 31,
+          "goals": 2,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10078,
+          "team": "Independiente",
+          "from": "2013-01-01",
+          "to": "2015-12-31",
+          "transferType": null,
+          "appearances": 18,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "national team youth",
+          "teamId": 78789,
+          "team": "Argentina U17",
+          "from": "2011-03-01",
+          "to": "2011-12-31",
+          "transferType": null,
+          "appearances": 9,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 29,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 28,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2018",
+          "teamId": 8016,
+          "team": "FK Liepāja",
+          "appearances": 3,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 226,
+              "league": "Virsliga",
+              "appearances": 3,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2017",
+          "teamId": 213531,
+          "team": "Temperley",
+          "appearances": 2,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2016/2017",
+          "teamId": 213531,
+          "team": "Temperley",
+          "appearances": 25,
+          "goals": 2,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 112,
+              "league": "Liga Profesional",
+              "appearances": 25,
+              "goals": 2,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2016",
+          "teamId": 213531,
+          "team": "Temperley",
+          "appearances": 4,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 112,
+              "league": "Liga Profesional",
+              "appearances": 3,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2015",
+          "teamId": 10078,
+          "team": "Independiente",
+          "appearances": 2,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 112,
+              "league": "Liga Profesional",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "leagueId": 299,
+              "league": "Copa Sudamericana",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2013/2014",
+          "teamId": 10078,
+          "team": "Independiente",
+          "appearances": 14,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "leagueId": 112,
+              "league": "Liga Profesional",
+              "appearances": 12,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2012/2013",
+          "teamId": 10078,
+          "team": "Independiente",
+          "appearances": 2,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 112,
+              "league": "Liga Profesional",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "national team youth",
+          "season": "2011",
+          "teamId": 78789,
+          "team": "Argentina U17",
+          "appearances": 9,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 306,
+              "league": "World Cup U17",
+              "appearances": 3,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "CONMEBOL U17",
+              "appearances": 6,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 617250,
+      "name": "Franco Flores",
+      "slug": "franco-flores",
+      "birthDate": "1993-05-28",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": 185,
+      "weightKg": 80,
+      "preferredFoot": null,
+      "squadGroup": "defenders",
+      "primaryPosition": "defender",
+      "positions": [
+        {
+          "position": "Center Back",
+          "short": "CB",
+          "occurrences": 1
+        }
+      ],
+      "image": "images/players/617250.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2025-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 48,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 1654498,
+          "team": "Deportes Linares",
+          "from": "2024-02-10",
+          "to": "2024-12-31",
+          "transferType": "free transfer",
+          "appearances": 15,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Club Sportivo Estudiantes de San Luis",
+          "from": "2023-03-01",
+          "to": "2023-12-31",
+          "transferType": "free transfer",
+          "appearances": 18,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 2103,
+          "team": "Shamakhi FK",
+          "from": "2022-01-01",
+          "to": "2022-12-31",
+          "transferType": "free transfer",
+          "appearances": 14,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 49783,
+          "team": "Real España",
+          "from": "2021-01-01",
+          "to": "2022-01-01",
+          "transferType": null,
+          "appearances": 26,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 2103,
+          "team": "Shamakhi FK",
+          "from": "2019-07-01",
+          "to": "2020-06-30",
+          "transferType": null,
+          "appearances": 20,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Alki Oroklini",
+          "from": "2018-06-12",
+          "to": "2019-07-01",
+          "transferType": "free transfer",
+          "appearances": 28,
+          "goals": 2,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213541,
+          "team": "Douglas Haig",
+          "from": "2017-08-25",
+          "to": "2018-05-31",
+          "transferType": "free transfer",
+          "appearances": 24,
+          "goals": 2,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 6621,
+          "team": "Jaguares Chiapas",
+          "from": "2017-01-31",
+          "to": "2017-06-30",
+          "transferType": "free transfer",
+          "appearances": 1,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 280654,
+          "team": "Lleida Esportiu",
+          "from": "2016-07-29",
+          "to": "2017-01-31",
+          "transferType": "free transfer",
+          "appearances": 11,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213532,
+          "team": "Brown de Adrogué",
+          "from": "2016-01-29",
+          "to": "2016-06-30",
+          "transferType": "on loan",
+          "appearances": 5,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10086,
+          "team": "Argentinos Juniors",
+          "from": "2015-01-01",
+          "to": "2015-12-31",
+          "transferType": "back from loan",
+          "appearances": 12,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213541,
+          "team": "Douglas Haig",
+          "from": "2014-07-08",
+          "to": "2014-12-31",
+          "transferType": "on loan",
+          "appearances": 14,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10086,
+          "team": "Argentinos Juniors",
+          "from": "2012-01-01",
+          "to": "2014-06-30",
+          "transferType": null,
+          "appearances": 19,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 22,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 5.88,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 5.88
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 21,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 26,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 26,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 1654498,
+          "team": "Deportes Linares",
+          "appearances": 15,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9091,
+              "league": "Copa Chile",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Segunda División",
+              "appearances": 14,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": -1,
+          "team": "Club Sportivo Estudiantes de San Luis",
+          "appearances": 18,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 18,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2021/2022",
+          "teamId": 2103,
+          "team": "Shamakhi FK",
+          "appearances": 14,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 262,
+              "league": "Premier League",
+              "appearances": 12,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "leagueId": 9516,
+              "league": "Cup",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2021/2022",
+          "teamId": 49783,
+          "team": "Real España",
+          "appearances": 13,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Liga Nacional",
+              "appearances": 13,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2020/2021",
+          "teamId": 49783,
+          "team": "Real España",
+          "appearances": 13,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Liga Nacional",
+              "appearances": 13,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2019/2020",
+          "teamId": 2103,
+          "team": "Shamakhi FK",
+          "appearances": 20,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 262,
+              "league": "Premier League",
+              "appearances": 18,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "leagueId": 9516,
+              "league": "Cup",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2018/2019",
+          "teamId": -1,
+          "team": "Alki Oroklini",
+          "appearances": 28,
+          "goals": 2,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 136,
+              "league": "1. Division",
+              "appearances": 28,
+              "goals": 2,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2018",
+          "teamId": 213541,
+          "team": "Douglas Haig",
+          "appearances": 4,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 4,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2017/2018",
+          "teamId": 213541,
+          "team": "Douglas Haig",
+          "appearances": 20,
+          "goals": 2,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 20,
+              "goals": 2,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2016/2017",
+          "teamId": 6621,
+          "team": "Jaguares Chiapas",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Copa MX",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2016/2017",
+          "teamId": 280654,
+          "team": "Lleida Esportiu",
+          "appearances": 11,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8968,
+              "league": "Primera Federación",
+              "appearances": 11,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2016",
+          "teamId": 213532,
+          "team": "Brown de Adrogué",
+          "appearances": 5,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 5,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2015",
+          "teamId": 10086,
+          "team": "Argentinos Juniors",
+          "appearances": 12,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 112,
+              "league": "Liga Profesional",
+              "appearances": 12,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2014",
+          "teamId": 213541,
+          "team": "Douglas Haig",
+          "appearances": 13,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 13,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2013/2014",
+          "teamId": 213541,
+          "team": "Douglas Haig",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2013/2014",
+          "teamId": 10086,
+          "team": "Argentinos Juniors",
+          "appearances": 7,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 112,
+              "league": "Liga Profesional",
+              "appearances": 7,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2012/2013",
+          "teamId": 10086,
+          "team": "Argentinos Juniors",
+          "appearances": 9,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 112,
+              "league": "Liga Profesional",
+              "appearances": 8,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2012",
+          "teamId": 10086,
+          "team": "Argentinos Juniors",
+          "appearances": 2,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 299,
+              "league": "Copa Sudamericana",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2011/2012",
+          "teamId": 10086,
+          "team": "Argentinos Juniors",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 112,
+              "league": "Liga Profesional",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [
+        {
+          "date": "2014-12-31",
+          "eur": 410000,
+          "teamId": 10086
+        },
+        {
+          "date": "2015-06-30",
+          "eur": 400000,
+          "teamId": 10086
+        },
+        {
+          "date": "2015-12-31",
+          "eur": 390000,
+          "teamId": 213532
+        },
+        {
+          "date": "2016-06-30",
+          "eur": 290000,
+          "teamId": 280654
+        },
+        {
+          "date": "2016-12-31",
+          "eur": 190000,
+          "teamId": 6621
+        },
+        {
+          "date": "2017-06-30",
+          "eur": 180000,
+          "teamId": 213541
+        },
+        {
+          "date": "2017-12-31",
+          "eur": 180000,
+          "teamId": 213541
+        },
+        {
+          "date": "2018-06-30",
+          "eur": 180000,
+          "teamId": -1
+        },
+        {
+          "date": "2018-12-31",
+          "eur": 180000,
+          "teamId": -1
+        },
+        {
+          "date": "2019-06-30",
+          "eur": 120000,
+          "teamId": 2103
+        },
+        {
+          "date": "2019-12-31",
+          "eur": 50000,
+          "teamId": 2103
+        },
+        {
+          "date": "2020-06-30",
+          "eur": 140000,
+          "teamId": 2103
+        },
+        {
+          "date": "2020-12-31",
+          "eur": 230000,
+          "teamId": 49783
+        },
+        {
+          "date": "2021-06-30",
+          "eur": 180000,
+          "teamId": 49783
+        },
+        {
+          "date": "2021-10-31",
+          "eur": 130000,
+          "teamId": 49783
+        },
+        {
+          "date": "2021-11-30",
+          "eur": 130000,
+          "teamId": 49783
+        },
+        {
+          "date": "2021-12-31",
+          "eur": 130000,
+          "teamId": 2103
+        },
+        {
+          "date": "2022-01-31",
+          "eur": 110000,
+          "teamId": 2103
+        },
+        {
+          "date": "2022-02-28",
+          "eur": 100000,
+          "teamId": 2103
+        },
+        {
+          "date": "2022-03-31",
+          "eur": 90000,
+          "teamId": 2103
+        },
+        {
+          "date": "2022-04-30",
+          "eur": 90000,
+          "teamId": 2103
+        },
+        {
+          "date": "2022-05-31",
+          "eur": 90000,
+          "teamId": 2103
+        },
+        {
+          "date": "2022-06-30",
+          "eur": 130000,
+          "teamId": 2103
+        },
+        {
+          "date": "2022-07-31",
+          "eur": 150000,
+          "teamId": 2103
+        },
+        {
+          "date": "2022-08-31",
+          "eur": 170000,
+          "teamId": 2103
+        },
+        {
+          "date": "2022-09-04",
+          "eur": 190000,
+          "teamId": 2103
+        },
+        {
+          "date": "2022-09-30",
+          "eur": 200000,
+          "teamId": 2103
+        },
+        {
+          "date": "2022-10-31",
+          "eur": 210000,
+          "teamId": 2103
+        },
+        {
+          "date": "2022-11-30",
+          "eur": 210000,
+          "teamId": 2103
+        },
+        {
+          "date": "2022-12-31",
+          "eur": 210000,
+          "teamId": 2103
+        },
+        {
+          "date": "2023-01-31",
+          "eur": 220000
+        },
+        {
+          "date": "2023-02-28",
+          "eur": 220000,
+          "teamId": -1
+        },
+        {
+          "date": "2023-03-31",
+          "eur": 220000,
+          "teamId": -1
+        },
+        {
+          "date": "2023-04-30",
+          "eur": 220000,
+          "teamId": -1
+        },
+        {
+          "date": "2023-05-31",
+          "eur": 220000,
+          "teamId": -1
+        },
+        {
+          "date": "2023-06-30",
+          "eur": 220000,
+          "teamId": -1
+        },
+        {
+          "date": "2023-07-31",
+          "eur": 220000,
+          "teamId": -1
+        },
+        {
+          "date": "2023-09-01",
+          "eur": 220000,
+          "teamId": -1
+        },
+        {
+          "date": "2023-09-30",
+          "eur": 220000,
+          "teamId": -1
+        },
+        {
+          "date": "2023-10-31",
+          "eur": 170000,
+          "teamId": -1
+        },
+        {
+          "date": "2023-11-30",
+          "eur": 140000,
+          "teamId": -1
+        },
+        {
+          "date": "2023-12-31",
+          "eur": 160000,
+          "teamId": -1
+        },
+        {
+          "date": "2024-01-31",
+          "eur": 120000,
+          "teamId": 1654498
+        },
+        {
+          "date": "2024-02-29",
+          "eur": 96000,
+          "teamId": 1654498
+        },
+        {
+          "date": "2024-03-31",
+          "eur": 76800,
+          "teamId": 1654498
+        },
+        {
+          "date": "2024-04-30",
+          "eur": 61440,
+          "teamId": 1654498
+        },
+        {
+          "date": "2024-05-31",
+          "eur": 50000,
+          "teamId": 1654498
+        },
+        {
+          "date": "2024-06-30",
+          "eur": 50000,
+          "teamId": 1654498
+        },
+        {
+          "date": "2024-07-31",
+          "eur": 50000,
+          "teamId": 1654498
+        },
+        {
+          "date": "2024-08-31",
+          "eur": 50000,
+          "teamId": 1654498
+        },
+        {
+          "date": "2024-09-30",
+          "eur": 50000,
+          "teamId": 1654498
+        },
+        {
+          "date": "2024-10-31",
+          "eur": 50000,
+          "teamId": 1654498
+        },
+        {
+          "date": "2024-11-30",
+          "eur": 50000,
+          "teamId": 1654498
+        },
+        {
+          "date": "2024-12-31",
+          "eur": 50000,
+          "teamId": 1723190
+        },
+        {
+          "date": "2025-01-30",
+          "eur": 50000,
+          "teamId": 1723190
+        },
+        {
+          "date": "2025-02-27",
+          "eur": 50000,
+          "teamId": 1723190
+        },
+        {
+          "date": "2025-03-30",
+          "eur": 50000,
+          "teamId": 1723190
+        },
+        {
+          "date": "2025-04-30",
+          "eur": 50000,
+          "teamId": 1723190
+        },
+        {
+          "date": "2025-05-31",
+          "eur": 50000,
+          "teamId": 1723190
+        },
+        {
+          "date": "2025-07-01",
+          "eur": 50000,
+          "teamId": 1723190
+        },
+        {
+          "date": "2025-08-01",
+          "eur": 50000,
+          "teamId": 1723190
+        },
+        {
+          "date": "2025-09-01",
+          "eur": 50000,
+          "teamId": 1723190
+        },
+        {
+          "date": "2025-10-01",
+          "eur": 50000,
+          "teamId": 1723190
+        },
+        {
+          "date": "2025-11-01",
+          "eur": 50000,
+          "teamId": 1723190
+        },
+        {
+          "date": "2025-12-01",
+          "eur": 50000,
+          "teamId": 1723190
+        },
+        {
+          "date": "2026-01-01",
+          "eur": 50000,
+          "teamId": 1723190
+        },
+        {
+          "date": "2026-02-01",
+          "eur": 50000,
+          "teamId": 1723190
+        },
+        {
+          "date": "2026-03-01",
+          "eur": 50000,
+          "teamId": 1723190
+        },
+        {
+          "date": "2026-04-01",
+          "eur": 50000,
+          "teamId": 1723190
+        },
+        {
+          "date": "2026-05-01",
+          "eur": 50000,
+          "teamId": 1723190
+        },
+        {
+          "date": "2026-06-01",
+          "eur": 50000,
+          "teamId": 1723190
+        },
+        {
+          "date": "2026-07-01",
+          "eur": 50000,
+          "teamId": 1723190
+        },
+        {
+          "date": "2026-08-01",
+          "eur": 50000,
+          "teamId": 1723190
+        }
+      ],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1242179,
+      "name": "Lucas Samaniego",
+      "slug": "lucas-samaniego",
+      "birthDate": "2000-04-04",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "defenders",
+      "primaryPosition": "defender",
+      "positions": [],
+      "image": "images/players/1242179.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2025-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 34,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10085,
+          "team": "Atlético Rafaela",
+          "from": "2020-12-26",
+          "to": "2021-06-30",
+          "transferType": null,
+          "appearances": 2,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 16,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 16,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 18,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 18,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2020/2021",
+          "teamId": 10085,
+          "team": "Atlético Rafaela",
+          "appearances": 2,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1937560,
+      "name": "Mario Dauría",
+      "slug": "mario-dauria",
+      "birthDate": "1999-09-08",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "defenders",
+      "primaryPosition": "defender",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2025-07-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 37,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "from": "2023-02-01",
+          "to": "2023-12-31",
+          "transferType": null,
+          "appearances": 13,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 29,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 28,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 8,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 8,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "appearances": 13,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 13,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1794409,
+      "name": "Martín Gallo",
+      "slug": "martin-gallo",
+      "birthDate": "1991-09-23",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "defenders",
+      "primaryPosition": "defender",
+      "positions": [
+        {
+          "position": "Left Midfielder",
+          "short": "LM",
+          "occurrences": 1
+        }
+      ],
+      "image": "images/players/1794409.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2025-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 57,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "from": "2016-01-01",
+          "to": "2023-12-31",
+          "transferType": null,
+          "appearances": 59,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 25,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 6.02,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 6.02
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 24,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 32,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 32,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "appearances": 3,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 3,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "appearances": 27,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 27,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2021",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "appearances": 28,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 28,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2018",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1804850,
+      "name": "Ramiro Medina",
+      "slug": "ramiro-medina",
+      "birthDate": "2001-01-19",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "defenders",
+      "primaryPosition": "defender",
+      "positions": [
+        {
+          "position": "Central Midfielder",
+          "short": "CM",
+          "occurrences": 1
+        }
+      ],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2025-01-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 51,
+          "goals": 7,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 29,
+          "goals": 5,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 6.32,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 6.32
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 28,
+              "goals": 5,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 22,
+          "goals": 2,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 22,
+              "goals": 2,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1781913,
+      "name": "Valentín Robatto",
+      "slug": "valentin-robatto",
+      "birthDate": "1999-06-16",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "defenders",
+      "primaryPosition": "defender",
+      "positions": [
+        {
+          "position": "Center Back",
+          "short": "CB",
+          "occurrences": 1
+        }
+      ],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2025-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 47,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 837626,
+          "team": "Club Social y Deportivo Sol de Mayo",
+          "from": "2024-01-01",
+          "to": "2024-12-31",
+          "transferType": "free transfer",
+          "appearances": 20,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213541,
+          "team": "Douglas Haig",
+          "from": "2020-07-01",
+          "to": "2021-01-31",
+          "transferType": null,
+          "appearances": 1,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 15,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 5.76,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 5.76
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 14,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 32,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 32,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 837626,
+          "team": "Club Social y Deportivo Sol de Mayo",
+          "appearances": 20,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 20,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2019/2020",
+          "teamId": 213541,
+          "team": "Douglas Haig",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1756473,
+      "name": "Xochtiel D'Amelio",
+      "slug": "xochtiel-damelio",
+      "birthDate": "2004-01-02",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "defenders",
+      "primaryPosition": "defender",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2025-01-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 19,
+          "goals": 1,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 16,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 16,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 3,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 3,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1800615,
+      "name": "Alejandro Guglielmo",
+      "slug": "alejandro-guglielmo",
+      "birthDate": "1992-01-04",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": 175,
+      "weightKg": 69,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2025-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 22,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "CD Platense",
+          "from": "2020-01-01",
+          "to": "2020-12-31",
+          "transferType": "free transfer",
+          "appearances": 5,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "ASyD Justo José de Urquiza",
+          "from": "2014-07-01",
+          "to": "2014-12-31",
+          "transferType": "free agent",
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2012-07-01",
+          "to": "2013-06-30",
+          "transferType": null,
+          "appearances": 1,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 3,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 3,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 19,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 19,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2019/2020",
+          "teamId": -1,
+          "team": "CD Platense",
+          "appearances": 5,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Liga Nacional",
+              "appearances": 5,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2012/2013",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1922418,
+      "name": "Axel Salinardi",
+      "slug": "axel-salinardi",
+      "birthDate": "2000-09-15",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2025-01-01",
+          "to": null,
+          "transferType": null,
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1370597,
+      "name": "Ezequiel Bassi",
+      "slug": "ezequiel-bassi",
+      "birthDate": "1992-12-17",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [
+        {
+          "position": "Central Midfielder",
+          "short": "CM",
+          "occurrences": 1
+        }
+      ],
+      "image": "images/players/1370597.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 26,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "from": "2020-07-01",
+          "to": "2025-12-31",
+          "transferType": null,
+          "appearances": 103,
+          "goals": 5,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 26,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 25,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "appearances": 10,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 10,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "appearances": 26,
+          "goals": 2,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 25,
+              "goals": 2,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "appearances": 18,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 17,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "appearances": 23,
+          "goals": 2,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 23,
+              "goals": 2,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2021",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "appearances": 26,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 26,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1353586,
+      "name": "Fausto Fiol",
+      "slug": "fausto-fiol",
+      "birthDate": "1995-08-06",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": 195,
+      "weightKg": 87,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2025-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 39,
+          "goals": 3,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Resistencia SC",
+          "from": "2024-01-01",
+          "to": "2024-12-31",
+          "transferType": null,
+          "appearances": 12,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Club Sportivo Estudiantes de San Luis",
+          "from": "2022-12-31",
+          "to": "2023-12-31",
+          "transferType": "free transfer",
+          "appearances": 26,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Club Atlético Sansinena Social y Deportivo",
+          "from": "2022-01-20",
+          "to": "2022-12-31",
+          "transferType": "free transfer",
+          "appearances": 26,
+          "goals": 2,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213541,
+          "team": "Douglas Haig",
+          "from": "2020-10-15",
+          "to": "2021-12-31",
+          "transferType": "free transfer",
+          "appearances": 12,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "CA Juventud de Pergamino",
+          "from": "2020-01-01",
+          "to": "2020-06-30",
+          "transferType": "free transfer",
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Club Atlético Argentino Pergamino",
+          "from": "2019-01-01",
+          "to": "2019-12-31",
+          "transferType": null,
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 17,
+          "goals": 3,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 17,
+              "goals": 3,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 22,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 22,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": -1,
+          "team": "Resistencia SC",
+          "appearances": 12,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Division Intermedia",
+              "appearances": 12,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": -1,
+          "team": "Club Sportivo Estudiantes de San Luis",
+          "appearances": 26,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 26,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": -1,
+          "team": "Club Atlético Sansinena Social y Deportivo",
+          "appearances": 26,
+          "goals": 2,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 26,
+              "goals": 2,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2021",
+          "teamId": 213541,
+          "team": "Douglas Haig",
+          "appearances": 6,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 6,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2019/2020",
+          "teamId": 213541,
+          "team": "Douglas Haig",
+          "appearances": 6,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 6,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 561192,
+      "name": "Franco Cáseres",
+      "slug": "franco-caseres",
+      "birthDate": "1993-03-04",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": 171,
+      "weightKg": 64,
+      "preferredFoot": "right",
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [
+        {
+          "position": "Striker",
+          "short": "ST",
+          "occurrences": 1
+        }
+      ],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2025-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 44,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "from": "2019-07-01",
+          "to": "2024-12-31",
+          "transferType": "free transfer",
+          "appearances": 88,
+          "goals": 15,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 837624,
+          "team": "CASD Camioneros",
+          "from": "2017-04-04",
+          "to": "2019-06-30",
+          "transferType": null,
+          "appearances": 16,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "from": "2016-07-01",
+          "to": "2016-12-31",
+          "transferType": "free transfer",
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "from": "2016-01-01",
+          "to": "2016-06-30",
+          "transferType": "on loan",
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 161727,
+          "team": "Atlético Tucumán",
+          "from": "2015-02-09",
+          "to": "2015-12-31",
+          "transferType": "on loan",
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10226,
+          "team": "Quilmes",
+          "from": "2014-01-01",
+          "to": "2014-12-31",
+          "transferType": null,
+          "appearances": 3,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 16,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 5.91,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 5.91
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 15,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 28,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 28,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "appearances": 31,
+          "goals": 6,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 30,
+              "goals": 6,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "appearances": 29,
+          "goals": 6,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 29,
+              "goals": 6,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2021",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "appearances": 28,
+          "goals": 3,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 28,
+              "goals": 3,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2019",
+          "teamId": 837624,
+          "team": "CASD Camioneros",
+          "appearances": 2,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2018/2019",
+          "teamId": 837624,
+          "team": "CASD Camioneros",
+          "appearances": 13,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 13,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2017",
+          "teamId": 837624,
+          "team": "CASD Camioneros",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2014",
+          "teamId": 10226,
+          "team": "Quilmes",
+          "appearances": 3,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 112,
+              "league": "Liga Profesional",
+              "appearances": 3,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1922415,
+      "name": "Genaro Peresutti",
+      "slug": "genaro-peresutti",
+      "birthDate": "2001-01-10",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2025-01-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 15,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 15,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 15,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1922414,
+      "name": "Gonzalo Martínez",
+      "slug": "gonzalo-martinez",
+      "birthDate": "1997-02-10",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [
+        {
+          "position": "Central Midfielder",
+          "short": "CM",
+          "occurrences": 1
+        }
+      ],
+      "image": "images/players/1922414.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2025-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 39,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Centro Juventud Antoniana",
+          "from": "2023-03-01",
+          "to": "2024-12-31",
+          "transferType": "free transfer",
+          "appearances": 13,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10099,
+          "team": "Almagro",
+          "from": "2020-09-03",
+          "to": "2023-01-13",
+          "transferType": "free transfer",
+          "appearances": 22,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10092,
+          "team": "Belgrano",
+          "from": "2018-05-19",
+          "to": "2020-06-30",
+          "transferType": null,
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 14,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 13,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 25,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 25,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": -1,
+          "team": "Centro Juventud Antoniana",
+          "appearances": 13,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 13,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": 10099,
+          "team": "Almagro",
+          "appearances": 2,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2021",
+          "teamId": 10099,
+          "team": "Almagro",
+          "appearances": 20,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 20,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1769980,
+      "name": "Juan Millán",
+      "slug": "juan-millan",
+      "birthDate": "2005-01-24",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2025-01-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 9,
+          "goals": 1,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 4,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 4,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 5,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 5,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 832923,
+      "name": "Leonel Álvarez",
+      "slug": "leonel-alvarez",
+      "birthDate": "1995-03-22",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": 179,
+      "weightKg": 70,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [
+        {
+          "position": "Defensive Midfielder",
+          "short": "DM",
+          "occurrences": 1
+        }
+      ],
+      "image": "images/players/832923.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 5,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 6609,
+          "team": "CSD Macará",
+          "from": "2024-01-02",
+          "to": "2025-12-31",
+          "transferType": null,
+          "appearances": 58,
+          "goals": 1,
+          "assists": 2
+        },
+        {
+          "level": "senior",
+          "teamId": 719912,
+          "team": "Atlético Güemes",
+          "from": "2023-01-03",
+          "to": "2023-12-31",
+          "transferType": "on loan",
+          "appearances": 25,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2022-11-30",
+          "to": "2023-01-03",
+          "transferType": "free transfer",
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10091,
+          "team": "Nueva Chicago",
+          "from": "2022-01-21",
+          "to": "2022-11-30",
+          "transferType": "free transfer",
+          "appearances": 33,
+          "goals": 4,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "from": "2020-08-28",
+          "to": "2021-12-31",
+          "transferType": "free agent",
+          "appearances": 34,
+          "goals": 6,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10078,
+          "team": "Independiente",
+          "from": "2018-07-01",
+          "to": "2019-06-30",
+          "transferType": "back from loan",
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213525,
+          "team": "Atlanta",
+          "from": "2017-08-31",
+          "to": "2018-06-30",
+          "transferType": "on loan",
+          "appearances": 23,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10078,
+          "team": "Independiente",
+          "from": "2015-07-01",
+          "to": "2017-08-31",
+          "transferType": null,
+          "appearances": 2,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 5,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 5,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 6609,
+          "team": "CSD Macará",
+          "appearances": 29,
+          "goals": 1,
+          "assists": 2,
+          "cleanSheets": null,
+          "rating": 6.62,
+          "tournaments": [
+            {
+              "leagueId": 246,
+              "league": "Serie A",
+              "appearances": 29,
+              "goals": 1,
+              "assists": 2,
+              "cleanSheets": null,
+              "rating": 6.62
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 6609,
+          "team": "CSD Macará",
+          "appearances": 29,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 246,
+              "league": "Serie A",
+              "appearances": 29,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 719912,
+          "team": "Atlético Güemes",
+          "appearances": 25,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 25,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": 10091,
+          "team": "Nueva Chicago",
+          "appearances": 33,
+          "goals": 4,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 7.15,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 33,
+              "goals": 4,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 7.15
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2021",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 29,
+          "goals": 4,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 29,
+              "goals": 4,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2019/2020",
+          "teamId": 213527,
+          "team": "Deportivo Armenio",
+          "appearances": 5,
+          "goals": 2,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 5,
+              "goals": 2,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2017/2018",
+          "teamId": 213525,
+          "team": "Atlanta",
+          "appearances": 21,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 21,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2017",
+          "teamId": 213525,
+          "team": "Atlanta",
+          "appearances": 2,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2017",
+          "teamId": 10078,
+          "team": "Independiente",
+          "appearances": 2,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 299,
+              "league": "Copa Sudamericana",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [
+        {
+          "team": "Independiente",
+          "teamId": 10078,
+          "tournament": "J.League Cup / Copa Sudamericana Championship",
+          "won": [
+            "2018"
+          ],
+          "runnerUp": []
+        }
+      ],
+      "marketValueHistory": [
+        {
+          "date": "2017-12-31",
+          "eur": 50000,
+          "teamId": 213525
+        },
+        {
+          "date": "2018-06-30",
+          "eur": 90000,
+          "teamId": 10078
+        },
+        {
+          "date": "2018-12-31",
+          "eur": 120000,
+          "teamId": 10078
+        },
+        {
+          "date": "2019-06-30",
+          "eur": 150000,
+          "teamId": 10078
+        },
+        {
+          "date": "2019-12-31",
+          "eur": 180000
+        },
+        {
+          "date": "2020-06-30",
+          "eur": 180000,
+          "teamId": 213527
+        },
+        {
+          "date": "2020-12-31",
+          "eur": 180000,
+          "teamId": 213527
+        },
+        {
+          "date": "2021-06-30",
+          "eur": 190000,
+          "teamId": 213527
+        },
+        {
+          "date": "2021-10-31",
+          "eur": 200000,
+          "teamId": 213527
+        },
+        {
+          "date": "2021-11-30",
+          "eur": 200000,
+          "teamId": 213527
+        },
+        {
+          "date": "2021-12-31",
+          "eur": 200000,
+          "teamId": 10091
+        },
+        {
+          "date": "2022-01-31",
+          "eur": 200000,
+          "teamId": 10091
+        },
+        {
+          "date": "2022-02-28",
+          "eur": 160000,
+          "teamId": 10091
+        },
+        {
+          "date": "2022-03-31",
+          "eur": 160000,
+          "teamId": 10091
+        },
+        {
+          "date": "2022-04-30",
+          "eur": 150000,
+          "teamId": 10091
+        },
+        {
+          "date": "2022-05-31",
+          "eur": 140000,
+          "teamId": 10091
+        },
+        {
+          "date": "2022-06-30",
+          "eur": 150000,
+          "teamId": 10091
+        },
+        {
+          "date": "2022-07-31",
+          "eur": 170000,
+          "teamId": 10091
+        },
+        {
+          "date": "2022-08-31",
+          "eur": 150000,
+          "teamId": 10091
+        },
+        {
+          "date": "2022-09-04",
+          "eur": 150000,
+          "teamId": 10091
+        },
+        {
+          "date": "2022-09-30",
+          "eur": 150000,
+          "teamId": 10091
+        },
+        {
+          "date": "2022-10-31",
+          "eur": 150000,
+          "teamId": 10091
+        },
+        {
+          "date": "2022-11-30",
+          "eur": 150000,
+          "teamId": 213527
+        },
+        {
+          "date": "2022-12-31",
+          "eur": 150000,
+          "teamId": 719912
+        },
+        {
+          "date": "2023-01-31",
+          "eur": 140000,
+          "teamId": 719912
+        },
+        {
+          "date": "2023-02-28",
+          "eur": 140000,
+          "teamId": 719912
+        },
+        {
+          "date": "2023-03-31",
+          "eur": 130000,
+          "teamId": 719912
+        },
+        {
+          "date": "2023-04-30",
+          "eur": 130000,
+          "teamId": 719912
+        },
+        {
+          "date": "2023-05-31",
+          "eur": 130000,
+          "teamId": 719912
+        },
+        {
+          "date": "2023-06-30",
+          "eur": 160000,
+          "teamId": 719912
+        },
+        {
+          "date": "2023-07-31",
+          "eur": 180000,
+          "teamId": 719912
+        },
+        {
+          "date": "2023-09-01",
+          "eur": 190000,
+          "teamId": 719912
+        },
+        {
+          "date": "2023-09-30",
+          "eur": 200000,
+          "teamId": 719912
+        },
+        {
+          "date": "2023-10-31",
+          "eur": 210000,
+          "teamId": 719912
+        },
+        {
+          "date": "2023-11-30",
+          "eur": 170000,
+          "teamId": 719912
+        },
+        {
+          "date": "2023-12-31",
+          "eur": 190000,
+          "teamId": 6609
+        },
+        {
+          "date": "2024-01-31",
+          "eur": 230000,
+          "teamId": 6609
+        },
+        {
+          "date": "2024-02-29",
+          "eur": 267763,
+          "teamId": 6609
+        },
+        {
+          "date": "2024-03-31",
+          "eur": 267763,
+          "teamId": 6609
+        },
+        {
+          "date": "2024-04-30",
+          "eur": 256190,
+          "teamId": 6609
+        },
+        {
+          "date": "2024-05-31",
+          "eur": 241808,
+          "teamId": 6609
+        },
+        {
+          "date": "2024-06-30",
+          "eur": 241808,
+          "teamId": 6609
+        },
+        {
+          "date": "2024-07-31",
+          "eur": 225588,
+          "teamId": 6609
+        },
+        {
+          "date": "2024-08-31",
+          "eur": 222123,
+          "teamId": 6609
+        },
+        {
+          "date": "2024-09-30",
+          "eur": 194992,
+          "teamId": 6609
+        },
+        {
+          "date": "2024-10-31",
+          "eur": 192526,
+          "teamId": 6609
+        },
+        {
+          "date": "2024-11-30",
+          "eur": 176583,
+          "teamId": 6609
+        },
+        {
+          "date": "2024-12-31",
+          "eur": 176583,
+          "teamId": 6609
+        },
+        {
+          "date": "2025-01-30",
+          "eur": 192526,
+          "teamId": 6609
+        },
+        {
+          "date": "2025-02-27",
+          "eur": 192526,
+          "teamId": 6609
+        },
+        {
+          "date": "2025-03-30",
+          "eur": 168973,
+          "teamId": 6609
+        },
+        {
+          "date": "2025-04-30",
+          "eur": 168973,
+          "teamId": 6609
+        },
+        {
+          "date": "2025-05-31",
+          "eur": 50000,
+          "teamId": 6609
+        },
+        {
+          "date": "2025-07-01",
+          "eur": 150592,
+          "teamId": 6609
+        },
+        {
+          "date": "2025-08-01",
+          "eur": 171242,
+          "teamId": 6609
+        },
+        {
+          "date": "2025-09-01",
+          "eur": 153030,
+          "teamId": 6609
+        },
+        {
+          "date": "2025-10-01",
+          "eur": 153030,
+          "teamId": 6609
+        },
+        {
+          "date": "2025-11-01",
+          "eur": 153231,
+          "teamId": 6609
+        },
+        {
+          "date": "2025-12-01",
+          "eur": 153231,
+          "teamId": 6609
+        },
+        {
+          "date": "2026-01-01",
+          "eur": 153231,
+          "teamId": 1723190
+        },
+        {
+          "date": "2026-02-01",
+          "eur": 153231,
+          "teamId": 1723190
+        },
+        {
+          "date": "2026-03-01",
+          "eur": 153231,
+          "teamId": 1723190
+        },
+        {
+          "date": "2026-04-01",
+          "eur": 153231,
+          "teamId": 1723190
+        },
+        {
+          "date": "2026-05-01",
+          "eur": 153231,
+          "teamId": 1723190
+        },
+        {
+          "date": "2026-06-01",
+          "eur": 153231,
+          "teamId": 1723190
+        },
+        {
+          "date": "2026-07-01",
+          "eur": 183877,
+          "teamId": 1723190
+        },
+        {
+          "date": "2026-08-01",
+          "eur": 220652,
+          "teamId": 1723190
+        },
+        {
+          "date": "2026-09-01",
+          "eur": 234816,
+          "teamId": 1723190
+        },
+        {
+          "date": "2026-10-01",
+          "eur": 234816,
+          "teamId": 1723190
+        }
+      ],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1385643,
+      "name": "Lucio Almada",
+      "slug": "lucio-almada",
+      "birthDate": "2001-05-11",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [],
+      "image": "images/players/1385643.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2025-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 38,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 622756,
+          "team": "Sportivo Las Parejas",
+          "from": "2024-01-01",
+          "to": "2024-12-31",
+          "transferType": "free transfer",
+          "appearances": 24,
+          "goals": 2,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 719912,
+          "team": "Atlético Güemes",
+          "from": "2023-01-11",
+          "to": "2023-12-31",
+          "transferType": "free transfer",
+          "appearances": 9,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Club Atlético Paraná",
+          "from": "2022-03-03",
+          "to": "2023-01-11",
+          "transferType": "free transfer",
+          "appearances": 25,
+          "goals": 2,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Club Atlético San Jorge Mutual y Social",
+          "from": "2021-07-01",
+          "to": "2022-02-28",
+          "transferType": null,
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 21,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 21,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 17,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 17,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 622756,
+          "team": "Sportivo Las Parejas",
+          "appearances": 24,
+          "goals": 2,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 24,
+              "goals": 2,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 719912,
+          "team": "Atlético Güemes",
+          "appearances": 9,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 7.1,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 9,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 7.1
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": -1,
+          "team": "Club Atlético Paraná",
+          "appearances": 25,
+          "goals": 2,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 25,
+              "goals": 2,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1314129,
+      "name": "Mauro Gutiérrez",
+      "slug": "mauro-gutierrez",
+      "birthDate": "1999-01-12",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2025-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 47,
+          "goals": 3,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 719916,
+          "team": "Defensores de Pronunciamiento",
+          "from": "2021-07-01",
+          "to": "2024-12-31",
+          "transferType": null,
+          "appearances": 44,
+          "goals": 3,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 25,
+          "goals": 2,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 24,
+              "goals": 2,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 22,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 22,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 719916,
+          "team": "Defensores de Pronunciamiento",
+          "appearances": 6,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 6,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": 719916,
+          "team": "Defensores de Pronunciamiento",
+          "appearances": 25,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 25,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2021",
+          "teamId": 719916,
+          "team": "Defensores de Pronunciamiento",
+          "appearances": 13,
+          "goals": 2,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 13,
+              "goals": 2,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1934883,
+      "name": "Nelson Ávalos",
+      "slug": "nelson-avalos",
+      "birthDate": "2002-07-26",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 5,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 5,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 5,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1922413,
+      "name": "Nicolás Pavone",
+      "slug": "nicolas-pavone",
+      "birthDate": "2000-08-10",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2025-01-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 5,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 5,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 5,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1649652,
+      "name": "Patricio Ferreira",
+      "slug": "patricio-ferreira",
+      "birthDate": "2007-05-09",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "midfielders",
+      "primaryPosition": "midfielder",
+      "positions": [
+        {
+          "position": "Right Midfielder",
+          "short": "RM",
+          "occurrences": 1
+        }
+      ],
+      "image": "images/players/1649652.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 26,
+          "goals": 2,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 202757,
+          "team": "Sarmiento",
+          "from": "2024-06-03",
+          "to": "2024-12-31",
+          "transferType": "free agent",
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "from": "2023-02-01",
+          "to": "2023-12-31",
+          "transferType": null,
+          "appearances": 3,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 26,
+          "goals": 2,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 5.72,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 5.72
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 25,
+              "goals": 2,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "appearances": 3,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 3,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 636961,
+      "name": "Brian Visser",
+      "slug": "brian-visser",
+      "birthDate": "1994-04-21",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "attackers",
+      "primaryPosition": "forward",
+      "positions": [],
+      "image": "images/players/636961.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 23,
+          "goals": 2,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 1239548,
+          "team": "Ciudad de Bolívar",
+          "from": "2025-01-15",
+          "to": "2025-12-31",
+          "transferType": "free transfer",
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 343356,
+          "team": "CD Real Sociedad",
+          "from": "2024-07-02",
+          "to": "2025-01-02",
+          "transferType": null,
+          "appearances": 13,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Olancho FC",
+          "from": "2024-02-02",
+          "to": "2024-06-30",
+          "transferType": null,
+          "appearances": 10,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "CDyS Vida",
+          "from": "2023-08-06",
+          "to": "2024-02-01",
+          "transferType": null,
+          "appearances": 16,
+          "goals": 2,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 161729,
+          "team": "Independiente Rivadavia",
+          "from": "2023-07-01",
+          "to": "2023-08-05",
+          "transferType": null,
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "from": "2022-06-01",
+          "to": "2023-06-30",
+          "transferType": null,
+          "appearances": 36,
+          "goals": 5,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213593,
+          "team": "Sportivo Belgrano",
+          "from": "2021-07-03",
+          "to": "2022-06-01",
+          "transferType": "free transfer",
+          "appearances": 24,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 581802,
+          "team": "Dock Sud",
+          "from": "2021-02-17",
+          "to": "2021-06-30",
+          "transferType": "free transfer",
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Club Atlético Sansinena Social y Deportivo",
+          "from": "2020-10-01",
+          "to": "2021-01-31",
+          "transferType": "free transfer",
+          "appearances": 6,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Club Cipolletti",
+          "from": "2019-08-03",
+          "to": "2020-06-30",
+          "transferType": "on loan",
+          "appearances": 24,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 354496,
+          "team": "CA Alvarado",
+          "from": "2018-07-01",
+          "to": "2019-08-03",
+          "transferType": "free transfer",
+          "appearances": 15,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Club Rivadavia de Lincoln",
+          "from": "2017-07-01",
+          "to": "2018-06-30",
+          "transferType": "free transfer",
+          "appearances": 25,
+          "goals": 2,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 298630,
+          "team": "Villa Dálmine",
+          "from": "2016-01-01",
+          "to": "2017-06-30",
+          "transferType": "free transfer",
+          "appearances": 7,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "CA Unión (Mar del Plata)",
+          "from": "2015-02-23",
+          "to": "2015-12-31",
+          "transferType": "free transfer",
+          "appearances": 21,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Club Rivadavia de Lincoln",
+          "from": "2013-07-01",
+          "to": "2015-01-31",
+          "transferType": "free transfer",
+          "appearances": 25,
+          "goals": 3,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "CA Once Tigres de Nueve de Julio",
+          "from": "2012-07-01",
+          "to": "2013-06-30",
+          "transferType": "free transfer",
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10227,
+          "team": "Godoy Cruz",
+          "from": "2012-01-01",
+          "to": "2012-06-30",
+          "transferType": "free transfer",
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Club Rivadavia de Lincoln",
+          "from": "2010-09-01",
+          "to": "2011-12-31",
+          "transferType": null,
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 23,
+          "goals": 2,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 23,
+              "goals": 2,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024/2025",
+          "teamId": 343356,
+          "team": "CD Real Sociedad",
+          "appearances": 13,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Liga Nacional",
+              "appearances": 13,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023/2024",
+          "teamId": -1,
+          "team": "Olancho FC",
+          "appearances": 10,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Liga Nacional",
+              "appearances": 10,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023/2024",
+          "teamId": -1,
+          "team": "CDyS Vida",
+          "appearances": 16,
+          "goals": 2,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Liga Nacional",
+              "appearances": 16,
+              "goals": 2,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "appearances": 14,
+          "goals": 2,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 13,
+              "goals": 2,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "appearances": 22,
+          "goals": 3,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 22,
+              "goals": 3,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": 213593,
+          "team": "Sportivo Belgrano",
+          "appearances": 9,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 9,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2021",
+          "teamId": 213593,
+          "team": "Sportivo Belgrano",
+          "appearances": 15,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 15,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2019/2020",
+          "teamId": -1,
+          "team": "Club Atlético Sansinena Social y Deportivo",
+          "appearances": 6,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 6,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2020",
+          "teamId": -1,
+          "team": "Club Cipolletti",
+          "appearances": 2,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2019/2020",
+          "teamId": -1,
+          "team": "Club Cipolletti",
+          "appearances": 22,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 22,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2019",
+          "teamId": 354496,
+          "team": "CA Alvarado",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2018/2019",
+          "teamId": 354496,
+          "team": "CA Alvarado",
+          "appearances": 13,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 13,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2018",
+          "teamId": 354496,
+          "team": "CA Alvarado",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2018",
+          "teamId": -1,
+          "team": "Club Rivadavia de Lincoln",
+          "appearances": 2,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2017/2018",
+          "teamId": -1,
+          "team": "Club Rivadavia de Lincoln",
+          "appearances": 23,
+          "goals": 2,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 23,
+              "goals": 2,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2016/2017",
+          "teamId": 298630,
+          "team": "Villa Dálmine",
+          "appearances": 7,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 7,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2015",
+          "teamId": -1,
+          "team": "CA Unión (Mar del Plata)",
+          "appearances": 21,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 21,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2013/2014",
+          "teamId": -1,
+          "team": "Club Rivadavia de Lincoln",
+          "appearances": 25,
+          "goals": 3,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 24,
+              "goals": 3,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2010/2011",
+          "teamId": -1,
+          "team": "Club Rivadavia de Lincoln",
+          "appearances": null,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": null,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1299055,
+      "name": "Ezequiel Morales",
+      "slug": "ezequiel-morales",
+      "birthDate": "2000-05-27",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "attackers",
+      "primaryPosition": "forward",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2026-07-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 15,
+          "goals": 5,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 1442519,
+          "team": "Sportivo Atenas",
+          "from": "2026-01-01",
+          "to": "2026-06-30",
+          "transferType": "free transfer",
+          "appearances": 7,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213542,
+          "team": "Guillermo Brown",
+          "from": "2025-01-01",
+          "to": "2025-12-31",
+          "transferType": "free transfer",
+          "appearances": 25,
+          "goals": 4,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Cañuelas FC",
+          "from": "2022-12-31",
+          "to": "2024-12-31",
+          "transferType": "free transfer",
+          "appearances": 4,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 739766,
+          "team": "San Martín de Formosa",
+          "from": "2022-06-08",
+          "to": "2022-12-31",
+          "transferType": null,
+          "appearances": 17,
+          "goals": 3,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 837624,
+          "team": "CASD Camioneros",
+          "from": "2021-02-01",
+          "to": "2022-06-08",
+          "transferType": null,
+          "appearances": 27,
+          "goals": 1,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 15,
+          "goals": 5,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 15,
+              "goals": 5,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1442519,
+          "team": "Sportivo Atenas",
+          "appearances": 7,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 7,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 213542,
+          "team": "Guillermo Brown",
+          "appearances": 25,
+          "goals": 4,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 25,
+              "goals": 4,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": -1,
+          "team": "Cañuelas FC",
+          "appearances": 4,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 4,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": 739766,
+          "team": "San Martín de Formosa",
+          "appearances": 17,
+          "goals": 3,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 17,
+              "goals": 3,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": 837624,
+          "team": "CASD Camioneros",
+          "appearances": 3,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 3,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2021",
+          "teamId": 837624,
+          "team": "CASD Camioneros",
+          "appearances": 24,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 24,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1922417,
+      "name": "Guido Villamor",
+      "slug": "guido-villamor",
+      "birthDate": "2002-08-30",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "attackers",
+      "primaryPosition": "forward",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": null,
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 724178,
+      "name": "Marcos Salvaggio",
+      "slug": "marcos-salvaggio",
+      "birthDate": "1995-08-26",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "attackers",
+      "primaryPosition": "forward",
+      "positions": [
+        {
+          "position": "Striker",
+          "short": "ST",
+          "occurrences": 1
+        }
+      ],
+      "image": "images/players/724178.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2025-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 64,
+          "goals": 14,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213532,
+          "team": "Brown de Adrogué",
+          "from": "2024-01-01",
+          "to": "2024-12-31",
+          "transferType": "free transfer",
+          "appearances": 5,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "from": "2017-07-01",
+          "to": "2023-12-31",
+          "transferType": "free transfer",
+          "appearances": 95,
+          "goals": 25,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 298630,
+          "team": "Villa Dálmine",
+          "from": "2016-08-25",
+          "to": "2017-06-30",
+          "transferType": "on loan",
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 202757,
+          "team": "Sarmiento",
+          "from": "2016-01-01",
+          "to": "2016-06-30",
+          "transferType": "free transfer",
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "from": "2014-08-21",
+          "to": "2014-12-31",
+          "transferType": "on loan",
+          "appearances": 9,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 10078,
+          "team": "Independiente",
+          "from": "2014-01-01",
+          "to": "2014-06-30",
+          "transferType": null,
+          "appearances": null,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 31,
+          "goals": 8,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 5.9,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 5.9
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 30,
+              "goals": 8,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 33,
+          "goals": 6,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 33,
+              "goals": 6,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 213532,
+          "team": "Brown de Adrogué",
+          "appearances": 5,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 5,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "appearances": 32,
+          "goals": 8,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 31,
+              "goals": 8,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "appearances": 34,
+          "goals": 10,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 34,
+              "goals": 10,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2021",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "appearances": 28,
+          "goals": 7,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 28,
+              "goals": 7,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2018",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "appearances": 1,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2014/2015",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "appearances": 9,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 9,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1934844,
+      "name": "Nicolás Giampaoli",
+      "slug": "nicolas-giampaoli",
+      "birthDate": "1994-10-02",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "attackers",
+      "primaryPosition": "forward",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 3,
+          "goals": null,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "CSyD Mixco",
+          "from": "2023-07-04",
+          "to": "2023-12-31",
+          "transferType": null,
+          "appearances": 9,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 3,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023/2024",
+          "teamId": -1,
+          "team": "CSyD Mixco",
+          "appearances": 9,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Liga Nacional",
+              "appearances": 9,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 2452304,
+      "name": "Nicolás Ortíz",
+      "slug": "nicolas-ortiz",
+      "birthDate": "2001-04-24",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "attackers",
+      "primaryPosition": "forward",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2026-07-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 6,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 6,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 6,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1524710,
+      "name": "Sebastián Marfort",
+      "slug": "sebastian-marfort",
+      "birthDate": "2002-09-17",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "attackers",
+      "primaryPosition": "forward",
+      "positions": [
+        {
+          "position": "Striker",
+          "short": "ST",
+          "occurrences": 1
+        }
+      ],
+      "image": "images/players/1524710.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 15,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213592,
+          "team": "Racing de Córdoba",
+          "from": "2023-08-01",
+          "to": "2025-12-31",
+          "transferType": null,
+          "appearances": 23,
+          "goals": 2,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 15,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 6.26,
+          "tournaments": [
+            {
+              "leagueId": 9305,
+              "league": "Copa Argentina",
+              "appearances": 1,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 6.26
+            },
+            {
+              "league": "Torneo Federal A",
+              "appearances": 14,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 213592,
+          "team": "Racing de Córdoba",
+          "appearances": 10,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 10,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 213592,
+          "team": "Racing de Córdoba",
+          "appearances": 12,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 7.11,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 12,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 7.11
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2023",
+          "teamId": 213592,
+          "team": "Racing de Córdoba",
+          "appearances": 1,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": 7.11,
+          "tournaments": [
+            {
+              "leagueId": 8965,
+              "league": "Primera B Nacional",
+              "appearances": 1,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": 7.11
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [
+        {
+          "date": "2023-10-31",
+          "eur": 50000,
+          "teamId": 213592
+        },
+        {
+          "date": "2023-11-30",
+          "eur": 70000,
+          "teamId": 213592
+        },
+        {
+          "date": "2023-12-31",
+          "eur": 80000,
+          "teamId": 213592
+        },
+        {
+          "date": "2024-01-31",
+          "eur": 100000,
+          "teamId": 213592
+        },
+        {
+          "date": "2024-02-29",
+          "eur": 120000,
+          "teamId": 213592
+        },
+        {
+          "date": "2024-03-31",
+          "eur": 144000,
+          "teamId": 213592
+        },
+        {
+          "date": "2024-04-30",
+          "eur": 172800,
+          "teamId": 213592
+        },
+        {
+          "date": "2024-05-31",
+          "eur": 207360,
+          "teamId": 213592
+        },
+        {
+          "date": "2024-06-30",
+          "eur": 248832,
+          "teamId": 213592
+        },
+        {
+          "date": "2024-07-31",
+          "eur": 277431,
+          "teamId": 213592
+        },
+        {
+          "date": "2024-08-31",
+          "eur": 277431,
+          "teamId": 213592
+        },
+        {
+          "date": "2024-09-30",
+          "eur": 264952,
+          "teamId": 213592
+        },
+        {
+          "date": "2024-10-31",
+          "eur": 249243,
+          "teamId": 213592
+        },
+        {
+          "date": "2024-11-30",
+          "eur": 250618,
+          "teamId": 213592
+        },
+        {
+          "date": "2024-12-31",
+          "eur": 200494,
+          "teamId": 213592
+        },
+        {
+          "date": "2025-01-30",
+          "eur": 189131,
+          "teamId": 213592
+        },
+        {
+          "date": "2025-02-27",
+          "eur": 189131,
+          "teamId": 213592
+        },
+        {
+          "date": "2025-03-30",
+          "eur": 189131,
+          "teamId": 213592
+        },
+        {
+          "date": "2025-04-30",
+          "eur": 200174,
+          "teamId": 213592
+        },
+        {
+          "date": "2025-05-31",
+          "eur": 200174,
+          "teamId": 213592
+        },
+        {
+          "date": "2025-07-01",
+          "eur": 200174,
+          "teamId": 213592
+        },
+        {
+          "date": "2025-08-01",
+          "eur": 200174,
+          "teamId": 213592
+        },
+        {
+          "date": "2025-09-01",
+          "eur": 200174,
+          "teamId": 213592
+        },
+        {
+          "date": "2025-10-01",
+          "eur": 200174,
+          "teamId": 213592
+        },
+        {
+          "date": "2025-11-01",
+          "eur": 181114,
+          "teamId": 213592
+        },
+        {
+          "date": "2025-12-01",
+          "eur": 200557,
+          "teamId": 213592
+        },
+        {
+          "date": "2026-01-01",
+          "eur": 200557,
+          "teamId": 1723190
+        },
+        {
+          "date": "2026-02-01",
+          "eur": 200557,
+          "teamId": 1723190
+        },
+        {
+          "date": "2026-03-01",
+          "eur": 200557,
+          "teamId": 1723190
+        },
+        {
+          "date": "2026-04-01",
+          "eur": 200557,
+          "teamId": 1723190
+        },
+        {
+          "date": "2026-05-01",
+          "eur": 200557,
+          "teamId": 1723190
+        },
+        {
+          "date": "2026-06-01",
+          "eur": 234295,
+          "teamId": 1723190
+        },
+        {
+          "date": "2026-07-01",
+          "eur": 234295,
+          "teamId": 1723190
+        },
+        {
+          "date": "2026-08-01",
+          "eur": 234295,
+          "teamId": 1723190
+        },
+        {
+          "date": "2026-09-01",
+          "eur": 234295,
+          "teamId": 1723190
+        },
+        {
+          "date": "2026-10-01",
+          "eur": 234295,
+          "teamId": 1723190
+        }
+      ],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1922416,
+      "name": "Valentín Acuña",
+      "slug": "valentin-acuna",
+      "birthDate": "2003-07-11",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "attackers",
+      "primaryPosition": "forward",
+      "positions": [],
+      "image": null,
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2025-01-01",
+          "to": null,
+          "transferType": null,
+          "appearances": 2,
+          "goals": null,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 2,
+          "goals": null,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 2,
+              "goals": null,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": 1398875,
+      "name": "Valentín Fernández",
+      "slug": "valentin-fernandez",
+      "birthDate": "1999-12-07",
+      "gender": "male",
+      "nationality": {
+        "name": "Argentina",
+        "code": "ARG",
+        "nationalTeamId": 6706
+      },
+      "heightCm": null,
+      "weightKg": null,
+      "preferredFoot": null,
+      "squadGroup": "attackers",
+      "primaryPosition": "forward",
+      "positions": [],
+      "image": "images/players/1398875.png",
+      "career": [
+        {
+          "level": "senior",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "from": "2026-01-01",
+          "to": null,
+          "transferType": "free transfer",
+          "appearances": 12,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "from": "2025-01-01",
+          "to": "2025-12-31",
+          "transferType": "free transfer",
+          "appearances": 25,
+          "goals": 3,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": 213526,
+          "team": "Villa San Carlos",
+          "from": "2024-01-01",
+          "to": "2024-12-31",
+          "transferType": "free transfer",
+          "appearances": 22,
+          "goals": 1,
+          "assists": null
+        },
+        {
+          "level": "senior",
+          "teamId": -1,
+          "team": "Club Social y Deportivo Sol de Mayo",
+          "from": "2022-04-01",
+          "to": "2023-12-31",
+          "transferType": null,
+          "appearances": 21,
+          "goals": 1,
+          "assists": null
+        }
+      ],
+      "seasonStats": [
+        {
+          "level": "senior",
+          "season": "2026",
+          "teamId": 1723190,
+          "team": "Gimnasia y Esgrima de Chivilcoy",
+          "appearances": 12,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 12,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2025",
+          "teamId": 568723,
+          "team": "Independiente Chivilcoy",
+          "appearances": 25,
+          "goals": 3,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 25,
+              "goals": 3,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2024",
+          "teamId": 213526,
+          "team": "Villa San Carlos",
+          "appearances": 22,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Prim B Metro",
+              "appearances": 22,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        },
+        {
+          "level": "senior",
+          "season": "2022",
+          "teamId": -1,
+          "team": "Club Social y Deportivo Sol de Mayo",
+          "appearances": 21,
+          "goals": 1,
+          "assists": null,
+          "cleanSheets": null,
+          "rating": null,
+          "tournaments": [
+            {
+              "league": "Torneo Federal A",
+              "appearances": 21,
+              "goals": 1,
+              "assists": null,
+              "cleanSheets": null,
+              "rating": null
+            }
+          ]
+        }
+      ],
+      "transfers": [],
+      "trophies": [],
+      "marketValueHistory": [],
+      "updatedAt": "2026-12-12"
+    }
+  ]
+}
